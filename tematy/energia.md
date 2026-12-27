@@ -3,7 +3,7 @@
 - 5 800 kWh: prądu rocznie bez jacuzzi
 - 6 250 kWh: z jacuzzi
 - ok. 10 100 kWh: produkcja PV w roku
-- 102–175 tys. zł: ogrzewanie, PV i elektryka
+- 102–127 tys. zł: ogrzewanie, PV i elektryka
 
 ## Ile kosztuje prąd w roku
 
@@ -80,26 +80,26 @@ Projekt i pomiary musi wykonać elektryk z uprawnieniami.
 ## Koszt ogrzewania i PV
 | Pozycja | Materiał | Robocizna | Razem |
 |---|--:|--:|--:|
-| Ogrzewanie i osuszanie powietrza: pompa ciepła z wymiennikiem w centrali | 20,0–29,7 | 2,0–3,5 | 22,0–33,2 |
-| Podgrzew wody w basenie: pompa ciepła 12–15 kW | 6,6–12,5 | 0,5–1,0 | 7,1–13,5 |
-| Ciepła woda użytkowa: pompa ciepła 100–150 l | 5,3–7,8 | 1,0–1,4 | 6,3–9,2 |
-| Fitness: klimatyzator 3,5 kW; szatnia: grzejnik | 2,6–5,8 | 1,2–2,0 | 3,8–7,8 |
-| Sterowanie | 0,5–1,5 | 0,5–1,5 | 1,0–3,0 |
-| PV 10 kWp na gruncie: panele, falownik, konstrukcja, montaż, zabezpieczenia | 28,3–43,5 | 8,0–12,8 | 36,3–56,3 |
-| **Razem** | **63,3–100,8** | **13,2–22,2** | **76,5–123,0** |
+| Ogrzewanie i osuszanie powietrza: pompa ciepła z wymiennikiem w centrali | 20,0–23,3 | 2,0–2,5 | 22,0–25,8 |
+| Podgrzew wody w basenie: pompa ciepła 12–15 kW | 6,6–8,6 | 0,5–0,7 | 7,1–9,3 |
+| Ciepła woda użytkowa: pompa ciepła 100–150 l | 5,3–6,1 | 1,0–1,2 | 6,3–7,3 |
+| Fitness: klimatyzator 3,5 kW; szatnia: grzejnik | 2,6–3,7 | 1,2–1,5 | 3,8–5,2 |
+| Sterowanie | 0,5–0,8 | 0,5–0,8 | 1,0–1,7 |
+| PV 10 kWp na gruncie: panele, falownik, konstrukcja, montaż, zabezpieczenia | 28,3–33,5 | 8,0–9,6 | 36,3–43,2 |
+| **Razem** | **63,3–76,2** | **13,2–16,3** | **76,5–92,5** |
 
 Tys. zł brutto, grudzień 2026. To szacunek, nie oferta.
 
 ## Koszt elektryki
 | Pozycja | Materiał | Robocizna | Razem |
 |---|--:|--:|--:|
-| Uziom i połączenia wyrównawcze | 1,5–3,0 | 0,8–1,6 | 2,3–4,6 |
-| Zasilanie i rozdzielnica | 3,0–7,0 | 1,2–2,4 | 4,2–9,4 |
-| Obwody, gniazda, podłączenie urządzeń | 6,0–11,1 | 3,5–6,0 | 9,5–17,0 |
-| Oświetlenie wewnątrz, na zewnątrz i pod wodą | 3,0–6,9 | 1,8–3,5 | 4,8–10,3 |
-| Sterownik, czujniki, zarządzanie mocą, sieć | 3,0–6,7 | 1,0–2,2 | 4,0–8,9 |
-| Pomiary odbiorcze | – | 1,0–2,0 | 1,0–2,0 |
-| **Razem** | **16,5–34,6** | **9,3–17,6** | **25,8–52,2** |
+| Uziom i połączenia wyrównawcze | 1,5–2,0 | 0,8–1,1 | 2,3–3,1 |
+| Zasilanie i rozdzielnica | 3,0–4,4 | 1,2–1,6 | 4,2–6,0 |
+| Obwody, gniazda, podłączenie urządzeń | 6,0–7,7 | 3,5–4,3 | 9,5–12,1 |
+| Oświetlenie wewnątrz, na zewnątrz i pod wodą | 3,0–4,3 | 1,8–2,4 | 4,8–6,7 |
+| Sterownik, czujniki, zarządzanie mocą, sieć | 3,0–4,3 | 1,0–1,4 | 4,0–5,7 |
+| Pomiary odbiorcze | – | 1,0–1,3 | 1,0–1,3 |
+| **Razem** | **16,5–22,7** | **9,3–12,1** | **25,8–34,8** |
 
 Tys. zł brutto, grudzień 2026. To szacunek, nie oferta.
 

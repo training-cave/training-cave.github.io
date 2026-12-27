@@ -34,13 +34,13 @@ Nad basenem nie ma lamel, bo sufitem jest tam podniesiona pokrywa.
 ## Koszt wykończenia
 | Pozycja | Materiał | Robocizna | Razem |
 |---|--:|--:|--:|
-| Lamele drewniane: sufity i obudowy | 14,2–21,6 | 0,5–0,9 | 14,7–22,5 |
-| Płytki i hydroizolacja: hala, maszynownia, szatnia, krawędź niecki | 15,5–25,5 | 12,0–18,3 | 27,5–43,9 |
-| Podłoga gumowa w fitness | 2,5–4,1 | 0,5–1,0 | 3,0–5,1 |
-| Kabina WC i prysznic z płyt HPL | 4,0–6,6 | 1,5–3,0 | 5,5–9,6 |
-| Malowanie, drzwi, silikony, sprzątanie | 2,3–4,7 | 1,5–2,7 | 3,8–7,3 |
-| Wyposażenie: szafki, ławki, akcesoria | 2,0–5,5 | 0,3–0,8 | 2,3–6,3 |
-| **Razem** | **40,5–68,0** | **16,3–26,7** | **56,8–94,7** |
+| Lamele drewniane: sufity i obudowy | 14,2–16,7 | 0,5–0,6 | 14,7–17,4 |
+| Płytki i hydroizolacja: hala, maszynownia, szatnia, krawędź niecki | 15,5–18,9 | 12,0–14,2 | 27,5–33,1 |
+| Podłoga gumowa w fitness | 2,5–3,0 | 0,5–0,7 | 3,0–3,7 |
+| Kabina WC i prysznic z płyt HPL | 4,0–4,9 | 1,5–2,0 | 5,5–6,9 |
+| Malowanie, drzwi, silikony, sprzątanie | 2,3–3,1 | 1,5–1,9 | 3,8–5,0 |
+| Wyposażenie: szafki, ławki, akcesoria | 2,0–3,2 | 0,3–0,5 | 2,3–3,7 |
+| **Razem** | **40,5–49,9** | **16,3–19,9** | **56,8–69,8** |
 
 Tys. zł brutto, grudzień 2026. To szacunek, nie oferta.
 

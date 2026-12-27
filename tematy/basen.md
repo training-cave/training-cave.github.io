@@ -3,7 +3,7 @@
 - 15,00 × 2,30 m: niecka
 - 41 m³: wody, głębokość 1,20 m
 - 27 °C: temperatura wody
-- 110–175 tys. zł: niecka, technologia i pokrywa
+- 110–133 tys. zł: niecka, technologia i pokrywa
 
 ## W skrócie
 
@@ -65,17 +65,17 @@ Odwrotna kolejność nie wchodzi w grę: wykop pod nieckę podkopałby gotowe ł
 ## Koszt basenu
 | Pozycja | Materiał | Robocizna | Razem |
 |---|--:|--:|--:|
-| Wykop, podłoże i ocieplenie niecki (XPS) | 6,8 | 3,0–4,2 | 9,8–11,0 |
-| Płyta denna: beton, stal, robocizna | 8,1–9,7 | 3,8–6,3 | 11,9–16,0 |
-| Ściany niecki i wieniec: bloczki, beton, stal | 15,0–17,2 | 6,3–10,7 | 21,3–27,9 |
-| Folia zbrojona 1,5 mm (ok. 86 m²) | 13,1–20,5 | 7,0–9,8 | 20,1–30,3 |
-| Skimmery, dysze, odpływ, lampy, drabinka | 5,6–8,7 | 2,3–4,6 | 7,9–13,3 |
-| Pompa, filtr, rury, uzupełnianie wody | 10,1–20,6 | 4,8–8,0 | 14,9–28,6 |
-| Stacja pH / Redox | 4,0–9,0 | 0,5–1,2 | 4,5–10,2 |
-| Pokrywa z membrany na ramie aluminiowej | 9,3–16,7 | 3,0–5,5 | 12,3–22,2 |
-| Napęd i podnoszenie pokrywy | 4,0–8,6 | 2,0–3,7 | 6,0–12,3 |
-| Rozruch i projekt technologii | 0,8–1,5 | 1,0–2,0 | 1,8–3,5 |
-| **Razem** | **76,7–119,3** | **33,7–55,9** | **110,5–175,2** |
+| Wykop, podłoże i ocieplenie niecki (XPS) | 6,8 | 3,0–3,4 | 9,8–10,2 |
+| Płyta denna: beton, stal, robocizna | 8,1–8,6 | 3,8–4,7 | 11,9–13,3 |
+| Ściany niecki i wieniec: bloczki, beton, stal | 15,0–15,7 | 6,3–7,8 | 21,3–23,6 |
+| Folia zbrojona 1,5 mm (ok. 86 m²) | 13,1–15,6 | 7,0–7,9 | 20,1–23,6 |
+| Skimmery, dysze, odpływ, lampy, drabinka | 5,6–6,7 | 2,3–3,1 | 7,9–9,8 |
+| Pompa, filtr, rury, uzupełnianie wody | 10,1–13,7 | 4,8–5,9 | 14,9–19,6 |
+| Stacja pH / Redox | 4,0–5,7 | 0,5–0,7 | 4,5–6,5 |
+| Pokrywa z membrany na ramie aluminiowej | 9,3–11,8 | 3,0–3,9 | 12,3–15,7 |
+| Napęd i podnoszenie pokrywy | 4,0–5,6 | 2,0–2,6 | 6,0–8,2 |
+| Rozruch i projekt technologii | 0,8–1,0 | 1,0–1,3 | 1,8–2,4 |
+| **Razem** | **76,7–91,3** | **33,7–41,3** | **110,5–132,7** |
 
 Tys. zł brutto, grudzień 2026. To szacunek, nie oferta.
 

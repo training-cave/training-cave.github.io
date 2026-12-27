@@ -3,7 +3,7 @@
 - 18 + 20 cm: silikat i styropian grafitowy
 - 7,20 m: rozpiętość dachu bez podpór
 - 0,14: U dachu, W/(m²K)
-- 302–356 tys. zł: konstrukcja, okna i elewacje
+- 302–321 tys. zł: konstrukcja, okna i elewacje
 
 ## W skrócie
 
@@ -64,15 +64,15 @@ Styropian idzie bez przerwy aż pod płytę dachową. Dolna blacha płyty ma nac
 ## Koszt konstrukcji
 | Pozycja | Materiał | Robocizna | Razem |
 |---|--:|--:|--:|
-| Fundamenty: roboty ziemne, ławy, ściany fundamentowe, izolacja | 15,0–18,9 | 10,0–13,9 | 25,0–32,9 |
-| Posadzka na gruncie: chudziak, XPS 15 cm, jastrych | 10,0–11,9 | 5,0–6,3 | 15,0–18,2 |
-| Ściany: silikat 18 cm, słupy, wieńce i nadproża z żelbetu | 11,0–13,3 | 12,2–14,7 | 23,2–27,9 |
-| Dźwigary i płatwie z drewna klejonego z montażem | 19,0–20,0 | 8,0 | 27,0–28,0 |
-| Dach: płyty PIR 160 mm (ok. 149 m²), obróbki, rynna, wsporniki okapu | 44,6–45,1 | 18,6–19,1 | 63,2–64,2 |
-| Ocieplenie EPS grafit 20 cm z tynkiem (ok. 123 m²), ościeża | 13,8–17,7 | 5,0–7,1 | 18,8–24,8 |
-| Okładziny i paroizolacja od środka, folia sufitu, ściany działowe | 15,7–22,9 | 5,0–7,7 | 20,7–30,6 |
-| Rusztowania i zabezpieczenie na zimę | 0,9–1,7 | – | 0,9–1,7 |
-| **Razem** | **130,0–151,6** | **63,8–76,8** | **193,8–228,4** |
+| Fundamenty: roboty ziemne, ławy, ściany fundamentowe, izolacja | 15,0–16,3 | 10,0–11,4 | 25,0–27,7 |
+| Posadzka na gruncie: chudziak, XPS 15 cm, jastrych | 10,0–10,7 | 5,0–5,4 | 15,0–16,1 |
+| Ściany: silikat 18 cm, słupy, wieńce i nadproża z żelbetu | 11,0–11,8 | 12,2–13,1 | 23,2–24,8 |
+| Dźwigary i płatwie z drewna klejonego z montażem | 19,0–19,4 | 8,0 | 27,0–27,4 |
+| Dach: płyty PIR 160 mm (ok. 149 m²), obróbki, rynna, wsporniki okapu | 44,6–44,8 | 18,6–18,8 | 63,2–63,6 |
+| Ocieplenie EPS grafit 20 cm z tynkiem (ok. 123 m²), ościeża | 13,8–15,1 | 5,0–5,7 | 18,8–20,9 |
+| Okładziny i paroizolacja od środka, folia sufitu, ściany działowe | 15,7–18,2 | 5,0–5,9 | 20,7–24,1 |
+| Rusztowania i zabezpieczenie na zimę | 0,9–1,2 | – | 0,9–1,2 |
+| **Razem** | **130,0–137,4** | **63,8–68,3** | **193,8–205,7** |
 
 Tys. zł brutto, grudzień 2026. To szacunek, nie oferta.
 
@@ -82,9 +82,9 @@ Tys. zł brutto, grudzień 2026. To szacunek, nie oferta.
 | Okna stałe hali i fitness (PVC, 3 szyby) | 22,9 | 4,8 | 27,7 |
 | Drzwi harmonijkowe 5,0 m i 2,0 m (aluminium, 3 szyby) | 30,5 | 2,0 | 32,5 |
 | Drzwi zewnętrzne i wewnętrzne, okno fitness – hala | 6,2 | 2,1 | 8,4 |
-| Rolety zewnętrzne ze sterowaniem | 15,5–29,4 | 3,5–6,2 | 19,0–35,6 |
-| Okap, deska elewacyjna, obróbki, rusztowanie | 15,0–16,4 | 6,0–6,6 | 21,0–23,0 |
-| **Razem** | **90,1–105,4** | **18,5–21,8** | **108,6–127,2** |
+| Rolety zewnętrzne ze sterowaniem | 15,5–20,3 | 3,5–4,5 | 19,0–24,7 |
+| Okap, deska elewacyjna, obróbki, rusztowanie | 15,0–15,5 | 6,0–6,2 | 21,0–21,7 |
+| **Razem** | **90,1–95,3** | **18,5–19,6** | **108,6–115,0** |
 
 Tys. zł brutto, grudzień 2026. To szacunek, nie oferta.
 

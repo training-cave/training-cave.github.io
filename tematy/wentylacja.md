@@ -3,7 +3,7 @@
 - 1 000 m³/h: nawiew do hali
 - 7,4 kg/h: parowanie podczas pływania
 - 50–55 %: wilgotność, zimą 45–50 %
-- 66–113 tys. zł: wentylacja
+- 66–82 tys. zł: wentylacja
 
 ## W skrócie
 
@@ -90,13 +90,13 @@ Przy 30 °C i 55 % wilgotności woda skrapla się na wszystkim, co ma mniej niż
 ## Koszt wentylacji
 | Pozycja | Materiał | Robocizna | Razem |
 |---|--:|--:|--:|
-| Centrala basenowa z montażem, czerpnia i wyrzutnia | 29,9–38,4 | 2,0–3,9 | 31,9–42,3 |
-| Nawiew hali: kanały i nawiewniki przy szybach | 14,0–28,4 | 4,0–7,6 | 18,0–36,0 |
-| Wywiew hali | 3,0–6,3 | 1,8–3,5 | 4,8–9,8 |
-| Rekuperatory ścienne: fitness i szatnia | 3,0–6,3 | 0,5–1,0 | 3,5–7,4 |
-| Wentylacja maszynowni | 0,6–1,5 | 0,2–0,4 | 0,8–1,9 |
-| Automatyka, obejście wymiennika, tłumiki, projekt i regulacja | 4,0–9,3 | 3,0–6,1 | 7,0–15,4 |
-| **Razem** | **54,5–90,2** | **11,5–22,6** | **66,0–112,8** |
+| Centrala basenowa z montażem, czerpnia i wyrzutnia | 29,9–32,8 | 2,0–2,7 | 31,9–35,5 |
+| Nawiew hali: kanały i nawiewniki przy szybach | 14,0–18,9 | 4,0–5,2 | 18,0–24,2 |
+| Wywiew hali | 3,0–4,1 | 1,8–2,4 | 4,8–6,5 |
+| Rekuperatory ścienne: fitness i szatnia | 3,0–4,1 | 0,5–0,7 | 3,5–4,8 |
+| Wentylacja maszynowni | 0,6–0,9 | 0,2–0,3 | 0,8–1,2 |
+| Automatyka, obejście wymiennika, tłumiki, projekt i regulacja | 4,0–5,8 | 3,0–4,1 | 7,0–9,9 |
+| **Razem** | **54,5–66,8** | **11,5–15,3** | **66,0–82,1** |
 
 Tys. zł brutto, grudzień 2026. To szacunek, nie oferta.
 
