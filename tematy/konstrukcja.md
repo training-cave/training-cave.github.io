@@ -44,12 +44,23 @@ Styropian idzie bez przerwy aż pod płytę dachową. Dolna blacha płyty ma nac
 ## Fundamenty
 Ławy stoją niżej niż ściany niecki, więc nie dociskają ich z boku. Beton ław 9,0 m³, stal ok. 580 kg.
 
+- Od północy ława stoi na gruncie rodzimym, z pozostałych stron na ok. 30 cm zasypki po wykopie niecki.
+- Zasypka warstwami 20–30 cm, wskaźnik zagęszczenia co najmniej 0,98, sprawdzony lekką płytą dynamiczną przed betonowaniem.
+- Przejście z gruntu rodzimego na zasypkę to miejsce do sprawdzenia przez konstruktora.
+
 ## Ściana działowa między halą a fitness
 - Stelaż drewniany 5 × 10 cm z wełną, od strony hali folia aluminiowa i płyta cementowa.
 - Stoi na belce w chudziaku i nie obciąża ściany niecki. U góry ma 25 mm luzu na ugięcie dachu.
 - Z okładzinami ma 15 cm. Od strony prysznica płyta cementowa jest wprost na stelażu, z hydroizolacją i okładziną HPL.
 
 ## Elewacje
+## Rolety zewnętrzne
+- **Lato:** zamykają się przy mocnym słońcu, gdy nikt nie pływa. Chronią halę przed przegrzaniem.
+- **Zima:** zamykają się na noc i dodatkowo ocieplają okna.
+- **Okna:** pancerz aluminiowy z pianką, silnik, skrzynki schowane w okapie.
+- **Drzwi harmonijkowe 5 m:** jedna roleta bez słupka, z mocniejszych profili jak w bramach garażowych. Chroni głównie przed słońcem, zimą ociepla słabiej.
+- **Zabezpieczenia:** czujnik wiatru i słońca. Roleta nie zjedzie, gdy drzwi są otwarte.
+
 ## Koszt konstrukcji
 | Pozycja | Materiał | Robocizna | Razem |
 |---|--:|--:|--:|
@@ -82,5 +93,6 @@ Tys. zł netto, grudzień 2026. Dokładność ok. ±20–30 %.
 - Dźwigar 140 × 360 co 2,24–2,86 m ma ugięcie końcowe do L/239. Zostawić z ujemną strzałką czy zwiększyć przekrój?
 - Belka żelbetowa 18 × 70 cm nad drzwiami 5 m: jak ją zazbroić, żeby ugięcie nie blokowało drzwi?
 - Samoprzylepna papa z aluminium na silikacie jako paroizolacja basenu: kto to robił i jak wyszło?
+- Roleta 5,2 m bez słupka: kto taką ma i czy wytrzymuje wiatr?
 - Czy znasz tańsze drzwi harmonijkowe 5 m z U do 0,9?
 - Co uprościć w konstrukcji, żeby ekipa zrobiła ją szybciej?

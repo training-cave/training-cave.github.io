@@ -29,10 +29,38 @@
 - Próba ciśnieniowa 6 bar przez 24 h przed zasypaniem.
 - Płukanie filtra raz w tygodniu, ok. 26 m³ wody rocznie. Ta woda trafia na teren działki, nie do przydomowej oczyszczalni.
 
+## Automatyczna dolewka wody
+- Czujnik poziomu jest w skimmerze. Pomiar tylko przy wyłączonej pompie.
+- Woda leje się do skimmera z góry, nad lustrem. Ta przerwa powietrzna chroni wodę pitną przed cofnięciem.
+- Dolewka trwa najwyżej ok. 30 minut naraz i ok. 150 l na dobę. Powyżej tej ilości zawór się zamyka i włącza się alarm wycieku.
+- Osobny wodomierz pokazuje, ile wody ubywa.
+
+## Dlaczego chlor
+Sprawdziłem też układ bez chloru: aktywny tlen z lampą UV-C.
+
+| | Chlor (wybrany) | Tlen i UV-C |
+|---|---|---|
+| Dezynfekcja | sprawdzona, działa stale w całej wodzie | słabsza |
+| Materiały w hali | odporne na chlor, droższe | standardowe, ok. 10–30 tys. zł taniej |
+| Urządzenia | stacja pH i Redox | ok. 7–14 tys. zł |
+| Chemia | podstawowy koszt | ok. 1,5–3 tys. zł rocznie więcej |
+| Powrót do drugiego układu | możliwy | chlor zniszczy standardowe materiały |
+
+Kwoty to szacunek netto. Wybrałem chlor, bo jest pewniejszy i nie zamyka drogi do zmiany.
+
 ## Pokrywa podnoszona pod sufit
 - 3 segmenty 5,05 × 2,46 m, po ok. 35 kg, jeden wał, 12 pasów i silnik ok. 0,25 kW.
 - Zabezpieczenia: wyłączniki krańcowe, czujnik luźnego pasa, zapadki u góry, przycisk działający tylko po przytrzymaniu.
 - Podniesiona pokrywa jest sufitem nad wodą. Opuszczona ogranicza parowanie do ok. 0,2 kg/h.
+
+## Kolejność robót przy niecce
+1. Wykop, podłoże stabilizowane cementem, ocieplenie i płyta denna.
+2. Ściany z bloczków, zbrojenie, beton i wieniec. Rury i przejścia przed zasypaniem.
+3. Próba ciśnieniowa rur i 14–28 dni dojrzewania betonu.
+4. Zasypka równo ze wszystkich stron, warstwami 20–30 cm, każda zagęszczona. Przy ścianie lekką zagęszczarką.
+5. Badanie zagęszczenia lekką płytą dynamiczną, dopiero potem ławy budynku.
+
+Odwrotna kolejność nie wchodzi w grę: wykop pod nieckę podkopałby gotowe ławy. Jeśli niecka zimuje bez budynku, trzeba ją przykryć i odpompowywać deszczówkę.
 
 ## Koszt basenu
 | Pozycja | Materiał | Robocizna | Razem |

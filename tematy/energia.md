@@ -56,6 +56,17 @@ Wersja z jacuzzi, hala poza pływaniem 27 °C.
 | Fitness | klimatyzator 3,5 kW |
 | Szatnia | grzejnik 300–500 W |
 
+## Dlaczego osobna pompa ciepła przy centrali
+Są też centrale basenowe z wbudowaną pompą ciepła. Dobrze osuszają, ale bez kotła zimą dogrzewają halę grzałką elektryczną.
+
+| Rozwiązanie | Skutek |
+|---|---|
+| Centrala i pompa ciepła powietrze–powietrze (wybrane) | grzeje zimą, latem chłodzi i osusza, bez instalacji wodnej |
+| Centrala z wbudowaną pompą i grzałką | ok. 3 500–4 500 kWh prądu rocznie więcej |
+| Centrala z wbudowaną pompą i osobną pompą powietrze–woda | ok. 25–40 tys. zł netto więcej |
+
+Wady wybranego układu: wymiennik na zamówienie, odporny na chlor, i własne sterowanie. Letnie osuszanie wymaga obejścia, które opisuję na stronie o wentylacji.
+
 ## Elektryka i bezpieczeństwo
 - Moc zainstalowana ok. 30 kW. Szczyt zimą: ok. 17 kW przy pływaniu, ok. 19 kW z jacuzzi po pływaniu. W postoju 1–4 kW.
 - Jacuzzi i pływanie nie razem. Przy dużym poborze sterownik wyłącza kolejno: ładowanie auta, grzałki pompy ciepła, grzałkę ciepłej wody i grzałkę jacuzzi.

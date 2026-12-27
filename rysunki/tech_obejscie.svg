@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="664" viewBox="0 0 1200 664" font-family="Segoe UI, Arial, sans-serif">
+<style>.h{font-size:24px;font-weight:bold;fill:#111}.p{font-size:15px;fill:#333}.b{font-size:17px;font-weight:bold;fill:#111}.d{font-size:22px;font-weight:bold}.s{font-size:15px;fill:#222}</style>
+<rect width="1200" height="664" fill="#fff"/>
+<text x="30" y="42" class="h">Osuszanie latem: obejście wymiennika z mieszaniem</text>
+<text x="30" y="68" class="p">Część powietrza jest chłodzona i osuszana, reszta omija wymiennik. Do hali trafia mieszanka cieplejsza od punktu rosy.</text>
+<rect x="30" y="90" width="880" height="350" fill="#f5f7f8" stroke="#9aa5ab"/><text x="46" y="116" class="b">Maszynownia</text>
+<rect x="940" y="90" width="230" height="350" fill="#eaf6fa" stroke="#9aa5ab"/><text x="956" y="116" class="b">Hala basenowa</text>
+<rect x="910" y="90" width="30" height="350" fill="#c9c9c2" stroke="#888"/>
+<!-- kanaly -->
+<path d="M210 262H280V196H400" fill="none" stroke="#e8842c" stroke-width="26"/>
+<path d="M267 262H280V362H700V275" fill="none" stroke="#e8842c" stroke-width="26"/>
+<path d="M560 196H700V262" fill="none" stroke="#2f86c9" stroke-width="26"/>
+<path d="M760 262H1000" fill="none" stroke="#3a9a5b" stroke-width="30"/><path d="M996 236L1034 262L996 288Z" fill="#3a9a5b"/>
+<rect x="60" y="212" width="150" height="100" fill="#fff" stroke="#333" stroke-width="2"/><text x="135" y="256" class="b" text-anchor="middle">Centrala</text><text x="135" y="280" class="s" text-anchor="middle">ok. 1 100 m³/h</text>
+<rect x="400" y="146" width="160" height="100" fill="#dcecf8" stroke="#1f6aa5" stroke-width="2"/><text x="480" y="180" class="b" text-anchor="middle">Wymiennik</text><text x="480" y="202" class="s" text-anchor="middle">pompy ciepła,</text><text x="480" y="222" class="s" text-anchor="middle">chłodzi i osusza</text>
+<path d="M480 246V292" stroke="#2f86c9" stroke-width="3" stroke-dasharray="6 5"/><text x="492" y="270" class="s">woda do odpływu,</text><text x="492" y="290" class="s">ok. 3–3,5 kg/h</text>
+<rect x="640" y="216" width="120" height="92" fill="#e3f3e8" stroke="#2c7a47" stroke-width="2"/><text x="700" y="258" class="b" text-anchor="middle">Mieszacz</text><text x="700" y="282" class="s" text-anchor="middle">+ czujnik</text>
+<!-- przepustnice -->
+<g stroke="#111" stroke-width="4"><path d="M322 212L346 180"/><path d="M322 378L346 346"/></g>
+<text x="290" y="166" class="s">przepustnica</text><text x="290" y="406" class="s">przepustnica</text>
+<text x="66" y="202" class="d" fill="#c05f0c">29 °C</text>
+<text x="572" y="172" class="d" fill="#1f6aa5">ok. 13 °C</text><text x="572" y="148" class="s">450–550 m³/h</text>
+<text x="430" y="344" class="d" fill="#c05f0c">29 °C, obejście</text><text x="430" y="406" class="s">550–650 m³/h</text>
+<text x="774" y="238" class="d" fill="#2c7a47">≥ 20,5 °C</text>
+<text x="956" y="320" class="s">Hala 29 °C i 55 %:</text><text x="956" y="342" class="s">punkt rosy ok. 19 °C.</text><text x="956" y="372" class="b" fill="#2c7a47">Nawiew cieplejszy,</text><text x="956" y="394" class="b">kanały zostają suche.</text>
+<!-- tryby -->
+<g><rect x="30" y="464" width="367" height="124" fill="#fff" stroke="#2f86c9" stroke-width="2"/><text x="46" y="492" class="b">Lato, okna zamknięte</text><text x="46" y="520" class="s">Obejście otwarte, wymiennik chłodzi.</text><text x="46" y="544" class="s">Przepustnice pilnują temperatury za</text><text x="46" y="568" class="s">mieszaczem: punkt rosy hali + 1–2 °C.</text></g>
+<g><rect x="417" y="464" width="367" height="124" fill="#fff" stroke="#e8842c" stroke-width="2"/><text x="433" y="492" class="b">Zima</text><text x="433" y="520" class="s">Obejście zamknięte. Całe powietrze</text><text x="433" y="544" class="s">idzie przez wymiennik, który teraz grzeje.</text></g>
+<g><rect x="804" y="464" width="366" height="124" fill="#fff" stroke="#3a9a5b" stroke-width="2"/><text x="820" y="492" class="b">Lato, okna otwarte</text><text x="820" y="520" class="s">Czujnik okna wyłącza sprężarkę.</text><text x="820" y="544" class="s">Halę osusza powietrze z zewnątrz.</text></g>
+<text x="30" y="620" class="p">Zimny odcinek od wymiennika do mieszacza jest w szczelnej izolacji. Schemat zasady działania, bez skali.</text>
+<text x="30" y="642" class="p">Przepływy i temperatury są obliczeniowe. Dobór i sterowanie musi sprawdzić projektant wentylacji.</text>
+</svg>
