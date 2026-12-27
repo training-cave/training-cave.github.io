@@ -3,7 +3,7 @@
 - 1 000 m³/h: nawiew do hali
 - 7,4 kg/h: parowanie podczas pływania
 - 50–55 %: wilgotność, zimą 45–50 %
-- 80–141 tys. zł: wentylacja
+- 66–113 tys. zł: wentylacja
 
 ## W skrócie
 
@@ -41,7 +41,7 @@ Chłodnica osusza powietrze, ale wychładza je do ok. 13 °C. Punkt rosy w hali 
 - **Sterowanie:** sprężarka działa według wilgotności, przepustnice według temperatury za mieszaczem. Granica to punkt rosy hali plus 1–2 °C: 20,5 °C przy 55 % wilgotności. Gdy wilgotność rośnie, granica też musi rosnąć.
 - **Zima:** obejście jest zamknięte, a wymiennik grzeje całe powietrze.
 - **Ograniczenie:** pływanie daje ok. 7,4 kg pary na godzinę. W parny dzień przy zamkniętych oknach wilgotność dojdzie do ok. 72–75 %. Szyby i ściany są wtedy ciepłe, więc woda się na nich nie skrapla. Po pływaniu parowanie zatrzymuje pokrywa.
-- **Koszt:** ok. 2,3–4,5 tys. zł netto z czujnikami okien i czujnikiem zewnętrznym. Jest w sumie poniżej.
+- **Koszt:** ok. 3–5,5 tys. zł brutto z czujnikami okien i czujnikiem zewnętrznym. Jest w sumie poniżej.
 - **Do sprawdzenia:** miejsce na mieszacz w maszynowni i zapas ciśnienia centrali.
 
 ## Lato: kiedy otworzyć okna
@@ -90,15 +90,15 @@ Przy 30 °C i 55 % wilgotności woda skrapla się na wszystkim, co ma mniej niż
 ## Koszt wentylacji
 | Pozycja | Materiał | Robocizna | Razem |
 |---|--:|--:|--:|
-| Centrala basenowa z montażem, czerpnia i wyrzutnia | 29,9–38,4 | 3,8–7,5 | 33,7–45,9 |
-| Nawiew hali: kanały i nawiewniki przy szybach | 17,6–35,6 | 7,1–13,4 | 24,6–49,0 |
-| Wywiew hali | 4,0–8,3 | 2,7–5,2 | 6,7–13,5 |
-| Rekuperatory ścienne: fitness i szatnia | 4,5–9,5 | 1,1–2,3 | 5,6–11,8 |
-| Wentylacja maszynowni | 0,6–1,5 | 0,4–0,8 | 1,0–2,3 |
-| Automatyka, obejście wymiennika, tłumiki, projekt i regulacja | 4,0–9,3 | 4,4–9,0 | 8,4–18,3 |
-| **Razem** | **60,5–102,6** | **19,5–38,2** | **80,0–140,8** |
+| Centrala basenowa z montażem, czerpnia i wyrzutnia | 29,9–38,4 | 2,0–3,9 | 31,9–42,3 |
+| Nawiew hali: kanały i nawiewniki przy szybach | 14,0–28,4 | 4,0–7,6 | 18,0–36,0 |
+| Wywiew hali | 3,0–6,3 | 1,8–3,5 | 4,8–9,8 |
+| Rekuperatory ścienne: fitness i szatnia | 3,0–6,3 | 0,5–1,0 | 3,5–7,4 |
+| Wentylacja maszynowni | 0,6–1,5 | 0,2–0,4 | 0,8–1,9 |
+| Automatyka, obejście wymiennika, tłumiki, projekt i regulacja | 4,0–9,3 | 3,0–6,1 | 7,0–15,4 |
+| **Razem** | **54,5–90,2** | **11,5–22,6** | **66,0–112,8** |
 
-Tys. zł netto, grudzień 2026. Dokładność ok. ±20–30 %.
+Tys. zł brutto, grudzień 2026. To szacunek, nie oferta.
 
 ## Pytania, na które szukamy odpowiedzi
 

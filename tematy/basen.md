@@ -3,7 +3,7 @@
 - 15,00 × 2,30 m: niecka
 - 41 m³: wody, głębokość 1,20 m
 - 27 °C: temperatura wody
-- 122–197 tys. zł: niecka, technologia i pokrywa
+- 110–175 tys. zł: niecka, technologia i pokrywa
 
 ## W skrócie
 
@@ -41,12 +41,12 @@ Sprawdziłem też układ bez chloru: aktywny tlen z lampą UV-C.
 | | Chlor (wybrany) | Tlen i UV-C |
 |---|---|---|
 | Dezynfekcja | sprawdzona, działa stale w całej wodzie | słabsza |
-| Materiały w hali | odporne na chlor, droższe | standardowe, ok. 10–30 tys. zł taniej |
-| Urządzenia | stacja pH i Redox | ok. 7–14 tys. zł |
-| Chemia | podstawowy koszt | ok. 1,5–3 tys. zł rocznie więcej |
+| Materiały w hali | odporne na chlor, droższe | standardowe, ok. 12–37 tys. zł taniej |
+| Urządzenia | stacja pH i Redox | ok. 9–17 tys. zł |
+| Chemia | podstawowy koszt | ok. 2–4 tys. zł rocznie więcej |
 | Powrót do drugiego układu | możliwy | chlor zniszczy standardowe materiały |
 
-Kwoty to szacunek netto. Wybrałem chlor, bo jest pewniejszy i nie zamyka drogi do zmiany.
+Kwoty to szacunek brutto. Wybrałem chlor, bo jest pewniejszy i nie zamyka drogi do zmiany.
 
 ## Pokrywa podnoszona pod sufit
 - 3 segmenty 5,05 × 2,46 m, po ok. 35 kg, jeden wał, 12 pasów i silnik ok. 0,25 kW.
@@ -65,19 +65,19 @@ Odwrotna kolejność nie wchodzi w grę: wykop pod nieckę podkopałby gotowe ł
 ## Koszt basenu
 | Pozycja | Materiał | Robocizna | Razem |
 |---|--:|--:|--:|
-| Wykop, podłoże i ocieplenie niecki (XPS) | 6,8 | 6,1–8,5 | 12,9–15,3 |
+| Wykop, podłoże i ocieplenie niecki (XPS) | 6,8 | 3,0–4,2 | 9,8–11,0 |
 | Płyta denna: beton, stal, robocizna | 8,1–9,7 | 3,8–6,3 | 11,9–16,0 |
 | Ściany niecki i wieniec: bloczki, beton, stal | 15,0–17,2 | 6,3–10,7 | 21,3–27,9 |
 | Folia zbrojona 1,5 mm (ok. 86 m²) | 13,1–20,5 | 7,0–9,8 | 20,1–30,3 |
 | Skimmery, dysze, odpływ, lampy, drabinka | 5,6–8,7 | 2,3–4,6 | 7,9–13,3 |
 | Pompa, filtr, rury, uzupełnianie wody | 10,1–20,6 | 4,8–8,0 | 14,9–28,6 |
 | Stacja pH / Redox | 4,0–9,0 | 0,5–1,2 | 4,5–10,2 |
-| Pokrywa z membrany na ramie aluminiowej | 9,3–16,7 | 5,6–10,2 | 14,8–26,9 |
-| Napęd i podnoszenie pokrywy | 7,0–15,0 | 3,5–6,5 | 10,5–21,5 |
-| Rozruch i projekt technologii | 0,8–1,5 | 2,8–5,5 | 3,6–7,0 |
-| **Razem** | **79,7–125,7** | **42,7–71,2** | **122,4–196,9** |
+| Pokrywa z membrany na ramie aluminiowej | 9,3–16,7 | 3,0–5,5 | 12,3–22,2 |
+| Napęd i podnoszenie pokrywy | 4,0–8,6 | 2,0–3,7 | 6,0–12,3 |
+| Rozruch i projekt technologii | 0,8–1,5 | 1,0–2,0 | 1,8–3,5 |
+| **Razem** | **76,7–119,3** | **33,7–55,9** | **110,5–175,2** |
 
-Tys. zł netto, grudzień 2026. Dokładność ok. ±20–30 %.
+Tys. zł brutto, grudzień 2026. To szacunek, nie oferta.
 
 ## Pytania, na które szukamy odpowiedzi
 

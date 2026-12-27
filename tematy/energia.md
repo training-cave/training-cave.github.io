@@ -3,7 +3,7 @@
 - 5 800 kWh: prądu rocznie bez jacuzzi
 - 6 250 kWh: z jacuzzi
 - ok. 10 100 kWh: produkcja PV w roku
-- 125–218 tys. zł: ogrzewanie, PV i elektryka
+- 102–175 tys. zł: ogrzewanie, PV i elektryka
 
 ## Ile kosztuje prąd w roku
 
@@ -63,7 +63,7 @@ Są też centrale basenowe z wbudowaną pompą ciepła. Dobrze osuszają, ale be
 |---|---|
 | Centrala i pompa ciepła powietrze–powietrze (wybrane) | grzeje zimą, latem chłodzi i osusza, bez instalacji wodnej |
 | Centrala z wbudowaną pompą i grzałką | ok. 3 500–4 500 kWh prądu rocznie więcej |
-| Centrala z wbudowaną pompą i osobną pompą powietrze–woda | ok. 25–40 tys. zł netto więcej |
+| Centrala z wbudowaną pompą i osobną pompą powietrze–woda | ok. 31–49 tys. zł brutto więcej |
 
 Wady wybranego układu: wymiennik na zamówienie, odporny na chlor, i własne sterowanie. Letnie osuszanie wymaga obejścia, które opisuję na stronie o wentylacji.
 
@@ -80,28 +80,28 @@ Projekt i pomiary musi wykonać elektryk z uprawnieniami.
 ## Koszt ogrzewania i PV
 | Pozycja | Materiał | Robocizna | Razem |
 |---|--:|--:|--:|
-| Ogrzewanie i osuszanie powietrza: pompa ciepła z wymiennikiem w centrali | 20,0–29,7 | 4,0–7,0 | 24,0–36,7 |
-| Podgrzew wody w basenie: pompa ciepła 12–15 kW | 6,6–12,5 | 1,2–2,5 | 7,8–15,0 |
-| Ciepła woda użytkowa: pompa ciepła 100–150 l | 7,3–10,7 | 1,8–2,6 | 9,1–13,3 |
-| Fitness: klimatyzator 3,5 kW; szatnia: grzejnik | 2,6–5,8 | 1,6–2,7 | 4,2–8,5 |
+| Ogrzewanie i osuszanie powietrza: pompa ciepła z wymiennikiem w centrali | 20,0–29,7 | 2,0–3,5 | 22,0–33,2 |
+| Podgrzew wody w basenie: pompa ciepła 12–15 kW | 6,6–12,5 | 0,5–1,0 | 7,1–13,5 |
+| Ciepła woda użytkowa: pompa ciepła 100–150 l | 5,3–7,8 | 1,0–1,4 | 6,3–9,2 |
+| Fitness: klimatyzator 3,5 kW; szatnia: grzejnik | 2,6–5,8 | 1,2–2,0 | 3,8–7,8 |
 | Sterowanie | 0,5–1,5 | 0,5–1,5 | 1,0–3,0 |
-| PV 10 kWp na gruncie: panele, falownik, konstrukcja, montaż, zabezpieczenia | 28,3–43,5 | 10,0–16,0 | 38,3–59,5 |
-| **Razem** | **65,3–103,7** | **19,1–32,3** | **84,5–136,0** |
+| PV 10 kWp na gruncie: panele, falownik, konstrukcja, montaż, zabezpieczenia | 28,3–43,5 | 8,0–12,8 | 36,3–56,3 |
+| **Razem** | **63,3–100,8** | **13,2–22,2** | **76,5–123,0** |
 
-Tys. zł netto, grudzień 2026. Dokładność ok. ±20–30 %.
+Tys. zł brutto, grudzień 2026. To szacunek, nie oferta.
 
 ## Koszt elektryki
 | Pozycja | Materiał | Robocizna | Razem |
 |---|--:|--:|--:|
-| Uziom i połączenia wyrównawcze | 2,0–4,0 | 1,9–3,9 | 3,9–7,9 |
-| Zasilanie i rozdzielnica | 4,5–10,6 | 2,5–4,9 | 7,0–15,4 |
-| Obwody, gniazda, podłączenie urządzeń | 7,2–13,3 | 7,2–12,2 | 14,4–25,5 |
-| Oświetlenie wewnątrz, na zewnątrz i pod wodą | 4,6–10,6 | 2,7–5,2 | 7,3–15,8 |
-| Sterownik, czujniki, zarządzanie mocą, sieć | 3,9–8,6 | 3,0–6,5 | 6,8–15,1 |
+| Uziom i połączenia wyrównawcze | 1,5–3,0 | 0,8–1,6 | 2,3–4,6 |
+| Zasilanie i rozdzielnica | 3,0–7,0 | 1,2–2,4 | 4,2–9,4 |
+| Obwody, gniazda, podłączenie urządzeń | 6,0–11,1 | 3,5–6,0 | 9,5–17,0 |
+| Oświetlenie wewnątrz, na zewnątrz i pod wodą | 3,0–6,9 | 1,8–3,5 | 4,8–10,3 |
+| Sterownik, czujniki, zarządzanie mocą, sieć | 3,0–6,7 | 1,0–2,2 | 4,0–8,9 |
 | Pomiary odbiorcze | – | 1,0–2,0 | 1,0–2,0 |
-| **Razem** | **22,2–47,0** | **18,3–34,7** | **40,5–81,7** |
+| **Razem** | **16,5–34,6** | **9,3–17,6** | **25,8–52,2** |
 
-Tys. zł netto, grudzień 2026. Dokładność ok. ±20–30 %.
+Tys. zł brutto, grudzień 2026. To szacunek, nie oferta.
 
 ## Pytania, na które szukamy odpowiedzi
 

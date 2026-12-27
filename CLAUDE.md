@@ -10,7 +10,7 @@ Koncepcja prywatnego, całorocznego basenu treningowego z fitness w osobnym budy
 
 - Odpowiadaj po polsku, krótko i prostym językiem.
 - Najpierw ustal, co użytkownik chce zmienić: wymiary, budżet, działkę, technologię. Brakujące dane zapytaj, nie zgaduj.
-- Koszty podawaj netto, jako przedział, osobno materiał i robocizna, z datą i źródłem. Szacunek nazywaj szacunkiem.
+- Koszty podawaj brutto, jako przedział, osobno materiał i robocizna, z datą i źródłem. Szacunek nazywaj szacunkiem.
 - Projekt to samodzielna inwestycja z własną PV 10 kWp. Energię licz z PV w net-billingu.
 - Pamiętaj, że wilgoć decyduje o ścianach, oknach i wentylacji. Przy każdej zmianie sprawdź ryzyko kondensacji.
 - Konstrukcję, elektrykę i wentylację musi sprawdzić projektant z uprawnieniami. Napisz o tym, gdy zmiana ich dotyczy.
@@ -24,7 +24,7 @@ Gdy praca da coś przydatnego dla innych (nowa cena, lepsze rozwiązanie, wykryt
 Kategoria:
 Tytuł:
 Opis (2–3 zdania):
-Kwota netto i data ceny:
+Kwota brutto i data ceny:
 Link do źródła:
 Nick:
 ```

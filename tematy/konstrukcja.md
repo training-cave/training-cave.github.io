@@ -3,7 +3,7 @@
 - 18 + 20 cm: silikat i styropian grafitowy
 - 7,20 m: rozpiętość dachu bez podpór
 - 0,14: U dachu, W/(m²K)
-- 344–409 tys. zł: konstrukcja, okna i elewacje
+- 302–356 tys. zł: konstrukcja, okna i elewacje
 
 ## W skrócie
 
@@ -64,17 +64,17 @@ Styropian idzie bez przerwy aż pod płytę dachową. Dolna blacha płyty ma nac
 ## Koszt konstrukcji
 | Pozycja | Materiał | Robocizna | Razem |
 |---|--:|--:|--:|
-| Fundamenty: roboty ziemne, ławy, ściany fundamentowe, izolacja | 17,5–22,1 | 15,0–21,0 | 32,5–43,0 |
-| Posadzka na gruncie: chudziak, XPS 15 cm, jastrych | 11,6–13,9 | 6,6–8,3 | 18,2–22,2 |
+| Fundamenty: roboty ziemne, ławy, ściany fundamentowe, izolacja | 15,0–18,9 | 10,0–13,9 | 25,0–32,9 |
+| Posadzka na gruncie: chudziak, XPS 15 cm, jastrych | 10,0–11,9 | 5,0–6,3 | 15,0–18,2 |
 | Ściany: silikat 18 cm, słupy, wieńce i nadproża z żelbetu | 11,0–13,3 | 12,2–14,7 | 23,2–27,9 |
-| Dźwigary i płatwie z drewna klejonego z montażem | 19,0–20,0 | 9,9 | 29,0–30,0 |
+| Dźwigary i płatwie z drewna klejonego z montażem | 19,0–20,0 | 8,0 | 27,0–28,0 |
 | Dach: płyty PIR 160 mm (ok. 149 m²), obróbki, rynna, wsporniki okapu | 44,6–45,1 | 18,6–19,1 | 63,2–64,2 |
-| Ocieplenie EPS grafit 20 cm z tynkiem (ok. 123 m²), ościeża | 13,8–17,7 | 11,1–15,9 | 24,9–33,5 |
-| Okładziny i paroizolacja od środka, folia sufitu, ściany działowe | 15,7–22,9 | 10,4–15,9 | 26,1–38,9 |
-| Rusztowania i zabezpieczenie na zimę | 0,9–1,7 | 5,6–7,2 | 6,5–8,9 |
-| **Razem** | **134,1–156,7** | **89,5–112,0** | **223,6–268,7** |
+| Ocieplenie EPS grafit 20 cm z tynkiem (ok. 123 m²), ościeża | 13,8–17,7 | 5,0–7,1 | 18,8–24,8 |
+| Okładziny i paroizolacja od środka, folia sufitu, ściany działowe | 15,7–22,9 | 5,0–7,7 | 20,7–30,6 |
+| Rusztowania i zabezpieczenie na zimę | 0,9–1,7 | – | 0,9–1,7 |
+| **Razem** | **130,0–151,6** | **63,8–76,8** | **193,8–228,4** |
 
-Tys. zł netto, grudzień 2026. Dokładność ok. ±20–30 %.
+Tys. zł brutto, grudzień 2026. To szacunek, nie oferta.
 
 ## Koszt okien, drzwi i elewacji
 | Pozycja | Materiał | Robocizna | Razem |
@@ -83,10 +83,10 @@ Tys. zł netto, grudzień 2026. Dokładność ok. ±20–30 %.
 | Drzwi harmonijkowe 5,0 m i 2,0 m (aluminium, 3 szyby) | 30,5 | 2,0 | 32,5 |
 | Drzwi zewnętrzne i wewnętrzne, okno fitness – hala | 6,2 | 2,1 | 8,4 |
 | Rolety zewnętrzne ze sterowaniem | 15,5–29,4 | 3,5–6,2 | 19,0–35,6 |
-| Okap, deska elewacyjna, obróbki, rusztowanie | 19,7–21,6 | 13,4–14,8 | 33,1–36,3 |
-| **Razem** | **94,8–110,6** | **25,9–29,9** | **120,7–140,5** |
+| Okap, deska elewacyjna, obróbki, rusztowanie | 15,0–16,4 | 6,0–6,6 | 21,0–23,0 |
+| **Razem** | **90,1–105,4** | **18,5–21,8** | **108,6–127,2** |
 
-Tys. zł netto, grudzień 2026. Dokładność ok. ±20–30 %.
+Tys. zł brutto, grudzień 2026. To szacunek, nie oferta.
 
 ## Pytania, na które szukamy odpowiedzi
 

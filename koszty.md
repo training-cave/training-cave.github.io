@@ -1,24 +1,24 @@
 # Koszty – szacunek
 
-Stan: grudzień 2026, kwoty **netto**, zaokrąglone, dokładność ok. ±20–30 %. To cenniki i szacunki, nie wynik przetargu.
+Stan: grudzień 2026, kwoty **brutto** (z VAT), zaokrąglone. To szacunek autora, nie oferty ani wynik przetargu.
 
-| Część | tys. zł netto |
+| Część | tys. zł brutto |
 |---|--:|
-| Fundamenty, ściany, dach | 224–269 |
-| Okna, drzwi, elewacje | 102–105 |
+| Fundamenty, ściany, dach | 194–228 |
+| Okna, drzwi, elewacje | 90–92 |
 | Rolety zewnętrzne | 19–36 |
-| Niecka i technologia basenu | 97–149 |
-| Pokrywa basenu z napędem | 25–48 |
-| Wentylacja i osuszanie | 80–141 |
-| Ogrzewanie i pompy ciepła | 46–77 |
-| Fotowoltaika 10 kWp na gruncie | 38–60 |
-| Elektryka i automatyka | 41–82 |
-| Woda i kanalizacja | 20–40 |
-| Wykończenie wnętrz | 81–136 |
-| Projekty, pozwolenie, nadzór | 23–28 |
-| **Razem** | **ok. 795–1 169** |
+| Niecka i technologia basenu | 92–141 |
+| Pokrywa basenu z napędem | 18–34 |
+| Wentylacja i osuszanie | 66–113 |
+| Ogrzewanie i pompy ciepła | 40–67 |
+| Fotowoltaika 10 kWp na gruncie | 36–56 |
+| Elektryka i automatyka | 26–52 |
+| Woda i kanalizacja | 11–23 |
+| Wykończenie wnętrz | 57–95 |
+| Projekty, pozwolenie, nadzór | 18–22 |
+| **Razem** | **ok. 667–959** |
 
-To ok. 6,5–9,5 tys. zł netto za m² wnętrza. Bez jacuzzi, sprzętu fitness i zagospodarowania ogrodu.
+To ok. 5,5–7,8 tys. zł brutto za m² wnętrza. Bez jacuzzi, sprzętu fitness i zagospodarowania ogrodu.
 
 ## Gdzie najbardziej przyda się pomoc
 
