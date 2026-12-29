@@ -1,0 +1,140 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1500' height='1270' viewBox='0 0 1500 1270' font-family='Segoe UI, Arial, sans-serif'>
+<style>.h{font-size:19px;font-weight:bold;fill:#111}.b{font-size:14.5px;font-weight:bold;fill:#111}.n{font-size:12.5px;fill:#222}.t{font-size:12px;font-weight:600;fill:#111;stroke:#fff;stroke-width:3.5px;paint-order:stroke}.m{font-size:11px;fill:#333;stroke:#fff;stroke-width:3px;paint-order:stroke}.r{font-size:11.5px;font-weight:bold;fill:#c0392b;stroke:#fff;stroke-width:3px;paint-order:stroke}.q{font-size:11.5px;font-weight:bold;fill:#1b4f72}</style>
+<defs><pattern id='mur' width='22' height='14' patternUnits='userSpaceOnUse'><rect width='22' height='14' fill='#e4e4dd'/><path d='M0 0H22M0 7H22M0 0V7M11 7V14' stroke='#aaa79a' stroke-width='0.8'/></pattern><pattern id='zb' width='10' height='10' patternUnits='userSpaceOnUse'><rect width='10' height='10' fill='#c7cbce'/><circle cx='3' cy='4' r='0.9' fill='#7f8a91'/><circle cx='8' cy='8' r='0.7' fill='#7f8a91'/></pattern><pattern id='blk' width='16' height='9' patternUnits='userSpaceOnUse'><rect width='16' height='9' fill='#b6bdc4'/><path d='M0 .5H16M8 0V4.5M0 4.5H16M0 4.5V9' stroke='#6b7680' stroke-width='0.7'/></pattern><pattern id='eps' width='7' height='7' patternUnits='userSpaceOnUse'><rect width='7' height='7' fill='#e3e7ea'/><circle cx='2' cy='2' r='0.8' fill='#98a4ad'/><circle cx='5.5' cy='5.5' r='0.7' fill='#98a4ad'/></pattern><pattern id='xps' width='8' height='8' patternUnits='userSpaceOnUse'><rect width='8' height='8' fill='#f5d0e6'/><path d='M0 8L8 0' stroke='#d98cbf' stroke-width='0.8'/></pattern><pattern id='grn' width='12' height='12' patternUnits='userSpaceOnUse'><rect width='12' height='12' fill='#f3e9d3'/><circle cx='3' cy='3' r='0.8' fill='#c5a46d'/><circle cx='9' cy='8' r='0.8' fill='#c5a46d'/></pattern><pattern id='zas' width='9' height='9' patternUnits='userSpaceOnUse'><rect width='9' height='9' fill='#f9ecb8'/><circle cx='2' cy='2' r='0.8' fill='#b7950b'/><circle cx='6' cy='6' r='0.7' fill='#b7950b'/></pattern><pattern id='gz' width='22' height='22' patternUnits='userSpaceOnUse'><rect width='22' height='22' fill='#dde3e7'/><path d='M0 0H22M0 0V22' stroke='#b3bec6' stroke-width='0.8'/></pattern><pattern id='gu' width='8' height='8' patternUnits='userSpaceOnUse'><rect width='8' height='8' fill='#c3cace'/><circle cx='2' cy='2' r='0.9' fill='#98a4aa'/><circle cx='6' cy='6' r='0.8' fill='#dfe4e6'/></pattern><pattern id='lm' width='8' height='6' patternUnits='userSpaceOnUse'><rect width='8' height='6' fill='#f3e3c8'/><rect width='8' height='3.4' fill='#c99a62'/></pattern><pattern id='lu' width='46' height='30' patternUnits='userSpaceOnUse'><rect width='46' height='30' fill='#80868a'/><path d='M0 0H46M0 0V30M0 10H30M30 0V30M14 10V30' stroke='#5c6266' stroke-width='0.9'/></pattern><pattern id='tr' width='7' height='7' patternUnits='userSpaceOnUse'><rect width='7' height='7' fill='#5f9b46'/><path d='M1 6L2.5 1M4 7L5.5 2' stroke='#a5d182' stroke-width='1'/></pattern><marker id='ar' markerWidth='9' markerHeight='9' refX='7' refY='4' orient='auto'><path d='M0 0L8 4L0 8z' fill='#c0392b'/></marker><marker id='an' markerWidth='9' markerHeight='9' refX='7' refY='4' orient='auto'><path d='M0 0L8 4L0 8z' fill='#1b4f72'/></marker></defs>
+<rect width='1500' height='1270' fill='#fff'/><text x='30' y='36' class='h'>Training Cave, wersja P – WC i prysznic</text><text x='30' y='60' class='n'>Koncepcja. WC i prysznic po 1,00 × 1,60 m w świetle, wejścia z przejścia N 1,05 m. Ścianki z płyty HPL kompakt 12 mm na słupkach, okucia A4.</text>
+<text x='30' y='96' class='b' text-anchor='start'>A. Rzut</text>
+<rect x='80' y='134' width='600' height='36' fill='url(#mur)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='104' y='170' width='576' height='710' fill='url(#gz)' stroke='#555'/>
+<rect x='104' y='170' width='36' height='710' fill='url(#mur)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='104' y='180' width='36' height='160' fill='#fff' stroke='#333'/>
+<text x='122' y='260' class='m' text-anchor='middle' style='' transform='rotate(-90 122 260)'>drzwi szatni</text>
+<rect x='300' y='810' width='380' height='70' fill='#a9d6f0' stroke='#1f6fb2' stroke-width='1.2'/>
+<rect x='250' y='760' width='430' height='50' fill='#dfe3e6' stroke='#2c3e50' stroke-width='1.1'/>
+<text x='510' y='854' class='t' text-anchor='middle' style='' >niecka</text>
+<rect x='142' y='742' width='438' height='28' fill='url(#tr)' stroke='none'/>
+<rect x='140' y='720' width='440' height='20' fill='#aab4ba' stroke='#333'/>
+<rect x='340' y='380' width='20' height='360' fill='#aab4ba' stroke='#333'/>
+<rect x='560' y='380' width='20' height='360' fill='#aab4ba' stroke='#333'/>
+<rect x='140' y='380' width='24' height='20' fill='#aab4ba' stroke='#333'/>
+<rect x='314' y='380' width='66' height='20' fill='#aab4ba' stroke='#333'/>
+<rect x='540' y='380' width='40' height='20' fill='#aab4ba' stroke='#333'/>
+<polyline points='164,390 202,334 240,390' stroke-linejoin='round' fill='none' stroke='#222' stroke-width='3'/>
+<rect x='140' y='690' width='200' height='30' fill='#d6dbe0' stroke='#333'/>
+<rect x='204' y='586' width='72' height='104' rx='34' fill='#fff' stroke='#333'/>
+<rect x='140' y='514' width='44' height='80' fill='#fff' stroke='#333'/>
+<rect x='370' y='694' width='180' height='16' fill='#5d6d7e' stroke='#222'/>
+<circle cx='396' cy='560' r='22' fill='#fff' stroke='#1f6fb2' stroke-width='2'/>
+<line x1='440' y1='510' x2='440' y2='650' stroke='#1b4f72' stroke-width='1.8' marker-end='url(#an)'/>
+<line x1='490' y1='510' x2='490' y2='650' stroke='#1b4f72' stroke-width='1.8' marker-end='url(#an)'/>
+<text x='260' y='454' class='t' text-anchor='middle' style='' >WC 1,00 × 1,60</text>
+<text x='460' y='454' class='t' text-anchor='middle' style='' >PRYSZNIC</text>
+<text x='460' y='482' class='t' text-anchor='middle' style='' >1,00 × 1,60</text>
+<text x='370' y='240' class='t' text-anchor='middle' style='' >przejście N 1,05</text>
+<text x='460' y='682' class='m' text-anchor='middle' style='' >spadek 2 %</text>
+<line x1='140' y1='926' x2='340' y2='926' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='136' y1='930' x2='144' y2='922' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='336' y1='930' x2='344' y2='922' stroke='#c0392b' stroke-width='1.1'/>
+<text x='240' y='921' class='r' text-anchor='middle' style='' >1,00</text>
+<line x1='360' y1='926' x2='560' y2='926' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='356' y1='930' x2='364' y2='922' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='556' y1='930' x2='564' y2='922' stroke='#c0392b' stroke-width='1.1'/>
+<text x='460' y='921' class='r' text-anchor='middle' style='' >1,00</text>
+<line x1='634' y1='400' x2='634' y2='720' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='630' y1='404' x2='638' y2='396' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='630' y1='724' x2='638' y2='716' stroke='#c0392b' stroke-width='1.1'/>
+<text x='629' y='560' class='r' text-anchor='middle' transform='rotate(-90 629 560)'>1,60</text>
+<line x1='634' y1='170' x2='634' y2='380' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='630' y1='174' x2='638' y2='166' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='630' y1='384' x2='638' y2='376' stroke='#c0392b' stroke-width='1.1'/>
+<text x='629' y='275' class='r' text-anchor='middle' transform='rotate(-90 629 275)'>1,05</text>
+<line x1='164' y1='314' x2='314' y2='314' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='160' y1='318' x2='168' y2='310' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='310' y1='318' x2='318' y2='310' stroke='#c0392b' stroke-width='1.1'/>
+<text x='239' y='309' class='r' text-anchor='middle' style='' >0,75</text>
+<line x1='380' y1='314' x2='540' y2='314' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='376' y1='318' x2='384' y2='310' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='536' y1='318' x2='544' y2='310' stroke='#c0392b' stroke-width='1.1'/>
+<text x='460' y='309' class='r' text-anchor='middle' style='' >0,80</text>
+<line x1='240' y1='706' x2='150' y2='730' stroke='#1b4f72' stroke-width='1'/><circle cx='240' cy='706' r='2.4' fill='#1b4f72'/>
+<circle cx='150' cy='730' r='9.5' fill='#fff' stroke='#1b4f72' stroke-width='1.6'/><text x='150' y='734' class='q' text-anchor='middle'>1</text>
+<line x1='162' y1='554' x2='92' y2='554' stroke='#1b4f72' stroke-width='1'/><circle cx='162' cy='554' r='2.4' fill='#1b4f72'/>
+<circle cx='92' cy='554' r='9.5' fill='#fff' stroke='#1b4f72' stroke-width='1.6'/><text x='92' y='558' class='q' text-anchor='middle'>2</text>
+<line x1='396' y1='560' x2='456' y2='560' stroke='#1b4f72' stroke-width='1'/><circle cx='396' cy='560' r='2.4' fill='#1b4f72'/>
+<circle cx='456' cy='560' r='9.5' fill='#fff' stroke='#1b4f72' stroke-width='1.6'/><text x='456' y='564' class='q' text-anchor='middle'>3</text>
+<line x1='460' y1='702' x2='550' y2='736' stroke='#1b4f72' stroke-width='1'/><circle cx='460' cy='702' r='2.4' fill='#1b4f72'/>
+<circle cx='550' cy='736' r='9.5' fill='#fff' stroke='#1b4f72' stroke-width='1.6'/><text x='550' y='740' class='q' text-anchor='middle'>4</text>
+<circle cx='350' cy='570' r='9.5' fill='#fff' stroke='#1b4f72' stroke-width='1.6'/><text x='350' y='574' class='q' text-anchor='middle'>5</text>
+<line x1='360' y1='756' x2='360' y2='802' stroke='#1b4f72' stroke-width='1'/><circle cx='360' cy='756' r='2.4' fill='#1b4f72'/>
+<circle cx='360' cy='802' r='9.5' fill='#fff' stroke='#1b4f72' stroke-width='1.6'/><text x='360' y='806' class='q' text-anchor='middle'>6</text>
+<text x='760' y='96' class='b' text-anchor='start'>B. Widok od przejścia N (patrząc na S)</text>
+<rect x='967.5' y='128' width='412.5' height='372' fill='#eef6fb' stroke='#777'/>
+<rect x='1222.5' y='137' width='157.5' height='363' fill='#aab4ba' stroke='#333'/>
+<rect x='1050' y='170' width='172.5' height='330' fill='#aab4ba' stroke='#333'/>
+<rect x='1249.5' y='192.5' width='112.5' height='304.5' fill='#d8dee2' stroke='#222' stroke-width='1.6'/>
+<line x1='1305.75' y1='497' x2='1305.75' y2='192.5' stroke='#222'/>
+<rect x='1080' y='185' width='120' height='315' fill='#cfe2ea' stroke='#222'/>
+<rect x='1380' y='117.5' width='27' height='382.5' fill='url(#mur)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='967.5' y='119' width='412.5' height='9' fill='#c08a4e' stroke='#6b4520' stroke-width='0.6'/>
+<text x='1306.5' y='320' class='t' text-anchor='middle' style='' >drzwi</text>
+<text x='1306.5' y='341' class='t' text-anchor='middle' style='' >składane 0,75</text>
+<text x='1140' y='320' class='t' text-anchor='middle' style='' >wejście 0,80</text>
+<text x='1140' y='341' class='t' text-anchor='middle' style='' >bez drzwi</text>
+<text x='1009.5' y='320' class='m' text-anchor='middle' style='' >hala</text>
+<line x1='1417.5' y1='137' x2='1431.5' y2='137' stroke='#c0392b' stroke-width='1.2'/><text x='1435.5' y='141' class='r' text-anchor='start'>+2,42</text>
+<line x1='1417.5' y1='500' x2='1431.5' y2='500' stroke='#c0392b' stroke-width='1.2'/><text x='1435.5' y='504' class='r' text-anchor='start'>0,00</text>
+<text x='990' y='530' class='b' text-anchor='middle' style='' >E</text>
+<text x='1393.5' y='530' class='b' text-anchor='middle' style='' >W</text>
+<text x='760' y='590' class='b' text-anchor='start'>C. Przekrój przez WC (x = 6,35)</text>
+<rect x='773' y='695' width='30' height='396' fill='url(#eps)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='803' y='689' width='27' height='402' fill='url(#mur)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='830' y='1070' width='442.5' height='12' fill='#dfe3e6' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='1272.5' y='1070' width='37.5' height='52.5' fill='url(#zb)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='1310' y='1092.5' width='75' height='30' fill='#a9d6f0' stroke='#1f6fb2' stroke-width='1.2'/>
+<polygon points='806,690.2 1385,661.25 1385,607.25 806,636.2' fill='#ecdcc0' stroke='#8a6a3a' stroke-width='1.1'/>
+<polygon points='830,698 987.5,690.13 987.5,681.13 830,689' fill='#c08a4e' stroke='#6b4520' stroke-width='0.6'/>
+<rect x='908' y='695' width='69' height='34.5' fill='#efdcc0' stroke='#8a6a3a'/>
+<rect x='918.5' y='696.5' width='48' height='27' fill='#fbe3d0' stroke='#e8802f' stroke-width='2'/>
+<text x='834.5' y='752' class='m' text-anchor='start' style='' >wywiew, +2,27</text>
+<rect x='987.5' y='707' width='15' height='55.5' fill='#aab4ba' stroke='#333'/>
+<rect x='1242.5' y='707' width='15' height='363' fill='#aab4ba' stroke='#333'/>
+<rect x='987.5' y='707' width='270' height='3' fill='#aab4ba' stroke='#333'/>
+<rect x='993.5' y='762.5' width='3' height='304.5' fill='#d8dee2' stroke='#222' stroke-dasharray='4 3'/>
+<rect x='1220' y='897.5' width='22.5' height='172.5' fill='#d6dbe0' stroke='#333'/>
+<rect x='1142' y='1007' width='78' height='27' fill='#fff' stroke='#333'/>
+<rect x='1088' y='938' width='60' height='12' fill='#fff' stroke='#333'/>
+<rect x='1107.5' y='707' width='18' height='6' fill='#fff' stroke='#e8802f' stroke-width='2'/>
+<line x1='1116.5' y1='707' x2='1116.5' y2='687.5' stroke='#e8802f' stroke-width='5'/>
+<line x1='1116.5' y1='687.5' x2='966.5' y2='702.5' stroke='#e8802f' stroke-width='5'/>
+<rect x='1259' y='1043' width='21' height='27' fill='url(#tr)' stroke='none'/>
+<text x='1115' y='845' class='t' text-anchor='middle' style='' >WC</text>
+<text x='908' y='890' class='t' text-anchor='middle' style='' >przejście N</text>
+<text x='1130' y='728' class='m' text-anchor='middle' style='' >zawór ø100, 40 m³/h</text>
+<text x='1347.5' y='1112' class='m' text-anchor='middle' style='' >woda</text>
+<text x='1085' y='650' class='m' text-anchor='middle' style='' >dźwigar w tle</text>
+<line x1='1392.5' y1='707' x2='1406.5' y2='707' stroke='#c0392b' stroke-width='1.2'/><text x='1410.5' y='711' class='r' text-anchor='start'>+2,40 strop WC</text>
+<line x1='1392.5' y1='1070' x2='1406.5' y2='1070' stroke='#c0392b' stroke-width='1.2'/><text x='1410.5' y='1074' class='r' text-anchor='start'>0,00</text>
+<line x1='1392.5' y1='762.5' x2='1406.5' y2='762.5' stroke='#c0392b' stroke-width='1.2'/><text x='1410.5' y='766.5' class='r' text-anchor='start'>+2,05 drzwi</text>
+<line x1='830' y1='1122.5' x2='987.5' y2='1122.5' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='826' y1='1126.5' x2='834' y2='1118.5' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='983.5' y1='1126.5' x2='991.5' y2='1118.5' stroke='#c0392b' stroke-width='1.1'/>
+<text x='908.75' y='1117.5' class='r' text-anchor='middle' style='' >1,05</text>
+<line x1='1002.5' y1='1122.5' x2='1242.5' y2='1122.5' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='998.5' y1='1126.5' x2='1006.5' y2='1118.5' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='1238.5' y1='1126.5' x2='1246.5' y2='1118.5' stroke='#c0392b' stroke-width='1.1'/>
+<text x='1122.5' y='1117.5' class='r' text-anchor='middle' style='' >1,60</text>
+<line x1='1257.5' y1='1122.5' x2='1310' y2='1122.5' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='1253.5' y1='1126.5' x2='1261.5' y2='1118.5' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='1306' y1='1126.5' x2='1314' y2='1118.5' stroke='#c0392b' stroke-width='1.1'/>
+<text x='1283.75' y='1117.5' class='r' text-anchor='middle' style='' >0,35</text>
+<text x='30' y='1000' class='b' text-anchor='start'>Oznaczenia</text>
+<text x='30' y='1026' class='n'><tspan font-weight='bold' fill='#1b4f72'>1</tspan> miska wisząca na stelażu 15 cm przy ściance S, spłuczka z klapą rewizyjną</text>
+<text x='30' y='1047' class='n'><tspan font-weight='bold' fill='#1b4f72'>2</tspan> umywalka 40 × 22 na ścianie fitness, przed miską 0,93 m wolnego miejsca</text>
+<text x='30' y='1068' class='n'><tspan font-weight='bold' fill='#1b4f72'>3</tspan> deszczownica i bateria z termostatem na ściance WC</text>
+<text x='30' y='1089' class='n'><tspan font-weight='bold' fill='#1b4f72'>4</tspan> odpływ liniowy 0,90 przy ściance S, odprowadzenie d75</text>
+<text x='30' y='1110' class='n'><tspan font-weight='bold' fill='#1b4f72'>5</tspan> ścianki HPL 12 mm, słupki i okucia A4, rezerwa na rzucie 10 cm</text>
+<text x='30' y='1131' class='n'><tspan font-weight='bold' fill='#1b4f72'>6</tspan> sztuczna trawa w donicy na całej długości ścianki, bez kontaktu z wodą</text>
+<text x='700' y='1160' class='n' text-anchor='start'>WC zamknięte stropem HPL na +2,40, drzwi z podcięciem 3 cm (dopływ powietrza). Prysznic otwarty od góry, ścianki +2,20.</text>
+<text x='700' y='1181' class='n' text-anchor='start'>Posadzka: gres R11, klasa B, hydroizolacja podpłytkowa wywinięta 15 cm. Od strony hali na ściankach panele jak łupek.</text>
+<text x='700' y='1202' class='n' text-anchor='start'>Ścianka S stoi na posadzce hali, 0,35 m od wody. Nie opierać jej na krawędzi niecki.</text>
+<text x='700' y='1223' class='n' text-anchor='start'>Drzwi składane, wysokości ścianek i odpływ liniowy – propozycja, do potwierdzenia w ofercie kabiny.</text>
+</svg>

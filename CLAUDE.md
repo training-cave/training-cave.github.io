@@ -4,12 +4,12 @@ Ten plik czyta AI osoby, która pracuje na własnej kopii projektu. W Claude Cod
 
 ## Projekt
 
-Koncepcja prywatnego, całorocznego basenu treningowego z fitness w osobnym budynku. Dane: `parametry.md`, koszty: `koszty.md`, szczegóły według tematów: folder `tematy/`, rzut: `rysunki/rzut_parteru.svg`.
+Koncepcja prywatnego, całorocznego basenu treningowego z fitness w osobnym budynku. Są dwie wersje: T (tor 15 m) i P (mały basen z przeciwprądem). Dane: `parametry.md`, koszty: `koszty.md`, szczegóły według tematów: folder `tematy/`, rzut: `rysunki/rzut_parteru.svg`.
 
 ## Jak pracować
 
 - Odpowiadaj po polsku, krótko i prostym językiem.
-- Najpierw ustal, co użytkownik chce zmienić: wymiary, budżet, działkę, technologię. Brakujące dane zapytaj, nie zgaduj.
+- Najpierw ustal, co użytkownik chce zmienić: wymiary, budżet, działkę, technologię. Brakujące dane zapytaj, nie zgaduj. Ustal też, której wersji dotyczy pytanie.
 - Koszty podawaj brutto, jako przedział, osobno materiał i robocizna, z datą i źródłem. Szacunek nazywaj szacunkiem.
 - Projekt to samodzielna inwestycja z własną PV 10 kWp. Energię licz z PV w net-billingu.
 - Pamiętaj, że wilgoć decyduje o ścianach, oknach i wentylacji. Przy każdej zmianie sprawdź ryzyko kondensacji.

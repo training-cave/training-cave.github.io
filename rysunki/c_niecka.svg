@@ -1,0 +1,212 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1500' height="1440" viewBox="0 0 1500 1440" font-family='Segoe UI, Arial, sans-serif'>
+<style>.h{font-size:19px;font-weight:bold;fill:#111}.b{font-size:14.5px;font-weight:bold;fill:#111}.n{font-size:12.5px;fill:#222}.t{font-size:12px;font-weight:600;fill:#111;stroke:#fff;stroke-width:3.5px;paint-order:stroke}.m{font-size:11px;fill:#333;stroke:#fff;stroke-width:3px;paint-order:stroke}.r{font-size:11.5px;font-weight:bold;fill:#c0392b;stroke:#fff;stroke-width:3px;paint-order:stroke}.q{font-size:11.5px;font-weight:bold;fill:#1b4f72}</style>
+<defs><pattern id='mur' width='22' height='14' patternUnits='userSpaceOnUse'><rect width='22' height='14' fill='#e4e4dd'/><path d='M0 0H22M0 7H22M0 0V7M11 7V14' stroke='#aaa79a' stroke-width='0.8'/></pattern><pattern id='zb' width='10' height='10' patternUnits='userSpaceOnUse'><rect width='10' height='10' fill='#c7cbce'/><circle cx='3' cy='4' r='0.9' fill='#7f8a91'/><circle cx='8' cy='8' r='0.7' fill='#7f8a91'/></pattern><pattern id='blk' width='16' height='9' patternUnits='userSpaceOnUse'><rect width='16' height='9' fill='#b6bdc4'/><path d='M0 .5H16M8 0V4.5M0 4.5H16M0 4.5V9' stroke='#6b7680' stroke-width='0.7'/></pattern><pattern id='eps' width='7' height='7' patternUnits='userSpaceOnUse'><rect width='7' height='7' fill='#e3e7ea'/><circle cx='2' cy='2' r='0.8' fill='#98a4ad'/><circle cx='5.5' cy='5.5' r='0.7' fill='#98a4ad'/></pattern><pattern id='xps' width='8' height='8' patternUnits='userSpaceOnUse'><rect width='8' height='8' fill='#f5d0e6'/><path d='M0 8L8 0' stroke='#d98cbf' stroke-width='0.8'/></pattern><pattern id='grn' width='12' height='12' patternUnits='userSpaceOnUse'><rect width='12' height='12' fill='#f3e9d3'/><circle cx='3' cy='3' r='0.8' fill='#c5a46d'/><circle cx='9' cy='8' r='0.8' fill='#c5a46d'/></pattern><pattern id='zas' width='9' height='9' patternUnits='userSpaceOnUse'><rect width='9' height='9' fill='#f9ecb8'/><circle cx='2' cy='2' r='0.8' fill='#b7950b'/><circle cx='6' cy='6' r='0.7' fill='#b7950b'/></pattern><pattern id='gz' width='22' height='22' patternUnits='userSpaceOnUse'><rect width='22' height='22' fill='#dde3e7'/><path d='M0 0H22M0 0V22' stroke='#b3bec6' stroke-width='0.8'/></pattern><pattern id='gu' width='8' height='8' patternUnits='userSpaceOnUse'><rect width='8' height='8' fill='#c3cace'/><circle cx='2' cy='2' r='0.9' fill='#98a4aa'/><circle cx='6' cy='6' r='0.8' fill='#dfe4e6'/></pattern><pattern id='lm' width='8' height='6' patternUnits='userSpaceOnUse'><rect width='8' height='6' fill='#f3e3c8'/><rect width='8' height='3.4' fill='#c99a62'/></pattern><pattern id='lu' width='46' height='30' patternUnits='userSpaceOnUse'><rect width='46' height='30' fill='#80868a'/><path d='M0 0H46M0 0V30M0 10H30M30 0V30M14 10V30' stroke='#5c6266' stroke-width='0.9'/></pattern><pattern id='tr' width='7' height='7' patternUnits='userSpaceOnUse'><rect width='7' height='7' fill='#5f9b46'/><path d='M1 6L2.5 1M4 7L5.5 2' stroke='#a5d182' stroke-width='1'/></pattern><marker id='ar' markerWidth='9' markerHeight='9' refX='7' refY='4' orient='auto'><path d='M0 0L8 4L0 8z' fill='#c0392b'/></marker><marker id='an' markerWidth='9' markerHeight='9' refX='7' refY='4' orient='auto'><path d='M0 0L8 4L0 8z' fill='#1b4f72'/></marker></defs>
+<rect width='1500' height='1560' fill='#fff'/><text x='30' y='36' class='h'>Training Cave, wersja P – niecka 5,50 × 3,00 m: przekrój i detale krawędzi</text><text x='30' y='60' class='n'>Koncepcja, grudzień 2026. Woda 1,60 m (do potwierdzenia), lustro 0,15 m pod posadzką. Podniesiona podłoga i kanał powrotny przeciwprądu.</text>
+<text x='30' y='96' class='b' text-anchor='start'>A. Przekrój podłużny W–E (y = 4,7)</text>
+<rect x='13.56' y='229.08' width='1341.6' height='388.72' fill='url(#grn)' stroke='none'/>
+<rect x='60' y='153.4' width='30.96' height='129' fill='url(#mur)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='1346.56' y='153.4' width='8.6' height='129' fill='url(#mur)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='96.12' y='244.56' width='72.24' height='17.2' fill='url(#zb)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='96.12' y='218.76' width='72.24' height='25.8' fill='url(#xps)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='96.12' y='208.44' width='72.24' height='10.32' fill='#dfe3e6' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='96.12' y='205' width='72.24' height='3.44' fill='#8a97a3' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='1234.76' y='244.56' width='106.64' height='17.2' fill='url(#zb)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='1234.76' y='218.76' width='106.64' height='25.8' fill='url(#xps)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='1234.76' y='208.44' width='106.64' height='10.32' fill='#dfe3e6' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='1234.76' y='205' width='106.64' height='3.44' fill='#8a97a3' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='151.16' y='574.8' width='1100.8' height='12.04' fill='#e8dfc8' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='168.36' y='540.4' width='1066.4' height='34.4' fill='url(#xps)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='168.36' y='506' width='1066.4' height='34.4' fill='url(#zb)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='168.36' y='218.76' width='17.2' height='287.24' fill='url(#xps)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='185.56' y='210.16' width='43' height='295.84' fill='url(#eps)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='194.16' y='210.16' width='25.8' height='295.84' fill='url(#zb)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='168.36' y='208.44' width='17.2' height='10.32' fill='#dfe3e6' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='168.36' y='205' width='60.2' height='5.16' fill='#8a97a3' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='1217.56' y='218.76' width='17.2' height='287.24' fill='url(#xps)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='1174.56' y='210.16' width='43' height='295.84' fill='url(#eps)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='1183.16' y='210.16' width='25.8' height='295.84' fill='url(#zb)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='1217.56' y='208.44' width='17.2' height='10.32' fill='#dfe3e6' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='1174.56' y='205' width='60.2' height='5.16' fill='#8a97a3' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='228.56' y='230.8' width='946' height='275.2' fill='#a9d6f0' stroke='#1f6fb2' stroke-width='1.2'/>
+<polyline points='228.56,211.88 228.56,506 1174.56,506 1174.56,211.88' stroke-linejoin='round' fill='none' stroke='#b03a2e' stroke-width='2.4'/>
+<rect x='297.36' y='428.6' width='756.8' height='6.88' fill='#d7e3ea' stroke='#34495e' stroke-width='1.2'/>
+<rect x='1059.32' y='428.6' width='6.88' height='6.88' fill='#5d6d7e' stroke='#222'/>
+<rect x='1073.08' y='428.6' width='6.88' height='6.88' fill='#5d6d7e' stroke='#222'/>
+<rect x='1086.84' y='428.6' width='6.88' height='6.88' fill='#5d6d7e' stroke='#222'/>
+<rect x='1100.6' y='428.6' width='6.88' height='6.88' fill='#5d6d7e' stroke='#222'/>
+<rect x='1114.36' y='428.6' width='6.88' height='6.88' fill='#5d6d7e' stroke='#222'/>
+<rect x='1128.12' y='428.6' width='6.88' height='6.88' fill='#5d6d7e' stroke='#222'/>
+<rect x='1141.88' y='428.6' width='6.88' height='6.88' fill='#5d6d7e' stroke='#222'/>
+<rect x='1155.64' y='428.6' width='6.88' height='6.88' fill='#5d6d7e' stroke='#222'/>
+<rect x='297.36' y='196.4' width='6.88' height='309.6' fill='#d7e3ea' stroke='#34495e' stroke-width='1.2'/>
+<rect x='228.56' y='196.4' width='75.68' height='6.88' fill='#d7e3ea' stroke='#34495e' stroke-width='1.2'/>
+<rect x='304.24' y='256.6' width='3.44' height='137.6' fill='#5d6d7e'/>
+<rect x='460.76' y='445.8' width='154.8' height='48.16' fill='#7f8c8d' stroke='#333'/>
+<text x='538.16' y='475.04' class='t' text-anchor='middle' style='' >pędniki</text>
+<line x1='1114.36' y1='449.24' x2='1114.36' y2='483.64' stroke='#1b4f72' stroke-width='2.5' marker-end='url(#an)'/>
+<line x1='1011.16' y1='471.6' x2='684.36' y2='471.6' stroke='#1b4f72' stroke-width='2.5' marker-end='url(#an)'/>
+<line x1='262.96' y1='463' x2='262.96' y2='308.2' stroke='#1b4f72' stroke-width='2.5' marker-end='url(#an)'/>
+<line x1='340.36' y1='325.4' x2='735.96' y2='325.4' stroke='#1b4f72' stroke-width='2.5' marker-end='url(#an)'/>
+<text x='856.36' y='282.4' class='t' text-anchor='middle' style='' >pływanie 5,10 m</text>
+<text x='856.36' y='407.96' class='m' text-anchor='middle' style='' >podniesiona podłoga, wierzch −1,30</text>
+<text x='856.36' y='493.96' class='m' text-anchor='middle' style='' >kanał powrotny 0,41</text>
+<text x='266.4' y='265.2' class='m' text-anchor='middle' style='' >komora</text>
+<line x1='228.56' y1='177.48' x2='297.36' y2='177.48' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='224.56' y1='181.48' x2='232.56' y2='173.48' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='293.36' y1='181.48' x2='301.36' y2='173.48' stroke='#c0392b' stroke-width='1.1'/>
+<text x='262.96' y='172.48' class='r' text-anchor='middle' style='' >0,40</text>
+<line x1='297.36' y1='177.48' x2='1174.56' y2='177.48' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='293.36' y1='181.48' x2='301.36' y2='173.48' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='1170.56' y1='181.48' x2='1178.56' y2='173.48' stroke='#c0392b' stroke-width='1.1'/>
+<text x='735.96' y='172.48' class='r' text-anchor='middle' style='' >5,10</text>
+<line x1='228.56' y1='139.64' x2='1174.56' y2='139.64' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='224.56' y1='143.64' x2='232.56' y2='135.64' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='1170.56' y1='143.64' x2='1178.56' y2='135.64' stroke='#c0392b' stroke-width='1.1'/>
+<text x='701.56' y='134.64' class='r' text-anchor='middle' style='' >5,50 (światło niecki)</text>
+<line x1='976.76' y1='230.8' x2='976.76' y2='506' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='972.76' y1='234.8' x2='980.76' y2='226.8' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='972.76' y1='510' x2='980.76' y2='502' stroke='#c0392b' stroke-width='1.1'/>
+<text x='971.76' y='368.4' class='r' text-anchor='middle' transform='rotate(-90 971.76 368.4)'>1,60</text>
+<line x1='168.36' y1='609.2' x2='1234.76' y2='609.2' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='164.36' y1='613.2' x2='172.36' y2='605.2' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='1230.76' y1='613.2' x2='1238.76' y2='605.2' stroke='#c0392b' stroke-width='1.1'/>
+<text x='701.56' y='604.2' class='r' text-anchor='middle' style='' >6,20 płyta</text>
+<line x1='1358.6' y1='205' x2='1372.6' y2='205' stroke='#c0392b' stroke-width='1.2'/><text x='1376.6' y='209' class='r' text-anchor='start'>0,00</text>
+<line x1='1358.6' y1='230.8' x2='1372.6' y2='230.8' stroke='#c0392b' stroke-width='1.2'/><text x='1376.6' y='234.8' class='r' text-anchor='start'>−0,15 woda</text>
+<line x1='1358.6' y1='506' x2='1372.6' y2='506' stroke='#c0392b' stroke-width='1.2'/><text x='1376.6' y='510' class='r' text-anchor='start'>−1,75</text>
+<line x1='1358.6' y1='540.4' x2='1372.6' y2='540.4' stroke='#c0392b' stroke-width='1.2'/><text x='1376.6' y='544.4' class='r' text-anchor='start'>−1,95</text>
+<line x1='1358.6' y1='586.84' x2='1372.6' y2='586.84' stroke='#c0392b' stroke-width='1.2'/><text x='1376.6' y='590.84' class='r' text-anchor='start'>−2,22</text>
+<text x='30' y='680' class='b' text-anchor='start'>B. Krawędź S i E z przejściem 1,00</text>
+<rect x='347' y='878.6' width='210' height='155.4' fill='url(#zas)' stroke='#a04000' stroke-width='0.8' stroke-dasharray='5 3'/>
+<rect x='11' y='803' width='189' height='231' fill='#a9d6f0' stroke='#1f6fb2' stroke-width='1.2'/>
+<rect x='200' y='752.6' width='105' height='281.4' fill='url(#eps)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='221' y='752.6' width='63' height='281.4' fill='url(#zb)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='305' y='773.6' width='42' height='260.4' fill='url(#xps)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='305' y='748.4' width='42' height='25.2' fill='#dfe3e6' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='200' y='740' width='147' height='12.6' fill='#8a97a3' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='187.4' y='742.1' width='12.6' height='12.6' fill='#8a97a3' stroke='#2c3e50' stroke-width='1.1'/>
+<circle cx='233.6' cy='803' r='4.5' fill='#922b21'/>
+<circle cx='233.6' cy='765.2' r='4.5' fill='#922b21'/>
+<circle cx='271.4' cy='803' r='4.5' fill='#922b21'/>
+<circle cx='271.4' cy='765.2' r='4.5' fill='#922b21'/>
+<rect x='229.4' y='758.9' width='46.2' height='50.4' fill='none' stroke='#922b21' stroke-width='2'/>
+<polyline points='200,761 200,1034' stroke-linejoin='round' fill='none' stroke='#b03a2e' stroke-width='2.4'/>
+<line x1='237.8' y1='1034' x2='237.8' y2='824' stroke='#922b21' stroke-width='2.4' fill='none'/>
+<line x1='267.2' y1='1034' x2='267.2' y2='824' stroke='#922b21' stroke-width='2.4' fill='none'/>
+<rect x='347' y='836.6' width='210' height='42' fill='url(#zb)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='347' y='773.6' width='210' height='63' fill='url(#xps)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='347' y='748.4' width='210' height='25.2' fill='#dfe3e6' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='347' y='740' width='210' height='8.4' fill='#8a97a3' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='347' y='740' width='6.3' height='33.6' fill='#333'/>
+<line x1='252.5' y1='784.1' x2='252.5' y2='712.1' stroke='#1b4f72' stroke-width='1'/><circle cx='252.5' cy='784.1' r='2.4' fill='#1b4f72'/>
+<circle cx='252.5' cy='712.1' r='9.5' fill='#fff' stroke='#1b4f72' stroke-width='1.6'/><text x='252.5' y='716.1' class='q' text-anchor='middle'>1</text>
+<line x1='237.8' y1='1000.4' x2='177.8' y2='1010.4' stroke='#1b4f72' stroke-width='1'/><circle cx='237.8' cy='1000.4' r='2.4' fill='#1b4f72'/>
+<circle cx='177.8' cy='1010.4' r='9.5' fill='#fff' stroke='#1b4f72' stroke-width='1.6'/><text x='177.8' y='1014.4' class='q' text-anchor='middle'>2</text>
+<line x1='200' y1='908' x2='140' y2='928' stroke='#1b4f72' stroke-width='1'/><circle cx='200' cy='908' r='2.4' fill='#1b4f72'/>
+<circle cx='140' cy='928' r='9.5' fill='#fff' stroke='#1b4f72' stroke-width='1.6'/><text x='140' y='932' class='q' text-anchor='middle'>3</text>
+<line x1='326' y1='950' x2='416' y2='990' stroke='#1b4f72' stroke-width='1'/><circle cx='326' cy='950' r='2.4' fill='#1b4f72'/>
+<circle cx='416' cy='990' r='9.5' fill='#fff' stroke='#1b4f72' stroke-width='1.6'/><text x='416' y='994' class='q' text-anchor='middle'>4</text>
+<line x1='349.94' y1='752.6' x2='389.94' y2='702.6' stroke='#1b4f72' stroke-width='1'/><circle cx='349.94' cy='752.6' r='2.4' fill='#1b4f72'/>
+<circle cx='389.94' cy='702.6' r='9.5' fill='#fff' stroke='#1b4f72' stroke-width='1.6'/><text x='389.94' y='706.6' class='q' text-anchor='middle'>5</text>
+<line x1='191.6' y1='748.4' x2='131.6' y2='718.4' stroke='#1b4f72' stroke-width='1'/><circle cx='191.6' cy='748.4' r='2.4' fill='#1b4f72'/>
+<circle cx='131.6' cy='718.4' r='9.5' fill='#fff' stroke='#1b4f72' stroke-width='1.6'/><text x='131.6' y='722.4' class='q' text-anchor='middle'>6</text>
+<circle cx='473' cy='803' r='9.5' fill='#fff' stroke='#1b4f72' stroke-width='1.6'/><text x='473' y='807' class='q' text-anchor='middle'>7</text>
+<text x='540' y='680' class='b' text-anchor='start'>C. Krawędź N przy ściance boksów WC i prysznica</text>
+<rect x='644' y='878.6' width='189' height='155.4' fill='url(#zas)' stroke='#a04000' stroke-width='0.8' stroke-dasharray='5 3'/>
+<rect x='980' y='803' width='189' height='231' fill='#a9d6f0' stroke='#1f6fb2' stroke-width='1.2'/>
+<rect x='875' y='752.6' width='105' height='281.4' fill='url(#eps)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='896' y='752.6' width='63' height='281.4' fill='url(#zb)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='833' y='773.6' width='42' height='260.4' fill='url(#xps)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='833' y='748.4' width='42' height='25.2' fill='#dfe3e6' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='833' y='740' width='147' height='12.6' fill='#8a97a3' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='980' y='742.1' width='12.6' height='12.6' fill='#8a97a3' stroke='#2c3e50' stroke-width='1.1'/>
+<circle cx='946.4' cy='803' r='4.5' fill='#922b21'/>
+<circle cx='946.4' cy='765.2' r='4.5' fill='#922b21'/>
+<circle cx='908.6' cy='803' r='4.5' fill='#922b21'/>
+<circle cx='908.6' cy='765.2' r='4.5' fill='#922b21'/>
+<rect x='904.4' y='758.9' width='46.2' height='50.4' fill='none' stroke='#922b21' stroke-width='2'/>
+<polyline points='980,761 980,1034' stroke-linejoin='round' fill='none' stroke='#b03a2e' stroke-width='2.4'/>
+<line x1='942.2' y1='1034' x2='942.2' y2='824' stroke='#922b21' stroke-width='2.4' fill='none'/>
+<line x1='912.8' y1='1034' x2='912.8' y2='824' stroke='#922b21' stroke-width='2.4' fill='none'/>
+<rect x='644' y='836.6' width='189' height='42' fill='url(#zb)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='644' y='773.6' width='189' height='63' fill='url(#xps)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='644' y='748.4' width='189' height='25.2' fill='#dfe3e6' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='644' y='740' width='189' height='8.4' fill='#8a97a3' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='791' y='689.6' width='42' height='50.4' fill='#d5d8da' stroke='#333'/>
+<rect x='828.8' y='740' width='4.2' height='33.6' fill='#333'/>
+<rect x='837.2' y='719' width='58.8' height='21' fill='#f4f4f0' stroke='#777'/>
+<line x1='845.6' y1='719' x2='849.8' y2='685.4' stroke='#5f9b46' stroke-width='3'/>
+<line x1='858.2' y1='719' x2='862.4' y2='685.4' stroke='#5f9b46' stroke-width='3'/>
+<line x1='870.8' y1='719' x2='875' y2='685.4' stroke='#5f9b46' stroke-width='3'/>
+<line x1='883.4' y1='719' x2='887.6' y2='685.4' stroke='#5f9b46' stroke-width='3'/>
+<line x1='812' y1='710.6' x2='752' y2='700.6' stroke='#1b4f72' stroke-width='1'/><circle cx='812' cy='710.6' r='2.4' fill='#1b4f72'/>
+<circle cx='752' cy='700.6' r='9.5' fill='#fff' stroke='#1b4f72' stroke-width='1.6'/><text x='752' y='704.6' class='q' text-anchor='middle'>1</text>
+<line x1='866.6' y1='706.4' x2='906.6' y2='678.4' stroke='#1b4f72' stroke-width='1'/><circle cx='866.6' cy='706.4' r='2.4' fill='#1b4f72'/>
+<circle cx='906.6' cy='678.4' r='9.5' fill='#fff' stroke='#1b4f72' stroke-width='1.6'/><text x='906.6' y='682.4' class='q' text-anchor='middle'>2</text>
+<line x1='927.5' y1='784.1' x2='987.5' y2='698.1' stroke='#1b4f72' stroke-width='1'/><circle cx='927.5' cy='784.1' r='2.4' fill='#1b4f72'/>
+<circle cx='987.5' cy='698.1' r='9.5' fill='#fff' stroke='#1b4f72' stroke-width='1.6'/><text x='987.5' y='702.1' class='q' text-anchor='middle'>3</text>
+<line x1='854' y1='950' x2='794' y2='990' stroke='#1b4f72' stroke-width='1'/><circle cx='854' cy='950' r='2.4' fill='#1b4f72'/>
+<circle cx='794' cy='990' r='9.5' fill='#fff' stroke='#1b4f72' stroke-width='1.6'/><text x='794' y='994' class='q' text-anchor='middle'>4</text>
+<line x1='833' y1='1017.2' x2='980' y2='1017.2' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='829' y1='1021.2' x2='837' y2='1013.2' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='976' y1='1021.2' x2='984' y2='1013.2' stroke='#c0392b' stroke-width='1.1'/>
+<text x='906.5' y='1012.2' class='r' text-anchor='middle' style='' >0,35 półka</text>
+<text x='707' y='710.6' class='m' text-anchor='middle' style='' >boks</text>
+<text x='1110' y='680' class='b' text-anchor='start'>D. Krawędź W z komorą</text>
+<rect x='1082' y='878.6' width='21' height='155.4' fill='url(#zas)' stroke='#a04000' stroke-width='0.8' stroke-dasharray='5 3'/>
+<rect x='1250' y='803' width='189' height='231' fill='#a9d6f0' stroke='#1f6fb2' stroke-width='1.2'/>
+<rect x='1145' y='752.6' width='105' height='281.4' fill='url(#eps)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='1166' y='752.6' width='63' height='281.4' fill='url(#zb)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='1103' y='773.6' width='42' height='260.4' fill='url(#xps)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='1103' y='748.4' width='42' height='25.2' fill='#dfe3e6' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='1103' y='740' width='147' height='12.6' fill='#8a97a3' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='1250' y='742.1' width='12.6' height='12.6' fill='#8a97a3' stroke='#2c3e50' stroke-width='1.1'/>
+<circle cx='1216.4' cy='803' r='4.5' fill='#922b21'/>
+<circle cx='1216.4' cy='765.2' r='4.5' fill='#922b21'/>
+<circle cx='1178.6' cy='803' r='4.5' fill='#922b21'/>
+<circle cx='1178.6' cy='765.2' r='4.5' fill='#922b21'/>
+<rect x='1174.4' y='758.9' width='46.2' height='50.4' fill='none' stroke='#922b21' stroke-width='2'/>
+<polyline points='1250,761 1250,1034' stroke-linejoin='round' fill='none' stroke='#b03a2e' stroke-width='2.4'/>
+<line x1='1212.2' y1='1034' x2='1212.2' y2='824' stroke='#922b21' stroke-width='2.4' fill='none'/>
+<line x1='1182.8' y1='1034' x2='1182.8' y2='824' stroke='#922b21' stroke-width='2.4' fill='none'/>
+<rect x='1418' y='719' width='16.8' height='315' fill='#d7e3ea' stroke='#34495e' stroke-width='1.2'/>
+<rect x='1434.8' y='803' width='25.2' height='231' fill='#a9d6f0' stroke='#1f6fb2' stroke-width='1.2'/>
+<rect x='1245.8' y='719' width='189' height='16.8' fill='#d7e3ea' stroke='#34495e' stroke-width='1.2'/>
+<rect x='1279.4' y='735.8' width='16.8' height='4.2' fill='#333'/>
+<line x1='1334' y1='727.4' x2='1334' y2='687.4' stroke='#1b4f72' stroke-width='1'/><circle cx='1334' cy='727.4' r='2.4' fill='#1b4f72'/>
+<circle cx='1334' cy='687.4' r='9.5' fill='#fff' stroke='#1b4f72' stroke-width='1.6'/><text x='1334' y='691.4' class='q' text-anchor='middle'>1</text>
+<line x1='1426.4' y1='908' x2='1460.4' y2='948' stroke='#1b4f72' stroke-width='1'/><circle cx='1426.4' cy='908' r='2.4' fill='#1b4f72'/>
+<circle cx='1460.4' cy='948' r='9.5' fill='#fff' stroke='#1b4f72' stroke-width='1.6'/><text x='1460.4' y='952' class='q' text-anchor='middle'>2</text>
+<line x1='1197.5' y1='784.1' x2='1127.5' y2='714.1' stroke='#1b4f72' stroke-width='1'/><circle cx='1197.5' cy='784.1' r='2.4' fill='#1b4f72'/>
+<circle cx='1127.5' cy='714.1' r='9.5' fill='#fff' stroke='#1b4f72' stroke-width='1.6'/><text x='1127.5' y='718.1' class='q' text-anchor='middle'>3</text>
+<circle cx='1334' cy='929' r='9.5' fill='#fff' stroke='#1b4f72' stroke-width='1.6'/><text x='1334' y='933' class='q' text-anchor='middle'>4</text>
+<line x1='1250' y1='1000.4' x2='1418' y2='1000.4' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='1246' y1='1004.4' x2='1254' y2='996.4' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='1414' y1='1004.4' x2='1422' y2='996.4' stroke='#c0392b' stroke-width='1.1'/>
+<text x='1334' y='995.4' class='r' text-anchor='middle' style='' >0,40</text>
+<text x='30' y='1100' class='b' text-anchor='start'>Opis B</text>
+<text x='30' y='1126' class='n'><tspan font-weight='bold' fill='#1b4f72'>1</tspan> wieniec 15 × 15 w rdzeniu górnej warstwy: 4 × ø12, strz. ø6</text>
+<text x='30' y='1147' class='n'><tspan font-weight='bold' fill='#1b4f72'>2</tspan> rdzeń betonowy 15 cm, w każdej komorze 2 × ø10</text>
+<text x='30' y='1168' class='n'><tspan font-weight='bold' fill='#1b4f72'>3</tspan> folia zbrojona 1,5 mm na geowłókninie</text>
+<text x='30' y='1189' class='n'><tspan font-weight='bold' fill='#1b4f72'>4</tspan> XPS 10 cm od zewnątrz</text>
+<text x='30' y='1210' class='n'><tspan font-weight='bold' fill='#1b4f72'>5</tspan> dylatacja posadzki od niecki 1–1,5 cm, trwale elastyczna</text>
+<text x='30' y='1231' class='n'><tspan font-weight='bold' fill='#1b4f72'>6</tspan> listwa z blachy powlekanej pod folię, płytka krawędziowa</text>
+<text x='30' y='1252' class='n'><tspan font-weight='bold' fill='#1b4f72'>7</tspan> posadzka hali: płytki, jastrych, XPS 15, chudziak</text>
+<text x='540' y='1100' class='b' text-anchor='start'>Opis C</text>
+<text x='540' y='1126' class='n'><tspan font-weight='bold' fill='#1b4f72'>1</tspan> ścianka boksu na posadzce, nie na niecce</text>
+<text x='540' y='1147' class='n'><tspan font-weight='bold' fill='#1b4f72'>2</tspan> donica ze sztuczną trawą, stoi luźno</text>
+<text x='540' y='1168' class='n'><tspan font-weight='bold' fill='#1b4f72'>3</tspan> wieniec żelbetowy</text>
+<text x='540' y='1189' class='n'><tspan font-weight='bold' fill='#1b4f72'>4</tspan> zasypka zagęszczana lekkim sprzętem przy XPS</text>
+<text x='540' y='1210' class='n' text-anchor='start'>Krawędź N przy plaży: bez donicy.</text>
+<text x='540' y='1231' class='n' text-anchor='start'>Pokrywa opiera się na koronie, 5 cm poza lustrem wody.</text>
+<text x='1110' y='1100' class='b' text-anchor='start'>Opis D</text>
+<text x='1110' y='1126' class='n'><tspan font-weight='bold' fill='#1b4f72'>1</tspan> zdejmowana pokrywa komory, 5 cm nad koroną</text>
+<text x='1110' y='1147' class='n'><tspan font-weight='bold' fill='#1b4f72'>2</tspan> przegroda z kratą wylotową</text>
+<text x='1110' y='1168' class='n'><tspan font-weight='bold' fill='#1b4f72'>3</tspan> wieniec żelbetowy</text>
+<text x='1110' y='1189' class='n'><tspan font-weight='bold' fill='#1b4f72'>4</tspan> woda w komorze, wlot spod podłogi</text>
+<text x='30' y='1310' class='b' text-anchor='start'>Uwagi</text>
+<text x='30' y='1336' class='n' text-anchor='start'>Wysokość ściany 1,75 m (7 warstw po 25 cm) albo 1,80 m (6 warstw po 30 cm) – do wyboru z dostawcą bloczków.</text>
+<text x='30' y='1357' class='n' text-anchor='start'>Arkusz systemowy bloczków podaje zbrojenie dla ścian do 1,50 m. Tu ściana jest wyższa i wymaga osobnego obliczenia.</text>
+<text x='30' y='1378' class='n' text-anchor='start'>Przepusty rur, skimmer, dysze, studzienki i nisze lamp na osobnym rysunku. Osłony kabli silników wyprowadzić ponad lustro wody.</text>
+<text x='30' y='1399' class='n' text-anchor='start'>Najpierw próba szczelności i zalanie wodą albo podparcie ścian, potem pełna zasypka – kolejność ustala konstruktor.</text>
+</svg>

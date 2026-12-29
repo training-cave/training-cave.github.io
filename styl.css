@@ -50,3 +50,28 @@ article h2{margin-top:40px}article ul,article ol{max-width:70ch}
 .maly{padding:7px 14px;font-size:15px}
 .kalk label{display:flex;gap:12px;align-items:center;font-weight:400;border-bottom:1px solid var(--linia);padding:9px 0;cursor:pointer}.kalk input{width:20px;height:20px;flex:none}.kalk span{flex:1}.kalk b{font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}.kalk .suma{font-size:22px;font-weight:700;margin:0}
 @media(max-width:600px){.tab{font-size:13px}.tab td,.tab th{padding:7px 6px 7px 0}}
+/* strona glowna: wybor wersji i porownanie */
+:root{--b:#0b6f85;--c:#b8621c}@media(prefers-color-scheme:dark){:root{--b:#5cc3da;--c:#e8934a}}
+.wybor{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px;margin:28px 0 0}
+.wersja{display:flex;flex-direction:column;background:var(--karta);border:1px solid var(--linia);border-radius:8px;overflow:hidden;color:var(--tekst);text-decoration:none}
+.wersja:hover{border-color:var(--akcent)}.wersja img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:0}
+.wersja>div{padding:18px 20px 20px;display:flex;flex-direction:column;gap:12px;flex:1}.wersja h2{margin:0;font-size:21px}.wersja p{margin:0}
+.wersja dl{margin:0;display:grid;gap:0}.wersja dl div{display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--linia);padding:8px 0}
+.wersja dt{color:var(--cichy)}.wersja dd{margin:0;font-weight:600;text-align:right;font-variant-numeric:tabular-nums}.wersja .btn{margin-top:auto;align-self:flex-start}
+.leg{display:flex;flex-wrap:wrap;gap:6px 22px;margin:0 0 6px;font-weight:600;max-width:none}.leg i{display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:8px;vertical-align:-1px}
+.kb{background:var(--b)}.kc{background:var(--c)}
+table.por{max-width:none}.por th{font-weight:400;width:32%;padding-right:16px;vertical-align:middle}.por td,.por td:last-child{text-align:left;white-space:normal;vertical-align:middle}
+.por .w{display:grid;grid-template-columns:1.1em 1fr 5.6em;gap:10px;align-items:center;line-height:1.35}.por .w>span{color:var(--cichy);font-size:15px}.por .w b{text-align:right;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.por .t{position:relative;height:12px}.por .t i{position:absolute;left:0;top:0;bottom:0;border-radius:0 4px 4px 0}.por .t i:first-child:not(:last-child){opacity:.35}
+.por tr.razem th,.por tr.razem b{font-weight:700}.por tr.razem .w{grid-template-columns:1.1em 1fr}.por tr.razem b{text-align:left;font-size:20px}
+@media(max-width:600px){.por tr{display:block;border-bottom:1px solid var(--linia);padding:8px 0}.por th,.por td{display:block;width:auto;border:0;padding:2px 0}}
+.tab+.tab{margin-top:22px}
+/* kalkulator z rozwijanymi pozycjami */
+.kalk .kw{display:flex;gap:12px;align-items:flex-start;border-bottom:1px solid var(--linia);padding:0}.kalk .kw>input{margin:12px 0 0}.kalk label.kw{padding:9px 0;align-items:center}.kalk label.kw>input{margin:0}.kalk label.kw>span{padding-left:20px}
+.kw details{flex:1;min-width:0}.kw summary{display:flex;gap:12px;padding:9px 0;color:var(--tekst);list-style:none}.kw summary::-webkit-details-marker{display:none}
+.kw summary::before{content:"";flex:none;width:8px;height:8px;margin:7px 2px 0 -2px;border:solid var(--akcent);border-width:0 2px 2px 0;transform:rotate(-45deg);transition:transform .15s}.kw details[open]>summary::before{transform:rotate(45deg)}
+.kw summary:hover span{color:var(--akcent)}.kw .tab{padding:0 0 14px;font-size:15px}.kw .tab span{flex:none}
+.kalk>div{min-width:0}.kw .tab td:last-child,.kw .tab th:last-child{padding-right:0}
+@media(max-width:600px){.kalk{padding:14px}.kw .tab{font-size:13px;margin-left:-32px}.kw .tab td,.kw .tab th{padding-right:5px}}
+/* strona glowna: obie wersje z przyciskami na pierwszym ekranie */
+body.start h1{margin:4px 0 8px}body.start .lead{max-width:none;font-size:18px;margin:0}body.start .wybor{margin-top:18px}body.start .wersja img{aspect-ratio:2/1}body.start .wersja>div{padding:14px 20px 18px;gap:10px}body.start .wersja dl div{padding:6px 0}

@@ -1,0 +1,112 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1500' height='1120' viewBox='0 0 1500 1120' font-family='Segoe UI, Arial, sans-serif'>
+<style>.h{font-size:19px;font-weight:bold;fill:#111}.b{font-size:14.5px;font-weight:bold;fill:#111}.n{font-size:12.5px;fill:#222}.t{font-size:12px;font-weight:600;fill:#111;stroke:#fff;stroke-width:3.5px;paint-order:stroke}.m{font-size:11px;fill:#333;stroke:#fff;stroke-width:3px;paint-order:stroke}.r{font-size:11.5px;font-weight:bold;fill:#c0392b;stroke:#fff;stroke-width:3px;paint-order:stroke}.q{font-size:11.5px;font-weight:bold;fill:#1b4f72}</style>
+<defs><pattern id='mur' width='22' height='14' patternUnits='userSpaceOnUse'><rect width='22' height='14' fill='#e4e4dd'/><path d='M0 0H22M0 7H22M0 0V7M11 7V14' stroke='#aaa79a' stroke-width='0.8'/></pattern><pattern id='zb' width='10' height='10' patternUnits='userSpaceOnUse'><rect width='10' height='10' fill='#c7cbce'/><circle cx='3' cy='4' r='0.9' fill='#7f8a91'/><circle cx='8' cy='8' r='0.7' fill='#7f8a91'/></pattern><pattern id='blk' width='16' height='9' patternUnits='userSpaceOnUse'><rect width='16' height='9' fill='#b6bdc4'/><path d='M0 .5H16M8 0V4.5M0 4.5H16M0 4.5V9' stroke='#6b7680' stroke-width='0.7'/></pattern><pattern id='eps' width='7' height='7' patternUnits='userSpaceOnUse'><rect width='7' height='7' fill='#e3e7ea'/><circle cx='2' cy='2' r='0.8' fill='#98a4ad'/><circle cx='5.5' cy='5.5' r='0.7' fill='#98a4ad'/></pattern><pattern id='xps' width='8' height='8' patternUnits='userSpaceOnUse'><rect width='8' height='8' fill='#f5d0e6'/><path d='M0 8L8 0' stroke='#d98cbf' stroke-width='0.8'/></pattern><pattern id='grn' width='12' height='12' patternUnits='userSpaceOnUse'><rect width='12' height='12' fill='#f3e9d3'/><circle cx='3' cy='3' r='0.8' fill='#c5a46d'/><circle cx='9' cy='8' r='0.8' fill='#c5a46d'/></pattern><pattern id='zas' width='9' height='9' patternUnits='userSpaceOnUse'><rect width='9' height='9' fill='#f9ecb8'/><circle cx='2' cy='2' r='0.8' fill='#b7950b'/><circle cx='6' cy='6' r='0.7' fill='#b7950b'/></pattern><pattern id='gz' width='22' height='22' patternUnits='userSpaceOnUse'><rect width='22' height='22' fill='#dde3e7'/><path d='M0 0H22M0 0V22' stroke='#b3bec6' stroke-width='0.8'/></pattern><pattern id='gu' width='8' height='8' patternUnits='userSpaceOnUse'><rect width='8' height='8' fill='#c3cace'/><circle cx='2' cy='2' r='0.9' fill='#98a4aa'/><circle cx='6' cy='6' r='0.8' fill='#dfe4e6'/></pattern><pattern id='lm' width='8' height='6' patternUnits='userSpaceOnUse'><rect width='8' height='6' fill='#f3e3c8'/><rect width='8' height='3.4' fill='#c99a62'/></pattern><pattern id='lu' width='46' height='30' patternUnits='userSpaceOnUse'><rect width='46' height='30' fill='#80868a'/><path d='M0 0H46M0 0V30M0 10H30M30 0V30M14 10V30' stroke='#5c6266' stroke-width='0.9'/></pattern><pattern id='tr' width='7' height='7' patternUnits='userSpaceOnUse'><rect width='7' height='7' fill='#5f9b46'/><path d='M1 6L2.5 1M4 7L5.5 2' stroke='#a5d182' stroke-width='1'/></pattern><marker id='ar' markerWidth='9' markerHeight='9' refX='7' refY='4' orient='auto'><path d='M0 0L8 4L0 8z' fill='#c0392b'/></marker><marker id='an' markerWidth='9' markerHeight='9' refX='7' refY='4' orient='auto'><path d='M0 0L8 4L0 8z' fill='#1b4f72'/></marker></defs>
+<rect width='1500' height='1120' fill='#fff'/><text x='30' y='36' class='h'>Training Cave, wersja P – sufit hali</text><text x='30' y='60' class='n'>Koncepcja. Lamele 40 × 60 na sztorc pod dźwigarami, poza polem podniesionej pokrywy. Wymiary w metrach.</text>
+<text x='30' y='96' class='b' text-anchor='start'>A. Rzut sufitu</text>
+<rect x='71.28' y='146.28' width='796.64' height='786.24' fill='url(#mur)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='90' y='165' width='759.2' height='748.8' fill='#fbfbf9' stroke='#333'/>
+<rect x='90' y='165' width='759.2' height='306.8' fill='url(#lm)' stroke='#8a5f30'/>
+<rect x='90' y='471.8' width='72.8' height='380.64' fill='url(#lm)' stroke='#8a5f30'/>
+<rect x='755.6' y='471.8' width='93.6' height='380.64' fill='url(#lm)' stroke='#8a5f30'/>
+<rect x='90' y='852.44' width='759.2' height='61.36' fill='#e2bd8c' stroke='#6b4520' stroke-width='1.6'/>
+<rect x='90' y='219.08' width='759.2' height='47.84' fill='#e2bd8c' stroke='#6b4520' stroke-width='1.6'/>
+<rect x='90' y='284.6' width='104' height='166.4' fill='#aab4ba' stroke='#333'/>
+<text x='142' y='362.6' class='t' text-anchor='middle' style='' >strop WC</text>
+<text x='142' y='380.28' class='t' text-anchor='middle' style='' >+2,40</text>
+<rect x='204.4' y='284.6' width='104' height='166.4' fill='none' stroke='#555' stroke-width='1.1' stroke-dasharray='5 3'/>
+<text x='256.4' y='362.6' class='t' text-anchor='middle' style='' >prysznic</text>
+<rect x='259.52' y='165' width='14.56' height='748.8' fill='none' stroke='#8a6a3a' stroke-dasharray='7 4'/>
+<rect x='451.92' y='165' width='14.56' height='748.8' fill='none' stroke='#8a6a3a' stroke-dasharray='7 4'/>
+<rect x='644.32' y='165' width='14.56' height='748.8' fill='none' stroke='#8a6a3a' stroke-dasharray='7 4'/>
+<rect x='831.52' y='165' width='14.56' height='748.8' fill='none' stroke='#8a6a3a' stroke-dasharray='7 4'/>
+<rect x='168' y='487.4' width='582.4' height='332.8' fill='#e4d7ee' fill-opacity='0.75' stroke='#7d3c98' stroke-width='2.2'/>
+<line x1='459.2' y1='487.4' x2='459.2' y2='820.2' stroke='#7d3c98' stroke-width='1.6'/>
+<text x='459.2' y='633' class='b' text-anchor='middle' style='' >podniesiona pokrywa, spód +2,59</text>
+<text x='459.2' y='659' class='n' text-anchor='middle' style='' >bez lamel – widoczne dźwigary i folia</text>
+<rect x='370.8' y='229.48' width='31.2' height='27.04' fill='#fff' stroke='#e8802f' stroke-width='2.4'/>
+<text x='386.4' y='248.2' class='t' text-anchor='middle' style='' >K1</text>
+<rect x='526.8' y='229.48' width='31.2' height='27.04' fill='#fff' stroke='#e8802f' stroke-width='2.4'/>
+<text x='542.4' y='248.2' class='t' text-anchor='middle' style='' >K2</text>
+<rect x='740' y='229.48' width='31.2' height='27.04' fill='#fff' stroke='#e8802f' stroke-width='2.4'/>
+<text x='755.6' y='248.2' class='t' text-anchor='middle' style='' >K3</text>
+<text x='209.6' y='248.2' class='t' text-anchor='middle' style='' >obudowa wywiewu, +2,27</text>
+<text x='459.2' y='887.8' class='t' text-anchor='middle' style='' >obudowa nawiewu, spód +2,62, listwa LED od strony hali</text>
+<line x1='329.2' y1='305.4' x2='833.6' y2='305.4' stroke='#f1c40f' stroke-width='5'/>
+<line x1='329.2' y1='414.6' x2='833.6' y2='414.6' stroke='#f1c40f' stroke-width='5'/>
+<line x1='100.4' y1='192.04' x2='833.6' y2='192.04' stroke='#f1c40f' stroke-width='5'/>
+<line x1='100.4' y1='846.2' x2='838.8' y2='846.2' stroke='#f1c40f' stroke-width='5'/>
+<line x1='126.4' y1='482.2' x2='126.4' y2='830.6' stroke='#f1c40f' stroke-width='5'/>
+<line x1='802.4' y1='482.2' x2='802.4' y2='830.6' stroke='#f1c40f' stroke-width='5'/>
+<text x='584' y='362.6' class='t' text-anchor='middle' style='' >lamele, spód +2,48 (N) do +2,63</text>
+<line x1='911.6' y1='165' x2='911.6' y2='471.8' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='907.6' y1='169' x2='915.6' y2='161' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='907.6' y1='475.8' x2='915.6' y2='467.8' stroke='#c0392b' stroke-width='1.1'/>
+<text x='906.6' y='318.4' class='r' text-anchor='middle' transform='rotate(-90 906.6 318.4)'>2,95</text>
+<line x1='911.6' y1='471.8' x2='911.6' y2='852.44' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='907.6' y1='475.8' x2='915.6' y2='467.8' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='907.6' y1='856.44' x2='915.6' y2='848.44' stroke='#c0392b' stroke-width='1.1'/>
+<text x='906.6' y='662.12' class='r' text-anchor='middle' transform='rotate(-90 906.6 662.12)'>3,66</text>
+<line x1='911.6' y1='852.44' x2='911.6' y2='913.8' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='907.6' y1='856.44' x2='915.6' y2='848.44' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='907.6' y1='917.8' x2='915.6' y2='909.8' stroke='#c0392b' stroke-width='1.1'/>
+<text x='906.6' y='883.12' class='r' text-anchor='middle' transform='rotate(-90 906.6 883.12)'>0,59</text>
+<line x1='90' y1='971' x2='162.8' y2='971' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='86' y1='975' x2='94' y2='967' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='158.8' y1='975' x2='166.8' y2='967' stroke='#c0392b' stroke-width='1.1'/>
+<text x='126.4' y='966' class='r' text-anchor='middle' style='' >0,70</text>
+<line x1='755.6' y1='971' x2='849.2' y2='971' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='751.6' y1='975' x2='759.6' y2='967' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='845.2' y1='975' x2='853.2' y2='967' stroke='#c0392b' stroke-width='1.1'/>
+<text x='802.4' y='966' class='r' text-anchor='middle' style='' >0,90</text>
+<line x1='168' y1='971' x2='750.4' y2='971' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='164' y1='975' x2='172' y2='967' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='746.4' y1='975' x2='754.4' y2='967' stroke='#c0392b' stroke-width='1.1'/>
+<text x='459.2' y='966' class='r' text-anchor='middle' style='' >5,60</text>
+<rect x='90' y='999' width='24' height='14' fill='url(#lm)' stroke='#8a5f30'/><text x='120' y='1010' class='n'>lamele</text>
+<rect x='220' y='999' width='24' height='14' fill='#e2bd8c' stroke='#6b4520'/><text x='250' y='1010' class='n'>obudowy kanałów z lamel</text>
+<rect x='440' y='999' width='24' height='14' fill='#e4d7ee' stroke='#7d3c98'/><text x='470' y='1010' class='n'>pokrywa</text>
+<rect x='570' y='999' width='24' height='14' fill='#f1c40f'/><text x='600' y='1010' class='n'>LED IP65</text>
+<rect x='700' y='999' width='24' height='14' fill='none' stroke='#8a6a3a' stroke-dasharray='5 3'/><text x='730' y='1010' class='n'>dźwigary</text>
+<text x='1000' y='96' class='b' text-anchor='start'>B. Przekrój przez lamele</text>
+<rect x='1010' y='166.8' width='442' height='93.6' fill='#ecdcc0' stroke='#8a6a3a' stroke-width='1.1'/>
+<line x1='1010' y1='260.4' x2='1452' y2='260.4' stroke='#1f6fb2' stroke-width='3'/>
+<line x1='1010' y1='268.2' x2='1452' y2='268.2' stroke='#111' stroke-width='3'/>
+<rect x='1020.4' y='273.4' width='20.8' height='31.2' fill='#c08a4e' stroke='#6b4520' stroke-width='0.6'/>
+<rect x='1056.8' y='273.4' width='20.8' height='31.2' fill='#c08a4e' stroke='#6b4520' stroke-width='0.6'/>
+<rect x='1093.2' y='273.4' width='20.8' height='31.2' fill='#c08a4e' stroke='#6b4520' stroke-width='0.6'/>
+<rect x='1129.6' y='273.4' width='20.8' height='31.2' fill='#c08a4e' stroke='#6b4520' stroke-width='0.6'/>
+<rect x='1166' y='273.4' width='20.8' height='31.2' fill='#c08a4e' stroke='#6b4520' stroke-width='0.6'/>
+<rect x='1202.4' y='273.4' width='20.8' height='13' fill='#f1c40f' stroke='#8a6d1f'/>
+<rect x='1238.8' y='273.4' width='20.8' height='31.2' fill='#c08a4e' stroke='#6b4520' stroke-width='0.6'/>
+<rect x='1275.2' y='273.4' width='20.8' height='31.2' fill='#c08a4e' stroke='#6b4520' stroke-width='0.6'/>
+<rect x='1311.6' y='273.4' width='20.8' height='31.2' fill='#c08a4e' stroke='#6b4520' stroke-width='0.6'/>
+<rect x='1348' y='273.4' width='20.8' height='31.2' fill='#c08a4e' stroke='#6b4520' stroke-width='0.6'/>
+<rect x='1384.4' y='273.4' width='20.8' height='31.2' fill='#c08a4e' stroke='#6b4520' stroke-width='0.6'/>
+<rect x='1420.8' y='273.4' width='20.8' height='31.2' fill='#c08a4e' stroke='#6b4520' stroke-width='0.6'/>
+<text x='1228.4' y='218.8' class='t' text-anchor='middle' style='' >dźwigar 140 × 360</text>
+<line x1='1384.4' y1='260.4' x2='1444.4' y2='220.4' stroke='#1b4f72' stroke-width='1'/><circle cx='1384.4' cy='260.4' r='2.4' fill='#1b4f72'/>
+<circle cx='1444.4' cy='220.4' r='9.5' fill='#fff' stroke='#1b4f72' stroke-width='1.6'/><text x='1444.4' y='224.4' class='q' text-anchor='middle'>1</text>
+<line x1='1400' y1='268.72' x2='1490' y2='268.72' stroke='#1b4f72' stroke-width='1'/><circle cx='1400' cy='268.72' r='2.4' fill='#1b4f72'/>
+<circle cx='1490' cy='268.72' r='9.5' fill='#fff' stroke='#1b4f72' stroke-width='1.6'/><text x='1490' y='272.72' class='q' text-anchor='middle'>2</text>
+<line x1='1316.8' y1='291.6' x2='1346.8' y2='341.6' stroke='#1b4f72' stroke-width='1'/><circle cx='1316.8' cy='291.6' r='2.4' fill='#1b4f72'/>
+<circle cx='1346.8' cy='341.6' r='9.5' fill='#fff' stroke='#1b4f72' stroke-width='1.6'/><text x='1346.8' y='345.6' class='q' text-anchor='middle'>3</text>
+<line x1='1212.8' y1='281.2' x2='1182.8' y2='341.2' stroke='#1b4f72' stroke-width='1'/><circle cx='1212.8' cy='281.2' r='2.4' fill='#1b4f72'/>
+<circle cx='1182.8' cy='341.2' r='9.5' fill='#fff' stroke='#1b4f72' stroke-width='1.6'/><text x='1182.8' y='345.2' class='q' text-anchor='middle'>4</text>
+<text x='1000' y='370' class='n'><tspan font-weight='bold' fill='#1b4f72'>1</tspan> folia aluminiowa sufitu pod dźwigarami</text>
+<text x='1000' y='391' class='n'><tspan font-weight='bold' fill='#1b4f72'>2</tspan> czarny welon</text>
+<text x='1000' y='412' class='n'><tspan font-weight='bold' fill='#1b4f72'>3</tspan> lamela 40 × 60, przerwa 30 mm, wkręty A4</text>
+<text x='1000' y='433' class='n'><tspan font-weight='bold' fill='#1b4f72'>4</tspan> profil LED IP65 w miejscu przerwy</text>
+<text x='1000' y='454' class='n' text-anchor='start'></text>
+<text x='1000' y='475' class='n' text-anchor='start'>Pole lamel ok. 26 m², ok. 370 mb lameli 40 × 60</text>
+<text x='1000' y='496' class='n' text-anchor='start'> Obudowy kanałów ok. 11 m².</text>
+<text x='1000' y='517' class='n' text-anchor='start'></text>
+<text x='1000' y='538' class='n' text-anchor='start'>Drewno: termososna albo modrzew syberyjski, olejowane.</text>
+<text x='1000' y='559' class='n' text-anchor='start'>Lamele biegną W–E, w poprzek dźwigarów, rozpiętość do 1,86 m.</text>
+<text x='1000' y='580' class='n' text-anchor='start'>Przy obu końcach pól listwa na murze.</text>
+<text x='1000' y='601' class='n' text-anchor='start'>Pole nad boksem prysznica wykończyć lamelami jak przejście N.</text>
+<text x='1000' y='622' class='n' text-anchor='start'>Między ramą podniesionej pokrywy a lamelami zostaje 5 cm luzu</text>
+<text x='1000' y='643' class='n' text-anchor='start'>   od W i E, 15 cm od N. Wymiar potwierdzić przy pokrywie.</text>
+<text x='1000' y='664' class='n' text-anchor='start'></text>
+<text x='1000' y='685' class='n' text-anchor='start'>Wszystkie obudowy z polami zdejmowanymi przy przepustnicach</text>
+<text x='1000' y='706' class='n' text-anchor='start'>i kratkach. Napięcie LED 24 V, zasilacze poza halą.</text>
+</svg>

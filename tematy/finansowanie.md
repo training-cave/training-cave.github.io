@@ -88,7 +88,7 @@ Te wymagania mogą podnieść koszt budowy. Nie są w obecnej wycenie.
 ## Jak zmniejszyć kwotę do sfinansowania
 - **Etapy:** niecka, stan surowy, okna i elewacje, instalacje. Każdy etap płacę osobno, a między nimi zabezpieczam budynek. Przerwa w budowie nie może trwać dłużej niż 3 lata, bo wygasa pozwolenie.
 - **Praca własna** przy prostych robotach.
-- **Krótsza niecka z przeciwprądem:** mniejszy budynek, mniej wody i ogrzewania. To osobny wariant, na razie odłożony.
+- **Krótsza niecka z przeciwprądem:** mniejszy budynek, mniej wody i ogrzewania. Tak wygląda [wersja P](basen-przeciwprad.html).
 - **Wspólna budowa z kilkoma osobami:** kusząca, ale trzeba ustalić własność, koszty, terminy i wyjście ze spółki.
 
 ## Pytania, na które szukamy odpowiedzi

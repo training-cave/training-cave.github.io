@@ -1,0 +1,132 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1400' height='1112' viewBox='0 0 1400 1112' font-family='Segoe UI, Arial, sans-serif'>
+<style>.h{font-size:19px;font-weight:bold;fill:#1c2833}.ts{font-size:12px;fill:#111}.tr{font-size:12px;fill:#c0392b;font-weight:bold}.tl{font-size:12.5px;fill:#34495e}.tb{font-size:14px;font-weight:bold;fill:#1c2833}.tn{font-size:12px;fill:#111}</style>
+<defs><marker id='ar' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10 z' fill='#2e86c1'/></marker>
+<pattern id='zb' width='10' height='10' patternUnits='userSpaceOnUse' patternTransform='rotate(45)'><rect width='10' height='10' fill='#c4c8ca'/><line x1='0' y1='0' x2='0' y2='10' stroke='#7f8c8d'/></pattern>
+<pattern id='eps' width='12' height='12' patternUnits='userSpaceOnUse'><rect width='12' height='12' fill='#d5d9de'/><circle cx='3' cy='3' r='1.3' fill='#8b95a1'/><circle cx='9' cy='9' r='1.3' fill='#8b95a1'/></pattern>
+<pattern id='wel' width='12' height='12' patternUnits='userSpaceOnUse'><rect width='12' height='12' fill='#fbf0b2'/><path d='M0,6 Q3,0 6,6 T12,6' fill='none' stroke='#c9b037'/></pattern></defs>
+<rect width='1400' height='1112' fill='#fff'/>
+<text x='24' y='62' class='h'>Training Cave, wersja P – okap od północy z rynną</text><text x='24' y='80' class='tl'>Koncepcja. Przekroj miedzy dzwigarami, 480 px = 1 m, spadek 5 % na N. Wymiary na rysunku w cm / m, u = 0 to wewnetrzne lico muru.</text>
+<rect x='54.4' y='88.4' width='345.6' height='892.8' fill='#eef6fb'/>
+<rect x='400' y='88.4' width='489.6' height='892.8' fill='#f7f7f2'/>
+<polygon points='54.4,733.5 476.8,754.6 476.8,581.8 54.4,560.7' fill='#ead7b8' stroke='#8a6a3a'/>
+<polygon points='400,750.8 476.8,754.6 476.8,581.8 400,578' fill='url(#wel)' stroke='#a08a30'/>
+<polygon points='400,578 428.8,579.4 428.8,521.8 400,520.4' fill='url(#wel)' stroke='#a08a30'/>
+<polygon points='428.8,579.4 476.8,581.8 476.8,524.2 428.8,521.8' fill='#a8865c' stroke='#6b4520'/>
+<rect x='400' y='870.8' width='86.4' height='110.4' fill='#dcdcd4' stroke='#555'/>
+<rect x='400' y='755.6' width='86.4' height='115.2' fill='url(#zb)' stroke='#333'/>
+<polygon points='476.8,755.6 486.4,755.6 486.4,524.7 476.8,524.2' fill='#8d6e52' stroke='#4e342e'/>
+<polygon points='486.4,981.2 582.4,981.2 582.4,535.3 486.4,530.5' fill='url(#eps)' stroke='#777'/>
+<polygon points='486.4,530.5 582.4,535.3 582.4,529.5 486.4,524.7' fill='#e74c3c' stroke='#922b21' stroke-width='0.6'/>
+<polygon points='582.4,981.2 587.2,981.2 587.2,535.5 582.4,535.3' fill='#5d6d7e' stroke='#333' stroke-width='0.5'/>
+<polygon points='54.4,503.1 620.8,531.4 620.8,454.6 54.4,426.3' fill='#fde3a7' stroke='#b9770e'/>
+<polygon points='54.4,426.3 620.8,454.6 620.8,437.8 54.4,409.5' fill='#fdf3d8' stroke='#b9770e' stroke-dasharray='5 3'/>
+<polyline points='54.4,503.1 503.2,525.6' fill='none' stroke='#1c2833' stroke-width='2.5'/>
+<polyline points='508,525.8 620.8,531.4' fill='none' stroke='#1c2833' stroke-width='2.5'/>
+<rect x='62' y='826' width='292' height='146' fill='#fff' stroke='#333'/>
+<rect x='62' y='850' width='292' height='50' fill='#fde3a7'/>
+<rect x='62' y='903' width='86.4' height='69' fill='#a8865c'/><rect x='148.4' y='903' width='28.8' height='69' fill='#8d6e52'/>
+<rect x='177.2' y='903' width='176.8' height='15' fill='#e74c3c'/><rect x='177.2' y='918' width='176.8' height='54' fill='url(#eps)'/>
+<line x1='62' y1='900' x2='227.6' y2='900' stroke='#1c2833' stroke-width='5'/><line x1='242' y1='900' x2='354' y2='900' stroke='#1c2833' stroke-width='5'/>
+<rect x='199.6' y='903' width='70.4' height='5' fill='#6c3483'/>
+<text x='68' y='842' class='tr'>Naciecie dolnej blachy - powiekszenie 3x</text><text x='68' y='872' class='ts'>rdzen PIR nienaciety</text>
+<text x='234.8' y='892' class='tr' text-anchor='middle'>5-10 mm</text><text x='276' y='892' class='ts'>blacha 0,4</text>
+<text x='84' y='946' class='ts' style='fill:#fff'>platew</text><text x='195.2' y='946' class='ts'>EPS</text><text x='249.2' y='934' class='ts' style='fill:#6c3483;font-weight:bold'>tasma butylowa</text>
+<polyline points='452.8,424.6 452.8,566.2' fill='none' stroke='#c0392b' stroke-width='2.5'/>
+<polyline points='428.8,521.8 476.8,524.2' fill='none' stroke='#111' stroke-width='3'/>
+<polyline points='54.4,736.4 396.2,753.7 396.2,808.4' fill='none' stroke='#1f618d' stroke-width='2.5'/>
+<polyline points='398.1,981.2 398.1,760.4' fill='none' stroke='#a04000' stroke-width='2' stroke-dasharray='7 3'/>
+<polygon points='54.4,762.3 390.4,779.6 390.4,770 54.4,752.7' fill='#c99a62' stroke='#6b4520' stroke-width='0.8'/>
+<rect x='486.4' y='765.2' width='100.8' height='96' fill='#7d6608' stroke='#333' opacity='0.85'/>
+<rect x='587.2' y='746' width='5.8' height='115.2' fill='#9aa5ad' stroke='#3d4a52'/>
+<rect x='587.2' y='737.8' width='213.6' height='10.6' fill='#9aa5ad' stroke='#3d4a52'/>
+<polyline points='424,837.2 599.2,837.2' fill='none' stroke='#111' stroke-width='2.5' stroke-dasharray='9 3'/>
+<polyline points='424,789.2 599.2,789.2' fill='none' stroke='#111' stroke-width='2.5' stroke-dasharray='9 3'/>
+<rect x='593' y='748.4' width='207.8' height='33.6' fill='#e0b878' stroke='#7a5a2a' stroke-width='0.8'/>
+<rect x='596.8' y='782.5' width='32.6' height='10.6' fill='#c99a62' stroke='#6b4520' stroke-width='0.8'/>
+<rect x='636.2' y='782.5' width='32.6' height='10.6' fill='#c99a62' stroke='#6b4520' stroke-width='0.8'/>
+<rect x='675.5' y='782.5' width='32.6' height='10.6' fill='#c99a62' stroke='#6b4520' stroke-width='0.8'/>
+<rect x='714.9' y='782.5' width='32.6' height='10.6' fill='#c99a62' stroke='#6b4520' stroke-width='0.8'/>
+<rect x='767.2' y='716.2' width='33.6' height='21.6' fill='#e0b878' stroke='#7a5a2a' stroke-width='0.8'/>
+<rect x='767.2' y='239.6' width='33.6' height='21.6' fill='#e0b878' stroke='#7a5a2a' stroke-width='0.8'/>
+<rect x='800.8' y='206' width='21.6' height='576' fill='#e0b878' stroke='#7a5a2a' stroke-width='0.8'/>
+<rect x='822.4' y='213.2' width='1' height='568.8' fill='#111'/>
+<rect x='823.4' y='213.2' width='3.8' height='590.4' fill='#8c9196' stroke='#3d4a52' stroke-width='0.8'/>
+<polyline points='798.9,707.6 798.9,270.8' fill='none' stroke='#000' stroke-width='2' stroke-dasharray='8 2'/>
+<polyline points='572.8,452.7 624.6,453.7 630.4,541' fill='none' stroke='#2c3e50' stroke-width='3'/>
+<polyline points='588.2,531.7 622.7,533.4 622.7,555.4' fill='none' stroke='#2c3e50' stroke-width='3'/>
+<path d='M 611.2 543.4 L 611.2 549.2 A 36 36 0 0 0 683.2 549.2' fill='#eaf2f8' stroke='#566573' stroke-width='4'/>
+<circle cx='647.2' cy='573.2' r='4' fill='#e67e22'/>
+<polyline points='424,424.2 601.6,433' fill='none' stroke='#1b4f72' stroke-width='7'/>
+<polyline points='433.6,423.7 433.6,244.4 767.2,244.4' fill='none' stroke='#1b4f72' stroke-width='3.5'/>
+<polyline points='592,431.6 767.2,256.4' fill='none' stroke='#1b4f72' stroke-width='4'/>
+<polyline points='467.2,423 467.2,567' fill='none' stroke='#c0392b' stroke-width='2.5'/>
+<polyline points='419.2,251.6 419.2,226.6 822.4,203.6 830.6,203.6 830.6,232.4 837.8,239.6' fill='none' stroke='#2c3e50' stroke-width='3.5'/>
+<line x1='791.2' y1='693.2' x2='791.2' y2='818' stroke='#2e86c1' stroke-width='2' marker-end='url(#ar)'/>
+<line x1='712' y1='837.2' x2='712' y2='753.2' stroke='#2e86c1' stroke-width='2' marker-end='url(#ar)'/>
+<text x='64' y='122' class='tb' text-anchor='start'>WNETRZE (hala, szatnia, maszynownia)</text>
+<text x='64' y='476' class='tb' text-anchor='start'>plyta dachowa PIR 160</text>
+<text x='64' y='665.6' class='ts' text-anchor='start'>dzwigar BSH 140 x 360 (widok)</text>
+<text x='64' y='795.2' class='ts' text-anchor='start'>folia Al sufitu, sklejona ze sciana (niebieska)</text>
+<text x='443.2' y='808.4' class='ts' text-anchor='middle'>wieniec</text>
+<text x='443.2' y='822.8' class='ts' text-anchor='middle'>18 x 24</text>
+<text x='443.2' y='914' class='ts' text-anchor='middle'>silikat 18</text>
+<text x='534.4' y='914' class='ts' text-anchor='middle'>EPS 20</text>
+<polyline points='256,750.8 390.4,750.8' fill='none' stroke='#c0392b' stroke-width='0.8' stroke-dasharray='3 2'/>
+<polyline points='256,443.6 390.4,443.6' fill='none' stroke='#c0392b' stroke-width='0.8' stroke-dasharray='3 2'/>
+<text x='64' y='407.6' class='tr' text-anchor='start'>+3,18 wierzch plyty przy licu muru</text>
+<text x='241.6' y='742.2' class='tr' text-anchor='start'>+2,54 spod dzwigara</text>
+<text x='817.6' y='189.2' class='tr' text-anchor='end'>+3,69</text>
+<text x='834.4' y='798.8' class='tr' text-anchor='start'>+2,45</text>
+<polyline points='400,974 486.4,974' fill='none' stroke='#c0392b' stroke-width='1'/>
+<polyline points='400,979.8 400,968.2' fill='none' stroke='#c0392b' stroke-width='1.4'/>
+<polyline points='486.4,979.8 486.4,968.2' fill='none' stroke='#c0392b' stroke-width='1.4'/>
+<text x='443.2' y='966.3' class='tr' text-anchor='middle'>18</text>
+<polyline points='486.4,974 587.2,974' fill='none' stroke='#c0392b' stroke-width='1'/>
+<polyline points='486.4,979.8 486.4,968.2' fill='none' stroke='#c0392b' stroke-width='1.4'/>
+<polyline points='587.2,979.8 587.2,968.2' fill='none' stroke='#c0392b' stroke-width='1.4'/>
+<text x='536.8' y='966.3' class='tr' text-anchor='middle'>20 + 1</text>
+<polyline points='587.2,851.6 827.2,851.6' fill='none' stroke='#c0392b' stroke-width='1'/>
+<polyline points='587.2,857.4 587.2,845.8' fill='none' stroke='#c0392b' stroke-width='1.4'/>
+<polyline points='827.2,857.4 827.2,845.8' fill='none' stroke='#c0392b' stroke-width='1.4'/>
+<text x='707.2' y='843.9' class='tr' text-anchor='middle'>okap 50</text>
+<polyline points='400,165.2 620.8,165.2' fill='none' stroke='#c0392b' stroke-width='1'/>
+<polyline points='400,171 400,159.4' fill='none' stroke='#c0392b' stroke-width='1.4'/>
+<polyline points='620.8,171 620.8,159.4' fill='none' stroke='#c0392b' stroke-width='1.4'/>
+<text x='510.4' y='157.5' class='tr' text-anchor='middle'>plyta poza lico muru: 0,46 m</text>
+<polyline points='620.8,170 620.8,437.8' fill='none' stroke='#c0392b' stroke-width='0.8' stroke-dasharray='4 3'/>
+<polyline points='400,170 400,426.8' fill='none' stroke='#c0392b' stroke-width='0.8' stroke-dasharray='4 3'/>
+<line x1='688' y1='212.2' x2='889.6' y2='126.8' stroke='#777' stroke-width='0.8'/><circle cx='688' cy='212.2' r='2.6' fill='#222'/>
+<text x='895.6' y='130.8' class='tn'>czapka z blachy na wysunietych latach, spadek do srodka</text>
+<line x1='688' y1='318.8' x2='889.6' y2='182.8' stroke='#777' stroke-width='0.8'/><circle cx='688' cy='318.8' r='2.6' fill='#222'/>
+<text x='895.6' y='186.8' class='tn'>wspornik gorny: trojkat na garbach trapezu, wkrety w platew</text>
+<line x1='606.4' y1='452.7' x2='889.6' y2='238.8' stroke='#777' stroke-width='0.8'/><circle cx='606.4' cy='452.7' r='2.6' fill='#222'/>
+<text x='895.6' y='242.8' class='tn'>pas nadrynnowy, garby zamkniete zaslepkami czolowymi</text>
+<line x1='544' y1='489.2' x2='889.6' y2='294.8' stroke='#777' stroke-width='0.8'/><circle cx='544' cy='489.2' r='2.6' fill='#222'/>
+<text x='895.6' y='298.8' class='tn'>PLYTA DACHOWA PRZECHODZI NAD EPS i 7 cm poza tynk - nad rynne</text>
+<line x1='668.8' y1='578' x2='889.6' y2='350.8' stroke='#777' stroke-width='0.8'/><circle cx='668.8' cy='578' r='2.6' fill='#222'/>
+<text x='895.6' y='354.8' class='tn'>rynna 150 na hakach, kabel grzewczy</text>
+<line x1='611.2' y1='533.4' x2='889.6' y2='406.8' stroke='#777' stroke-width='0.8'/><circle cx='611.2' cy='533.4' r='2.6' fill='#222'/>
+<text x='895.6' y='410.8' class='tn'>pas podrynnowy z kapinosem (zakrywa spod i czolo rdzenia)</text>
+<line x1='544' y1='530.5' x2='889.6' y2='462.8' stroke='#777' stroke-width='0.8'/><circle cx='544' cy='530.5' r='2.6' fill='#222'/>
+<text x='895.6' y='466.8' class='tn'>pianka PUR 1 cm + tasma rozprezna od zewnatrz (czerwone)</text>
+<line x1='505.6' y1='525.7' x2='889.6' y2='518.8' stroke='#777' stroke-width='0.8'/><circle cx='505.6' cy='525.7' r='2.6' fill='#222'/>
+<text x='895.6' y='522.8' class='tn'>NACIECIE dolnej blachy 5-10 mm, 3-5 cm od lica muru + tasma butylowa</text>
+<line x1='467.2' y1='557.4' x2='889.6' y2='574.8' stroke='#777' stroke-width='0.8'/><circle cx='467.2' cy='557.4' r='2.6' fill='#222'/>
+<text x='895.6' y='578.8' class='tn'>platew skrajna 100 x 120 nad murem, tasma pod plyta</text>
+<line x1='481.6' y1='649.3' x2='889.6' y2='630.8' stroke='#777' stroke-width='0.8'/><circle cx='481.6' cy='649.3' r='2.6' fill='#222'/>
+<text x='895.6' y='634.8' class='tn'>plyta cementowo-drzazgowa 20 mm miedzy dzwigarami - podloze pod EPS</text>
+<line x1='438.4' y1='695.1' x2='889.6' y2='686.8' stroke='#777' stroke-width='0.8'/><circle cx='438.4' cy='695.1' r='2.6' fill='#222'/>
+<text x='895.6' y='690.8' class='tn'>welna miedzy dzwigarami na calej grubosci muru</text>
+<line x1='544' y1='729.2' x2='889.6' y2='742.8' stroke='#777' stroke-width='0.8'/><circle cx='544' cy='729.2' r='2.6' fill='#222'/>
+<text x='895.6' y='746.8' class='tn'>EPS grafit 20 cm bez przerwy od cokolu do plyty dachowej</text>
+<line x1='688' y1='743.1' x2='889.6' y2='798.8' stroke='#777' stroke-width='0.8'/><circle cx='688' cy='743.1' r='2.6' fill='#222'/>
+<text x='895.6' y='802.8' class='tn'>wspornik okapu co 1,0-1,1 m, kotwy A4 M12 do wienca</text>
+<line x1='544' y1='798.8' x2='889.6' y2='854.8' stroke='#777' stroke-width='0.8'/><circle cx='544' cy='798.8' r='2.6' fill='#222'/>
+<text x='895.6' y='858.8' class='tn'>klocek nosny z twardego PUR / PIR 20 cm w ociepleniu (przekladka)</text>
+<line x1='697.6' y1='788.2' x2='889.6' y2='910.8' stroke='#777' stroke-width='0.8'/><circle cx='697.6' cy='788.2' r='2.6' fill='#222'/>
+<text x='895.6' y='914.8' class='tn'>podbitka z lamel + siatka; przy czole szczelina przelewowa 4 cm</text>
+<text x='24' y='1022' class='tn'>Plyta dachowa na rysunku: L = 8,10 m, budynek w swietle 7,20 m - patrz rysunek dlugosci plyty.</text>
+<text x='24' y='1043' class='tn'>Kolejnosc: dzwigary i platwie, plyta podkladowa, dach PIR, potem EPS dosuniety od dolu (gora klina scieta 5 %) i pianka w styku. Wsporniki dolne z klockami przed EPS.</text>
+<text x='24' y='1064' class='tn'>Szczelnosc od wnetrza: folia Al pod dzwigarami sklejona z paroizolacja sciany. Pianka w styku uszczelnia od wiatru, nie zastepuje folii.</text>
+<text x='24' y='1085' class='tn'>Do potwierdzenia: producent płyt - wysieg plyty i zgoda na naciecie dolnej blachy (najlepiej fabryczne, bez zgody blacha zostaje cala); konstruktor - kotwy, wsporniki, ssanie wiatru na krawedzi.</text>
+</svg>

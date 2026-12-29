@@ -57,3 +57,20 @@ Basen 5 razy w tygodniu do 2 h, fitness 6 razy w tygodniu ok. 2 h, zwykle 1–2 
 | Rachunek z PV 10 kWp (net-billing, zakup 1,00 zł/kWh) | ok. 1 850 zł/rok | ok. 2 250 zł/rok |
 
 Wynik obliczeń, nie pomiar. Dokładność ok. ±10–15 %.
+
+## Wersja P: mały basen z przeciwprądem
+
+Tabele wyżej opisują wersję T (tor 15 m). W wersji P inne są tylko te wartości. Szczegóły: temat o basenie z przeciwprądem.
+
+| Parametr | Wartość |
+|---|---|
+| Wnętrze / obrys | 13,15 × 7,20 m / 13,91 × 7,96 m |
+| Hala z plażą | 48,6 m² |
+| Fitness | 24,8 m² |
+| Maszynownia / szatnia / WC / prysznic | 9,6 / 5,4 / 1,6 / 1,6 m² |
+| Niecka | 5,50 × 3,00 m, woda 1,60 m, ok. 26 m³ |
+| Przeciwprąd | 4 silniki 24 V po ok. 2,5 kW pod podniesioną podłogą, do pływania 5,10 m, tempo do ok. 1:20 na 100 m; układ policzony, nie testowany |
+| Okna S | 4 okna 1,40 × 2,20 m + drzwi harmonijkowe 5,0 × 2,2 m |
+| Okna W / E | 2,50 × 1,40 m / okno 1,80 m i drzwi harmonijkowe 2,0 m |
+| Nawiew do hali | 600 m³/h, parowanie z przeciwprądem ok. 4,8 kg/h |
+| Prąd z przeciwprądem, bez jacuzzi / z jacuzzi | ok. 5 650 / 6 100 kWh/rok, rachunek z PV ok. 1 650 / 2 000 zł/rok |

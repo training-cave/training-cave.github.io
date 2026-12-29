@@ -31,7 +31,7 @@
 <li>Znalazłeś coś ciekawego? AI przygotuje tekst, który wkleisz w <a href="pomysl.html">formularz</a>.</li>
 </ol>
 <div class="karta">
-<label>Co chcesz zrobić?<select id="temat"><option value="p01">Moja wersja budynku i jej koszt</option><option value="p04">Obniżyć koszt</option><option value="p02">Policzyć ogrzewanie i prąd</option><option value="p03">Krótsza niecka z przeciwprądem</option></select></label>
+<label>Co chcesz zrobić?<select id="temat"><option value="p01">Moja wersja budynku i jej koszt</option><option value="p04">Obniżyć koszt</option><option value="p02">Policzyć ogrzewanie i prąd</option><option value="p03">Tor 15 m czy mały basen z przeciwprądem</option></select></label>
 <div class="rzad"><button class="btn" id="kopiuj" type="button">Skopiuj dla mojego AI</button><p id="skop" role="status"></p></div>
 <details><summary>Pokaż tekst, który kopiuję</summary><textarea id="tekst" rows="12" readonly aria-label="Tekst dla AI"></textarea></details>
 </div>
@@ -76,7 +76,7 @@ Ważne
 ## Jak pracować
 
 - Odpowiadaj po polsku, krótko i prostym językiem.
-- Najpierw ustal, co użytkownik chce zmienić: wymiary, budżet, działkę, technologię. Brakujące dane zapytaj, nie zgaduj.
+- Najpierw ustal, co użytkownik chce zmienić: wymiary, budżet, działkę, technologię. Brakujące dane zapytaj, nie zgaduj. Ustal też, której wersji dotyczy pytanie.
 - Koszty podawaj brutto, jako przedział, osobno materiał i robocizna, z datą i źródłem. Szacunek nazywaj szacunkiem.
 - Projekt to samodzielna inwestycja z własną PV 10 kWp. Energię licz z PV w net-billingu.
 - Pamiętaj, że wilgoć decyduje o ścianach, oknach i wentylacji. Przy każdej zmianie sprawdź ryzyko kondensacji.
@@ -160,11 +160,28 @@ Basen 5 razy w tygodniu do 2 h, fitness 6 razy w tygodniu ok. 2 h, zwykle 1–2 
 
 Wynik obliczeń, nie pomiar. Dokładność ok. ±10–15 %.
 
+## Wersja P: mały basen z przeciwprądem
+
+Tabele wyżej opisują wersję T (tor 15 m). W wersji P inne są tylko te wartości. Szczegóły: temat o basenie z przeciwprądem.
+
+| Parametr | Wartość |
+|---|---|
+| Wnętrze / obrys | 13,15 × 7,20 m / 13,91 × 7,96 m |
+| Hala z plażą | 48,6 m² |
+| Fitness | 24,8 m² |
+| Maszynownia / szatnia / WC / prysznic | 9,6 / 5,4 / 1,6 / 1,6 m² |
+| Niecka | 5,50 × 3,00 m, woda 1,60 m, ok. 26 m³ |
+| Przeciwprąd | 4 silniki 24 V po ok. 2,5 kW pod podniesioną podłogą, do pływania 5,10 m, tempo do ok. 1:20 na 100 m; układ policzony, nie testowany |
+| Okna S | 4 okna 1,40 × 2,20 m + drzwi harmonijkowe 5,0 × 2,2 m |
+| Okna W / E | 2,50 × 1,40 m / okno 1,80 m i drzwi harmonijkowe 2,0 m |
+| Nawiew do hali | 600 m³/h, parowanie z przeciwprądem ok. 4,8 kg/h |
+| Prąd z przeciwprądem, bez jacuzzi / z jacuzzi | ok. 5 650 / 6 100 kWh/rok, rachunek z PV ok. 1 650 / 2 000 zł/rok |
+
 ---
 
 # Koszty – szacunek
 
-Stan: grudzień 2026, kwoty **brutto** (z VAT), zaokrąglone. To szacunek autora, nie oferty ani wynik przetargu.
+Stan: grudzień 2026, kwoty **brutto** (z VAT), zaokrąglone. To szacunek autora, nie oferty ani wynik przetargu. Pierwsza tabela dotyczy wersji T (tor 15 m), druga wersji P.
 
 | Część | tys. zł brutto |
 |---|--:|
@@ -183,6 +200,29 @@ Stan: grudzień 2026, kwoty **brutto** (z VAT), zaokrąglone. To szacunek autora
 | **Razem** | **ok. 667–767** |
 
 To ok. 5,5–6,3 tys. zł brutto za m² wnętrza. Bez jacuzzi, sprzętu fitness i zagospodarowania ogrodu.
+
+## Wersja P: mały basen z przeciwprądem
+
+Wnętrze 13,15 × 7,20 m, basen 5,50 × 3,00 m. Kwoty brutto, z przeciwprądem i fotowoltaiką.
+
+<!-- KOSZTY C -->
+| Część | tys. zł brutto |
+|---|--:|
+| Fundamenty, ściany, dach | 171–181 |
+| Okna, drzwi, elewacje | 76 |
+| Rolety zewnętrzne | 18–22 |
+| Niecka i technologia basenu | 67–79 |
+| Pokrywa basenu z napędem | 10–13 |
+| Przeciwprąd | 45–60 |
+| Wentylacja i osuszanie | 51–63 |
+| Ogrzewanie i pompy ciepła | 33–40 |
+| Fotowoltaika 10 kWp na gruncie | 36–42 |
+| Elektryka i automatyka | 24–31 |
+| Woda i kanalizacja | 11–15 |
+| Wykończenie wnętrz | 48–57 |
+| Projekty, pozwolenie, nadzór | 18–19 |
+| **Razem** | **ok. 609–700** |
+<!-- /KOSZTY C -->
 
 ## Gdzie najbardziej przyda się pomoc
 
@@ -208,7 +248,7 @@ Porównaj z wartościami z pliku i wyjaśnij różnice.
 Na końcu przygotuj krótki tekst do formularza projektu Training Cave (kategoria, tytuł, 2–3 zdania, kwota brutto i data, link, nick) i przypomnij mi, że mogę się nim podzielić.
 </script>
 <script type="text/plain" id="p03">
-Porównaj nieckę 15 × 2,3 m z krótszą niecką z przeciwprądem, ok. [6 × 3] m.
+Porównaj wersję T (tor 15 × 2,3 m) z wersją P (basen 5,5 × 3 m z przeciwprądem). Moje wymiary, jeśli inne: [..].
 Moje tempo na 100 m: [..]. Dobierz typ przeciwprądu do treningu triathlonowego: szerokość i prędkość strumienia, pobór prądu, hałas, cena.
 Pokaż różnicę kosztu budowy, energii i miejsca oraz wady obu rozwiązań dla techniki pływania. Podaj źródła i daty cen.
 Na końcu przygotuj krótki tekst do formularza projektu Training Cave (kategoria, tytuł, 2–3 zdania, kwota brutto i data, link, nick) i przypomnij mi, że mogę się nim podzielić.

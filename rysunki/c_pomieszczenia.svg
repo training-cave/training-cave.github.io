@@ -1,0 +1,157 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1500' height='1520' viewBox='0 0 1500 1520' font-family='Segoe UI, Arial, sans-serif'>
+<style>.h{font-size:19px;font-weight:bold;fill:#111}.b{font-size:14.5px;font-weight:bold;fill:#111}.n{font-size:12.5px;fill:#222}.t{font-size:12px;font-weight:600;fill:#111;stroke:#fff;stroke-width:3.5px;paint-order:stroke}.m{font-size:11px;fill:#333;stroke:#fff;stroke-width:3px;paint-order:stroke}.r{font-size:11.5px;font-weight:bold;fill:#c0392b;stroke:#fff;stroke-width:3px;paint-order:stroke}.q{font-size:11.5px;font-weight:bold;fill:#1b4f72}</style>
+<defs><pattern id='mur' width='22' height='14' patternUnits='userSpaceOnUse'><rect width='22' height='14' fill='#e4e4dd'/><path d='M0 0H22M0 7H22M0 0V7M11 7V14' stroke='#aaa79a' stroke-width='0.8'/></pattern><pattern id='zb' width='10' height='10' patternUnits='userSpaceOnUse'><rect width='10' height='10' fill='#c7cbce'/><circle cx='3' cy='4' r='0.9' fill='#7f8a91'/><circle cx='8' cy='8' r='0.7' fill='#7f8a91'/></pattern><pattern id='blk' width='16' height='9' patternUnits='userSpaceOnUse'><rect width='16' height='9' fill='#b6bdc4'/><path d='M0 .5H16M8 0V4.5M0 4.5H16M0 4.5V9' stroke='#6b7680' stroke-width='0.7'/></pattern><pattern id='eps' width='7' height='7' patternUnits='userSpaceOnUse'><rect width='7' height='7' fill='#e3e7ea'/><circle cx='2' cy='2' r='0.8' fill='#98a4ad'/><circle cx='5.5' cy='5.5' r='0.7' fill='#98a4ad'/></pattern><pattern id='xps' width='8' height='8' patternUnits='userSpaceOnUse'><rect width='8' height='8' fill='#f5d0e6'/><path d='M0 8L8 0' stroke='#d98cbf' stroke-width='0.8'/></pattern><pattern id='grn' width='12' height='12' patternUnits='userSpaceOnUse'><rect width='12' height='12' fill='#f3e9d3'/><circle cx='3' cy='3' r='0.8' fill='#c5a46d'/><circle cx='9' cy='8' r='0.8' fill='#c5a46d'/></pattern><pattern id='zas' width='9' height='9' patternUnits='userSpaceOnUse'><rect width='9' height='9' fill='#f9ecb8'/><circle cx='2' cy='2' r='0.8' fill='#b7950b'/><circle cx='6' cy='6' r='0.7' fill='#b7950b'/></pattern><pattern id='gz' width='22' height='22' patternUnits='userSpaceOnUse'><rect width='22' height='22' fill='#dde3e7'/><path d='M0 0H22M0 0V22' stroke='#b3bec6' stroke-width='0.8'/></pattern><pattern id='gu' width='8' height='8' patternUnits='userSpaceOnUse'><rect width='8' height='8' fill='#c3cace'/><circle cx='2' cy='2' r='0.9' fill='#98a4aa'/><circle cx='6' cy='6' r='0.8' fill='#dfe4e6'/></pattern><pattern id='lm' width='8' height='6' patternUnits='userSpaceOnUse'><rect width='8' height='6' fill='#f3e3c8'/><rect width='8' height='3.4' fill='#c99a62'/></pattern><pattern id='lu' width='46' height='30' patternUnits='userSpaceOnUse'><rect width='46' height='30' fill='#80868a'/><path d='M0 0H46M0 0V30M0 10H30M30 0V30M14 10V30' stroke='#5c6266' stroke-width='0.9'/></pattern><pattern id='tr' width='7' height='7' patternUnits='userSpaceOnUse'><rect width='7' height='7' fill='#5f9b46'/><path d='M1 6L2.5 1M4 7L5.5 2' stroke='#a5d182' stroke-width='1'/></pattern><marker id='ar' markerWidth='9' markerHeight='9' refX='7' refY='4' orient='auto'><path d='M0 0L8 4L0 8z' fill='#c0392b'/></marker><marker id='an' markerWidth='9' markerHeight='9' refX='7' refY='4' orient='auto'><path d='M0 0L8 4L0 8z' fill='#1b4f72'/></marker></defs>
+<rect width='1500' height='1520' fill='#fff'/><text x='30' y='36' class='h'>Training Cave, wersja P – maszynownia, szatnia i fitness: ściany, posadzki, sufit</text><text x='30' y='60' class='n'>Koncepcja. Ściany: silikat 18 i 12 (nie stelaż). Wymiary w metrach.</text>
+<text x='30' y='96' class='b' text-anchor='start'>A. Rzut: posadzki i typy ścian</text>
+<rect x='50.48' y='152.48' width='684.32' height='827.84' fill='url(#eps)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='71.28' y='173.28' width='663.52' height='786.24' fill='url(#mur)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='90' y='192' width='589.68' height='748.8' fill='#fff' stroke='#333'/>
+<rect x='698.4' y='192' width='36.4' height='748.8' fill='#eef6fb' stroke='none'/>
+<rect x='90' y='192' width='369.2' height='280.8' fill='url(#gz)' stroke='#555'/>
+<rect x='471.68' y='192' width='208' height='280.8' fill='#eee7dc' stroke='#555'/>
+<rect x='90' y='485.28' width='589.68' height='455.52' fill='url(#gu)' stroke='#555'/>
+<rect x='459.2' y='192' width='12.48' height='280.8' fill='url(#mur)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='90' y='472.8' width='589.68' height='12.48' fill='url(#mur)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='679.68' y='192' width='18.72' height='748.8' fill='url(#mur)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='126.4' y='940.8' width='145.6' height='18.72' fill='#cfe8f7' stroke='#1f6fb2' stroke-width='1.6'/>
+<rect x='126.4' y='959.52' width='145.6' height='20.8' fill='#fff' stroke='#333'/>
+<rect x='318.8' y='940.8' width='145.6' height='18.72' fill='#cfe8f7' stroke='#1f6fb2' stroke-width='1.6'/>
+<rect x='318.8' y='959.52' width='145.6' height='20.8' fill='#fff' stroke='#333'/>
+<rect x='511.2' y='940.8' width='145.6' height='18.72' fill='#cfe8f7' stroke='#1f6fb2' stroke-width='1.6'/>
+<rect x='511.2' y='959.52' width='145.6' height='20.8' fill='#fff' stroke='#333'/>
+<rect x='71.28' y='618.4' width='18.72' height='260' fill='#cfe8f7' stroke='#1f6fb2' stroke-width='1.6'/>
+<rect x='50.48' y='618.4' width='20.8' height='260' fill='#fff' stroke='#333'/>
+<rect x='50.48' y='212.8' width='39.52' height='104' fill='#fff' stroke='#333'/>
+<rect x='528.88' y='152.48' width='93.6' height='39.52' fill='#fff' stroke='#333'/>
+<rect x='679.68' y='197.2' width='18.72' height='83.2' fill='#fff' stroke='#333'/>
+<rect x='537.2' y='472.8' width='93.6' height='12.48' fill='#fff' stroke='#333'/>
+<rect x='682.8' y='556' width='12.48' height='249.6' fill='#cfe8f7' stroke='#1f6fb2' stroke-width='1.6'/>
+<rect x='669.28' y='485.28' width='10.4' height='455.52' fill='#f6e28a' stroke='#8a6d1f'/>
+<rect x='669.28' y='280.4' width='10.4' height='192.4' fill='#f6e28a' stroke='#8a6d1f'/>
+<rect x='90' y='485.28' width='447.2' height='6.24' fill='#f6e28a' stroke='#8a6d1f'/>
+<rect x='95.2' y='197.2' width='358.8' height='270.4' fill='none' stroke='#1e8449' stroke-width='2' stroke-dasharray='7 4'/>
+<rect x='251.2' y='202.4' width='121.68' height='69.68' fill='#fff' fill-opacity='0.55' stroke='#555' stroke-dasharray='5 3'/>
+<text x='312.04' y='240.36' class='m' text-anchor='middle' style='' >centrala</text>
+<rect x='142' y='397.92' width='62.4' height='62.4' fill='#fff' fill-opacity='0.55' stroke='#555' stroke-dasharray='5 3'/>
+<text x='173.2' y='432.24' class='m' text-anchor='middle' style='' >filtr</text>
+<rect x='208.56' y='414.56' width='72.8' height='56.16' fill='#fff' fill-opacity='0.55' stroke='#555' stroke-dasharray='5 3'/>
+<text x='244.96' y='445.76' class='m' text-anchor='middle' style='' >pompa</text>
+<rect x='380.16' y='400' width='58.24' height='58.24' fill='#fff' fill-opacity='0.55' stroke='#555' stroke-dasharray='5 3'/>
+<text x='409.28' y='432.24' class='m' text-anchor='middle' style='' >CWU</text>
+<rect x='472.72' y='322' width='31.2' height='130' fill='#fff' fill-opacity='0.55' stroke='#555' stroke-dasharray='5 3'/>
+<rect x='634.96' y='290.8' width='33.28' height='114.4' fill='#fff' fill-opacity='0.55' stroke='#555' stroke-dasharray='5 3'/>
+<rect x='126.4' y='493.6' width='156' height='140.4' fill='#fff' fill-opacity='0.55' stroke='#555' stroke-dasharray='5 3'/>
+<text x='204.4' y='566.92' class='m' text-anchor='middle' style='' >atlas</text>
+<rect x='359.36' y='493.6' width='162.24' height='62.4' fill='#fff' fill-opacity='0.55' stroke='#555' stroke-dasharray='5 3'/>
+<text x='440.48' y='527.92' class='m' text-anchor='middle' style='' >aneks</text>
+<rect x='318.8' y='670.4' width='88.4' height='202.8' fill='#fff' fill-opacity='0.55' stroke='#555' stroke-dasharray='5 3'/>
+<text x='363' y='774.92' class='m' text-anchor='middle' style='' >bieżnia</text>
+<rect x='490.4' y='696.4' width='72.8' height='166.4' fill='#fff' fill-opacity='0.55' stroke='#555' stroke-dasharray='5 3'/>
+<text x='526.8' y='782.72' class='m' text-anchor='middle' style='' >trenażer</text>
+<rect x='95.2' y='670.4' width='83.2' height='166.4' fill='#fff' fill-opacity='0.55' stroke='#555' stroke-dasharray='5 3'/>
+<text x='136.8' y='756.72' class='m' text-anchor='middle' style='' >sofa</text>
+<rect x='625.6' y='597.6' width='43.68' height='166.4' fill='#fff' fill-opacity='0.55' stroke='#555' stroke-dasharray='5 3'/>
+<text x='648.48' y='680.8' class='m' text-anchor='middle' style='' transform='rotate(-90 648.48 680.8)'>zasilanie przeciwprądu</text>
+<text x='490.4' y='389.6' class='m' text-anchor='middle' style='' transform='rotate(-90 490.4 389.6)'>szafki</text>
+<text x='653.68' y='348' class='m' text-anchor='middle' style='' transform='rotate(-90 653.68 348)'>ławka</text>
+<text x='272' y='327.2' class='t' text-anchor='middle' style='' >MASZYNOWNIA 9,6 m²</text>
+<text x='272' y='348' class='t' text-anchor='middle' style='' >P1</text>
+<text x='568.4' y='327.2' class='t' text-anchor='middle' style='' >SZATNIA</text>
+<text x='568.4' y='348' class='t' text-anchor='middle' style='' >5,4 m², P2</text>
+<text x='454' y='602.8' class='t' text-anchor='middle' style='' >FITNESS 24,8 m², P3</text>
+<circle cx='70.24' cy='545.6' r='16.12' fill='#fff' stroke='#7b1e3a' stroke-width='1.8'/>
+<text x='70.24' y='549.76' class='t' text-anchor='middle' style='' >W1</text>
+<circle cx='70.24' cy='389.6' r='16.12' fill='#fff' stroke='#7b1e3a' stroke-width='1.8'/>
+<text x='70.24' y='393.76' class='t' text-anchor='middle' style='' >W6</text>
+<circle cx='465.44' cy='368.8' r='16.12' fill='#fff' stroke='#7b1e3a' stroke-width='1.8'/>
+<text x='465.44' y='372.96' class='t' text-anchor='middle' style='' >W2</text>
+<circle cx='214.8' cy='479.04' r='16.12' fill='#fff' stroke='#7b1e3a' stroke-width='1.8'/>
+<text x='214.8' y='483.2' class='t' text-anchor='middle' style='' >W3</text>
+<circle cx='689.04' cy='420.8' r='16.12' fill='#fff' stroke='#7b1e3a' stroke-width='1.8'/>
+<text x='689.04' y='424.96' class='t' text-anchor='middle' style='' >W5</text>
+<circle cx='689.04' cy='868' r='16.12' fill='#fff' stroke='#7b1e3a' stroke-width='1.8'/>
+<text x='689.04' y='872.16' class='t' text-anchor='middle' style='' >W4</text>
+<circle cx='464.4' cy='172.24' r='16.12' fill='#fff' stroke='#7b1e3a' stroke-width='1.8'/>
+<text x='464.4' y='176.4' class='t' text-anchor='middle' style='' >W1</text>
+<line x1='90' y1='127.52' x2='459.2' y2='127.52' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='86' y1='131.52' x2='94' y2='123.52' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='455.2' y1='131.52' x2='463.2' y2='123.52' stroke='#c0392b' stroke-width='1.1'/>
+<text x='274.6' y='122.52' class='r' text-anchor='middle' style='' >3,55</text>
+<line x1='471.68' y1='127.52' x2='679.68' y2='127.52' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='467.68' y1='131.52' x2='475.68' y2='123.52' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='675.68' y1='131.52' x2='683.68' y2='123.52' stroke='#c0392b' stroke-width='1.1'/>
+<text x='575.68' y='122.52' class='r' text-anchor='middle' style='' >2,00</text>
+<line x1='25.52' y1='192' x2='25.52' y2='472.8' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='21.52' y1='196' x2='29.52' y2='188' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='21.52' y1='476.8' x2='29.52' y2='468.8' stroke='#c0392b' stroke-width='1.1'/>
+<text x='20.52' y='332.4' class='r' text-anchor='middle' transform='rotate(-90 20.52 332.4)'>2,70</text>
+<line x1='25.52' y1='485.28' x2='25.52' y2='940.8' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='21.52' y1='489.28' x2='29.52' y2='481.28' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='21.52' y1='944.8' x2='29.52' y2='936.8' stroke='#c0392b' stroke-width='1.1'/>
+<text x='20.52' y='713.04' class='r' text-anchor='middle' transform='rotate(-90 20.52 713.04)'>4,38</text>
+<text x='790' y='96' class='b' text-anchor='start'>B. Sufit (widok odbity)</text>
+<rect x='810.48' y='152.48' width='684.32' height='827.84' fill='url(#eps)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='831.28' y='173.28' width='663.52' height='786.24' fill='url(#mur)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='850' y='192' width='589.68' height='748.8' fill='#fff' stroke='#333'/>
+<rect x='1458.4' y='192' width='36.4' height='748.8' fill='#eef6fb' stroke='none'/>
+<rect x='850' y='192' width='369.2' height='280.8' fill='#f4f5f6' stroke='#555'/>
+<rect x='1231.68' y='192' width='208' height='280.8' fill='url(#lm)' stroke='#8a5f30'/>
+<rect x='850' y='485.28' width='589.68' height='455.52' fill='url(#lm)' stroke='#8a5f30'/>
+<rect x='1219.2' y='192' width='12.48' height='280.8' fill='url(#mur)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='850' y='472.8' width='589.68' height='12.48' fill='url(#mur)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='1439.68' y='192' width='18.72' height='748.8' fill='url(#mur)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='886.4' y='940.8' width='145.6' height='18.72' fill='#cfe8f7' stroke='#1f6fb2' stroke-width='1.6'/>
+<rect x='886.4' y='959.52' width='145.6' height='20.8' fill='#fff' stroke='#333'/>
+<rect x='1078.8' y='940.8' width='145.6' height='18.72' fill='#cfe8f7' stroke='#1f6fb2' stroke-width='1.6'/>
+<rect x='1078.8' y='959.52' width='145.6' height='20.8' fill='#fff' stroke='#333'/>
+<rect x='1271.2' y='940.8' width='145.6' height='18.72' fill='#cfe8f7' stroke='#1f6fb2' stroke-width='1.6'/>
+<rect x='1271.2' y='959.52' width='145.6' height='20.8' fill='#fff' stroke='#333'/>
+<rect x='831.28' y='618.4' width='18.72' height='260' fill='#cfe8f7' stroke='#1f6fb2' stroke-width='1.6'/>
+<rect x='810.48' y='618.4' width='20.8' height='260' fill='#fff' stroke='#333'/>
+<rect x='810.48' y='212.8' width='39.52' height='104' fill='#fff' stroke='#333'/>
+<rect x='1288.88' y='152.48' width='93.6' height='39.52' fill='#fff' stroke='#333'/>
+<rect x='1439.68' y='197.2' width='18.72' height='83.2' fill='#fff' stroke='#333'/>
+<rect x='1297.2' y='472.8' width='93.6' height='12.48' fill='#fff' stroke='#333'/>
+<rect x='1442.8' y='556' width='12.48' height='249.6' fill='#cfe8f7' stroke='#1f6fb2' stroke-width='1.6'/>
+<rect x='853.12' y='192' width='14.56' height='748.8' fill='none' stroke='#8a6a3a' stroke-dasharray='7 4'/>
+<rect x='1050.72' y='192' width='14.56' height='748.8' fill='none' stroke='#8a6a3a' stroke-dasharray='7 4'/>
+<rect x='1248.32' y='192' width='14.56' height='748.8' fill='none' stroke='#8a6a3a' stroke-dasharray='7 4'/>
+<rect x='1441.76' y='192' width='14.56' height='748.8' fill='none' stroke='#8a6a3a' stroke-dasharray='7 4'/>
+<rect x='1231.68' y='244' width='208' height='49.92' fill='#e2bd8c' stroke='#6b4520' stroke-width='1.6'/>
+<rect x='1231.68' y='422.88' width='208' height='49.92' fill='#e2bd8c' stroke='#6b4520' stroke-width='1.6'/>
+<text x='1335.68' y='274.16' class='t' text-anchor='middle' style='' >obudowa wywiewu</text>
+<text x='1335.68' y='453.04' class='t' text-anchor='middle' style='' >obudowa nawiewu</text>
+<text x='1335.68' y='358.4' class='t' text-anchor='middle' style='' >lamele</text>
+<text x='1032' y='316.8' class='t' text-anchor='middle' style='' >bez sufitu z lamel:</text>
+<text x='1032' y='337.6' class='m' text-anchor='middle' style='' >folia, widoczne kanały</text>
+<text x='1032' y='355.28' class='m' text-anchor='middle' style='' >pełny dostęp do urządzeń</text>
+<text x='1141.2' y='712' class='t' text-anchor='middle' style='' >lamele 40 × 60 W–E pod dźwigarami</text>
+<text x='1141.2' y='732.8' class='t' text-anchor='middle' style='' >spód +2,62 (N) do +2,84 (S)</text>
+<line x1='870.8' y1='597.6' x2='1411.6' y2='597.6' stroke='#f1c40f' stroke-width='5'/>
+<line x1='870.8' y1='836.8' x2='1411.6' y2='836.8' stroke='#f1c40f' stroke-width='5'/>
+<line x1='1250.4' y1='322' x2='1422' y2='322' stroke='#f1c40f' stroke-width='5'/>
+<rect x='850' y='636.08' width='20.8' height='93.6' fill='#b4babd' stroke='#333'/>
+<text x='879.12' y='687.04' class='m' text-anchor='start' style='' >klimakonwektor nad oknem, +2,29</text>
+<rect x='850' y='530' width='31.2' height='31.2' fill='#bfe6dd' stroke='#14a394'/>
+<text x='889.52' y='549.76' class='m' text-anchor='start' style='' >rekuperator 150</text>
+<rect x='1323.2' y='192' width='31.2' height='29.12' fill='#bfe6dd' stroke='#14a394'/>
+<text x='1359.6' y='212.8' class='m' text-anchor='start' style='' >rek. 60</text>
+<text x='30' y='1030' class='b' text-anchor='start'>C. Typy ścian (od zewnątrz albo od pierwszego pomieszczenia)</text>
+<text x='30' y='1058' class='n'><tspan font-weight='bold' fill='#1b4f72'>W1</tspan> zewnętrzna, fitness i szatnia: EPS 20, silikat 18, folia Al, łaty 40 × 50, GK (w szatni GKBI), farba. Okładzina ok. 5–6 cm od środka.</text>
+<text x='30' y='1079' class='n'><tspan font-weight='bold' fill='#1b4f72'>W2</tspan> maszynownia – szatnia: silikat 12, od szatni tynk cienkowarstwowy i farba, od maszynowni hydroizolacja 15 cm od dołu i farba do pomieszczeń wilgotnych.</text>
+<text x='30' y='1100' class='n'><tspan font-weight='bold' fill='#1b4f72'>W3</tspan> maszynownia – fitness: silikat 12, od fitness przedścianka z wełną 5 cm i GK (hałas centrali i pompy). Razem ok. 19 cm.</text>
+<text x='30' y='1121' class='n'><tspan font-weight='bold' fill='#1b4f72'>W4</tspan> fitness – hala: od fitness GK i ocieplenie 10 cm, silikat 18, papa z wkładką Al, panel. Szyba 2,40 × 1,40 trójszybowa, od hali szkło hartowane.</text>
+<text x='30' y='1142' class='n'><tspan font-weight='bold' fill='#1b4f72'>W5</tspan> szatnia – hala: jak W4, od szatni GKBI. Drzwi szczelne z uszczelką i progiem, hala w podciśnieniu.</text>
+<text x='30' y='1163' class='n'><tspan font-weight='bold' fill='#1b4f72'>W6</tspan> zewnętrzna, maszynownia: EPS 20, silikat 18, folia Al, łaty, płyta cementowa albo GKBI. Ciężkie urządzenia kotwić do muru, przebicia folii uszczelnić.</text>
+<text x='30' y='1220' class='b' text-anchor='start'>Posadzki</text>
+<text x='30' y='1246' class='n'><tspan font-weight='bold' fill='#1b4f72'>P1</tspan> maszynownia: gres R11, fuga epoksydowa, wanna z hydroizolacji 15 cm (zielona linia), spadek do wpustu.</text>
+<text x='30' y='1267' class='n'><tspan font-weight='bold' fill='#1b4f72'>P2</tspan> szatnia: gres R10/B lub R11, hydroizolacja podpłytkowa, wycieraczka przy drzwiach N.</text>
+<text x='30' y='1288' class='n'><tspan font-weight='bold' fill='#1b4f72'>P3</tspan> fitness: guma sportowa 10 mm, pod atlasem 15–20 mm.</text>
+<text x='30' y='1340' class='b' text-anchor='start'>Sprawdź przed przyjęciem</text>
+<text x='30' y='1366' class='n' text-anchor='start'>Ocieplenie W4 zabiera ok. 11 cm z fitness. Trenażer i bieżnia przesunięte 10 cm na W, więc do szafy zasilania</text>
+<text x='30' y='1387' class='n' text-anchor='start'>   zostaje ok. 0,61 m z ociepleniem (do maty trenażera ok. 0,48 m). Rzut pokazuje sam mur, bez okładzin.</text>
+<text x='30' y='1408' class='n' text-anchor='start'>Przedścianka W3 wymaga przesunięcia aneksu i atlasu o ok. 6 cm na S.</text>
+<text x='30' y='1429' class='n' text-anchor='start'>Szafa zasilania i sterowania przeciwprądu: metalowa, wentylowana; miejsce za nią w W4 zostawić bez instalacji, przepust kabli do hali w szczelnej osłonie.</text>
+<text x='30' y='1450' class='n' text-anchor='start'>Obudowy kanałów w szatni: spód ok. +2,15 m, nad drzwiami do fitness sprawdzić po doborze kanałów.</text>
+<text x='30' y='1471' class='n' text-anchor='start'>Obciążenia ścian: atlas, klimakonwektor, lustro i półki na wzmocnieniach ze sklejki za GK.</text>
+</svg>

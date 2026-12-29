@@ -1,0 +1,424 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1460" viewBox="0 0 1120 1460" font-family="Segoe UI, Arial, sans-serif">
+  <style>
+    .s * , .s { vector-effect: non-scaling-stroke; }
+    .ln { stroke:#1d2733; stroke-width:1.2; fill:none; }
+    .thin { stroke:#1d2733; stroke-width:0.8; fill:none; }
+    .joint { stroke:#5d6a73; stroke-width:0.6; fill:none; }
+    .grid { stroke:#8a6a3d; stroke-width:0.7; fill:none; }
+    .dim { stroke:#c0392b; stroke-width:0.8; fill:none; }
+    .dimt { fill:#c0392b; font-size:0.105px; }
+    .lbl { fill:#1d2733; font-size:0.10px; }
+    .lblc { fill:#1d2733; font-size:0.10px; text-anchor:middle; paint-order:stroke; stroke:#f4efe6; stroke-width:0.03px; stroke-linejoin:round; vector-effect:none; }
+    .ttl { fill:#1d2733; font-size:0.15px; font-weight:600; }
+    .wall { fill:#c4cdd3; }
+    .slab { fill:#9aa5ad; }
+    .water { fill:#dcefff; }
+    .chan { fill:#a9d3f0; }
+    .plen { fill:#7fbbe6; }
+    .floor { fill:#c9a77a; }
+    .ped { fill:#555; }
+    .flow { stroke:#1565c0; stroke-width:1.6; fill:none; }
+    .flowd { stroke:#1565c0; stroke-width:1.4; fill:none; stroke-dasharray:5 3; }
+    .sk { fill:#fff; stroke:#6a1b9a; stroke-width:1.4; }
+    .skt { fill:#6a1b9a; font-size:0.075px; text-anchor:middle; font-weight:600; }
+    .noz { fill:#2e7d32; }
+    .nozl { stroke:#2e7d32; stroke-width:2; fill:none; }
+    .nozt { fill:#2e7d32; font-size:0.085px; font-weight:600; }
+    .cab { stroke:#b71c1c; stroke-width:1.3; fill:none; stroke-dasharray:2 2; }
+  </style>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="0.11" markerHeight="0.11" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1565c0"/>
+    </marker>
+    <marker id="arg" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="0.09" markerHeight="0.09" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/>
+    </marker>
+    <pattern id="honey" width="0.05" height="0.05" patternUnits="userSpaceOnUse">
+      <rect width="0.05" height="0.05" fill="#f3f3f3"/>
+      <path d="M0,0 L0.05,0.05 M0.05,0 L0,0.05" stroke="#666" stroke-width="0.006"/>
+    </pattern>
+    <pattern id="lid" width="0.06" height="0.06" patternUnits="userSpaceOnUse">
+      <rect width="0.06" height="0.06" fill="#e8c99e"/>
+      <path d="M0,0.06 L0.06,0" stroke="#8a6a3d" stroke-width="0.008"/>
+    </pattern>
+  </defs>
+
+  
+  <text x="30" y="40" font-size="20" font-weight="700" fill="#1d2733">Training Cave, wersja P – przeciwprąd z podniesioną podłogą</text>
+  <text x="30" y="62" font-size="13" fill="#555">Rysunek koncepcyjny (nie wykonawczy). Wymiary w metrach, głębokości od lustra wody (lustro 0,15 pod koroną). Folia, dno płaskie.</text>
+
+  
+  <g class="s" transform="translate(70,180) scale(110)">
+    <text class="ttl" x="0" y="-0.75">RZUT Z GÓRY</text>
+    <text class="lbl" x="1.5" y="-0.30" text-anchor="middle">PRZÓD (wylot) = ściana W</text>
+    <rect class="wall" x="-0.25" y="-0.25" width="3.50" height="6.00"/>
+    <rect class="water ln" x="0" y="0" width="3" height="5.5"/>
+    <rect class="plen" x="0" y="0" width="3" height="0.40"/>
+    <rect x="0.9" y="0.25" width="1.2" height="0.15" fill="url(#honey)" class="thin"/>
+    <line class="ln" x1="0" y1="0.40" x2="0.9" y2="0.40" stroke-width="2.5"/>
+    <line class="ln" x1="2.1" y1="0.40" x2="3" y2="0.40" stroke-width="2.5"/>
+    <rect x="0" y="0.40" width="3" height="1.40" fill="url(#lid)" opacity="0.55"/>
+    <rect x="0" y="0.40" width="3" height="1.40" fill="none" stroke="#8a3d00" stroke-width="1.4" stroke-dasharray="5 3"/>
+    <line x1="0" y1="1.15" x2="3" y2="1.15" stroke="#5d6a73" stroke-width="3"/>
+    <g fill="#e07b39" stroke="#7a3a10" stroke-width="1" opacity="0.9">
+      <rect x="0.2175" y="0.75" width="0.315" height="0.40"/>
+      <rect x="0.9675" y="0.75" width="0.315" height="0.40"/>
+      <rect x="1.7175" y="0.75" width="0.315" height="0.40"/>
+      <rect x="2.4675" y="0.75" width="0.315" height="0.40"/>
+    </g>
+    <g fill="#444">
+      <rect x="0.325" y="1.04" width="0.10" height="0.40" rx="0.05"/>
+      <rect x="1.075" y="1.04" width="0.10" height="0.40" rx="0.05"/>
+      <rect x="1.825" y="1.04" width="0.10" height="0.40" rx="0.05"/>
+      <rect x="2.575" y="1.04" width="0.10" height="0.40" rx="0.05"/>
+    </g>
+    <g stroke="#1d2733" stroke-width="2">
+      <line x1="0.23" y1="1.02" x2="0.52" y2="1.02"/>
+      <line x1="0.98" y1="1.02" x2="1.27" y2="1.02"/>
+      <line x1="1.73" y1="1.02" x2="2.02" y2="1.02"/>
+      <line x1="2.48" y1="1.02" x2="2.77" y2="1.02"/>
+    </g>
+    <polyline class="cab" points="0.375,1.44 0.375,1.52 0.06,1.52 0.06,0.06"/>
+    <polyline class="cab" points="1.125,1.44 1.125,1.55 0.09,1.55 0.09,0.06"/>
+    <polyline class="cab" points="1.875,1.44 1.875,1.55 2.91,1.55 2.91,0.06"/>
+    <polyline class="cab" points="2.625,1.44 2.625,1.52 2.94,1.52 2.94,0.06"/>
+    
+    <rect class="floor" x="0" y="1.80" width="3" height="3.00" opacity="0.55"/>
+    <g class="grid">
+      <line x1="0" y1="2.55" x2="3" y2="2.55"/><line x1="0" y1="3.30" x2="3" y2="3.30"/><line x1="0" y1="4.05" x2="3" y2="4.05"/>
+    </g>
+    <g stroke="#37474f" stroke-width="3">
+      <line x1="0.75" y1="1.15" x2="0.75" y2="4.800"/><line x1="1.50" y1="1.15" x2="1.50" y2="4.800"/><line x1="2.25" y1="1.15" x2="2.25" y2="4.800"/>
+    </g>
+    <g stroke="#37474f" stroke-width="3">
+      <polyline fill="none" points="0.03,1.15 0.03,5.47 2.97,5.47 2.97,1.15"/>
+    </g>
+    <g stroke="#37474f" stroke-width="3" stroke-dasharray="3 2">
+      <line x1="0.03" y1="1.80" x2="2.97" y2="1.80"/><line x1="0.03" y1="4.800" x2="2.97" y2="4.800"/>
+    </g>
+    <g stroke="#37474f" stroke-width="1.5">
+      <line x1="0.03" y1="2.55" x2="2.97" y2="2.55"/>
+      <line x1="0.03" y1="3.30" x2="2.97" y2="3.30"/>
+      <line x1="0.03" y1="4.05" x2="2.97" y2="4.05"/>
+    </g>
+    <rect x="0" y="4.800" width="3" height="0.70" fill="url(#honey)" class="thin"/>
+    <g fill="#fff" stroke="#1d2733" stroke-width="1">
+      <circle cx="0.50" cy="5.150" r="0.08"/><circle cx="2.50" cy="5.150" r="0.08"/>
+      <rect x="0.305" y="1.50" width="0.14" height="0.14"/><rect x="1.055" y="1.50" width="0.14" height="0.14"/><rect x="1.805" y="1.50" width="0.14" height="0.14"/><rect x="2.555" y="1.50" width="0.14" height="0.14"/>
+    </g>
+    <text class="lblc" x="0.50" y="5.185">S</text><text class="lblc" x="2.50" y="5.185">S</text>
+    <text class="lblc" x="0.375" y="1.605">F</text><text class="lblc" x="1.125" y="1.605">F</text><text class="lblc" x="1.875" y="1.605">F</text><text class="lblc" x="2.625" y="1.605">F</text>
+    <line class="nozl" x1="0.375" y1="1.66" x2="0.375" y2="2.05" marker-end="url(#arg)"/><line class="nozl" x1="1.125" y1="1.66" x2="1.125" y2="2.05" marker-end="url(#arg)"/><line class="nozl" x1="1.875" y1="1.66" x2="1.875" y2="2.05" marker-end="url(#arg)"/><line class="nozl" x1="2.625" y1="1.66" x2="2.625" y2="2.05" marker-end="url(#arg)"/>
+    <rect class="sk" x="0.875" y="5.470" width="0.25" height="0.42"/>
+    <rect class="sk" x="1.875" y="5.470" width="0.25" height="0.42"/>
+    <text class="skt" x="1.00" y="5.710">SK1</text>
+    <text class="skt" x="2.00" y="5.710">SK2</text>
+    <line class="nozl" x1="0.75" y1="-0.25" x2="0.75" y2="0.03"/>
+    <line class="nozl" x1="2.25" y1="-0.25" x2="2.25" y2="0.03"/>
+    <circle class="noz" cx="0.75" cy="0.05" r="0.04"/>
+    <circle class="noz" cx="2.25" cy="0.05" r="0.04"/>
+    <text class="nozt" x="0.81" y="-0.06">D1</text>
+    <text class="nozt" x="2.02" y="-0.06">D2</text>
+    <g class="flow" marker-end="url(#ar)">
+      <line x1="1.5" y1="2.42" x2="1.5" y2="2.80"/>
+      <line x1="1.5" y1="3.45" x2="1.5" y2="4.400"/>
+      <line x1="0.6" y1="0.33" x2="0.95" y2="0.33"/>
+      <line x1="2.4" y1="0.33" x2="2.05" y2="0.33"/>
+    </g>
+    <g class="flowd" marker-end="url(#ar)">
+      <line x1="0.375" y1="4.450" x2="0.375" y2="3.60"/><line x1="1.125" y1="4.450" x2="1.125" y2="3.60"/><line x1="1.875" y1="4.450" x2="1.875" y2="3.60"/><line x1="2.625" y1="4.450" x2="2.625" y2="3.60"/>
+    </g>
+    <text class="lblc" x="1.5" y="0.18">komora wyrównawcza</text>
+    <text class="lblc" x="1.5" y="0.56">prostownica + wylot 1,20 × 0,40</text>
+    <text class="lblc" x="1.5" y="1.73" fill="#8a3d00" font-size="0.085px">strefa silników pod podłogą – pokrywy zdejmowane, zabezpieczone</text>
+    <text class="lblc" x="1.5" y="2.32">PODŁOGA: płyty pełne 0,75 × 0,75 na przegrodach</text>
+    <text class="lblc" x="1.5" y="3.02">STREFA PŁYWANIA 3,00 × 5,10, głęb. 1,15</text>
+    <text class="lblc" x="1.5" y="3.17" font-size="0.085px">pod podłogą 4 kanały 0,72 × 0,41 – 1 kanał na silnik</text>
+    <text class="lblc" x="1.5" y="5.020">krata spływowa 3,00 × 0,70 = 2,1 m², oczka ≤ 8 mm</text>
+    <text class="lbl" x="0.13" y="0.95" font-size="0.07px" fill="#b71c1c" transform="rotate(-90 0.13 0.95)">kable</text>
+    <text class="lbl" x="-0.10" y="4.2" font-size="0.075px" transform="rotate(-90 -0.10 4.2)">ściana: bloczek 25 cm</text>
+    <g class="dim">
+      <line x1="0" y1="-0.45" x2="3" y2="-0.45"/>
+      <line x1="0" y1="-0.51" x2="0" y2="-0.39"/><line x1="3" y1="-0.51" x2="3" y2="-0.39"/>
+      <line x1="0" y1="6.000" x2="3" y2="6.000"/>
+      <line x1="0" y1="5.940" x2="0" y2="6.060"/><line x1="1.00" y1="5.940" x2="1.00" y2="6.060"/>
+      <line x1="2.00" y1="5.940" x2="2.00" y2="6.060"/><line x1="3" y1="5.940" x2="3" y2="6.060"/>
+      <line x1="0.375" y1="1.62" x2="1.125" y2="1.62"/>
+      <line x1="0.375" y1="1.57" x2="0.375" y2="1.67"/><line x1="1.125" y1="1.57" x2="1.125" y2="1.67"/>
+      <line x1="3.45" y1="0" x2="3.45" y2="5.500"/>
+      <line x1="3.39" y1="0" x2="3.51" y2="0"/><line x1="3.39" y1="0.40" x2="3.51" y2="0.40"/>
+      <line x1="3.39" y1="1.80" x2="3.51" y2="1.80"/><line x1="3.39" y1="4.800" x2="3.51" y2="4.800"/>
+      <line x1="3.39" y1="5.500" x2="3.51" y2="5.500"/>
+      <line x1="3.85" y1="0" x2="3.85" y2="5.500"/>
+      <line x1="3.79" y1="0" x2="3.91" y2="0"/><line x1="3.79" y1="5.500" x2="3.91" y2="5.500"/>
+      <line x1="4.20" y1="0.40" x2="4.20" y2="5.500"/>
+      <line x1="4.14" y1="0.40" x2="4.26" y2="0.40"/><line x1="4.14" y1="5.500" x2="4.26" y2="5.500"/>
+    </g>
+    <text class="dimt" text-anchor="middle" x="1.5" y="-0.49">3,00</text>
+    <text class="dimt" text-anchor="middle" x="0.5" y="6.160">1,00</text>
+    <text class="dimt" text-anchor="middle" x="1.5" y="6.160">1,00 (osie SK)</text>
+    <text class="dimt" text-anchor="middle" x="2.5" y="6.160">1,00</text>
+    <text class="dimt" text-anchor="middle" x="0.75" y="1.605" font-size="0.085px">0,75</text>
+    <text class="lbl" x="0" y="6.320" font-size="0.085px">tunele: osie x = 0,375 / 1,125 / 1,875 / 2,625; przegrody PP (belki) w x = 0,75 / 1,50 / 2,25</text>
+    <text class="dimt" x="3.56" y="0.23" text-anchor="start">0,40</text>
+    <text class="dimt" x="3.56" y="1.13" text-anchor="start">1,40</text>
+    <text class="dimt" x="3.56" y="3.33" text-anchor="start">3,00</text>
+    <text class="dimt" x="3.56" y="5.180" text-anchor="start">0,70</text>
+    <text class="dimt" x="3.96" y="2.80" text-anchor="start">5,50</text>
+    <text class="dimt" x="4.31" y="2.90" text-anchor="start">5,10</text>
+    <text class="dimt" x="4.31" y="3.02" text-anchor="start" font-size="0.075px">pływanie</text>
+    <text class="lbl" x="3.20" y="5.920" text-anchor="middle">TYŁ = E</text>
+    <text class="lbl" x="-0.34" y="3.6" font-size="0.085px" transform="rotate(-90 -0.34 3.6)">bok S – przejście 1,00 od wody</text>
+    <text class="lbl" x="3.16" y="4.35" font-size="0.085px" transform="rotate(-90 3.16 4.35)">bok N – plaża, wejście do wody (drabinka)</text>
+    <text class="lbl" x="0" y="6.55">Położenie w budynku: przód = W, przejście serwisowe 0,80 od wody; tył = E,</text>
+    <text class="lbl" x="0" y="6.69">przejście 1,00. Skimmery mieszczą się pod przejściem E. Akumulatory i sterowanie: szafa w fitness.</text>
+  </g>
+
+  
+  <g class="s" transform="translate(660,195) scale(110)">
+    <text class="ttl" x="0" y="-0.47">PRZEKRÓJ A–A (strefa pływania)</text>
+    <rect class="wall" x="-0.25" y="-0.15" width="3.50" height="1.75"/>
+    <rect class="slab" x="-0.25" y="1.60" width="3.50" height="0.20"/>
+    <g class="joint">
+      <line x1="-0.25" y1="0.10" x2="0" y2="0.10"/><line x1="-0.25" y1="0.35" x2="0" y2="0.35"/>
+      <line x1="-0.25" y1="0.60" x2="0" y2="0.60"/><line x1="-0.25" y1="0.85" x2="0" y2="0.85"/>
+      <line x1="-0.25" y1="1.10" x2="0" y2="1.10"/><line x1="-0.25" y1="1.35" x2="0" y2="1.35"/>
+      <line x1="3" y1="0.10" x2="3.25" y2="0.10"/><line x1="3" y1="0.35" x2="3.25" y2="0.35"/>
+      <line x1="3" y1="0.60" x2="3.25" y2="0.60"/><line x1="3" y1="0.85" x2="3.25" y2="0.85"/>
+      <line x1="3" y1="1.10" x2="3.25" y2="1.10"/><line x1="3" y1="1.35" x2="3.25" y2="1.35"/>
+    </g>
+    <rect fill="#fff" x="0" y="-0.15" width="3" height="0.15"/>
+    <rect class="water" x="0" y="0" width="3" height="1.60"/>
+    <rect class="chan" x="0" y="1.19" width="3" height="0.41"/>
+    <line x1="0" y1="0" x2="3" y2="0" stroke="#1565c0" stroke-width="1.5"/>
+    <g fill="#37474f">
+      <rect x="0.7375" y="1.19" width="0.025" height="0.41"/><rect x="1.4875" y="1.19" width="0.025" height="0.41"/><rect x="2.2375" y="1.19" width="0.025" height="0.41"/>
+      <rect x="0.015" y="1.19" width="0.025" height="0.41"/><rect x="2.96" y="1.19" width="0.025" height="0.41"/>
+      <g fill="#78909c"><rect x="0.04" y="1.19" width="0.6975" height="0.05"/><rect x="0.7625" y="1.19" width="0.725" height="0.05"/><rect x="1.5125" y="1.19" width="0.725" height="0.05"/><rect x="2.2625" y="1.19" width="0.6975" height="0.05"/></g>
+    </g>
+    <rect class="floor" x="0" y="1.15" width="3" height="0.04"/>
+    <text class="lblc" x="1.5" y="0.55">strefa pływania – pełna szerokość 3,00, głębokość 1,15</text>
+    <text class="lblc" x="1.5" y="1.11" font-size="0.085px">podłoga: płyty pełne na przegrodach PP i podporach przyściennych</text>
+    <text class="lblc" x="0.375" y="1.43" font-size="0.085px">kanał 1</text><text class="lblc" x="1.125" y="1.43" font-size="0.085px">kanał 2</text><text class="lblc" x="1.875" y="1.43" font-size="0.085px">kanał 3</text><text class="lblc" x="2.625" y="1.43" font-size="0.085px">kanał 4</text>
+    <text class="lblc" x="1.5" y="1.54" font-size="0.075px">razem ≈ 1,2 m² → ok. 0,47 m/s</text>
+    <text class="lbl" x="0.06" y="1.315" style="font-size:0.07px">poprzeczki co 0,75</text>
+    <text class="lblc" x="1.5" y="1.73" font-size="0.085px" fill="#fff">płyta fundamentowa – płaska, bez uskoku</text>
+    <text class="lbl" x="0.02" y="-0.035" font-size="0.085px">lustro wody (środek otworu skimmera)</text>
+    <g class="dim">
+      <line x1="0" y1="-0.30" x2="3" y2="-0.30"/>
+      <line x1="0" y1="-0.36" x2="0" y2="-0.24"/><line x1="3" y1="-0.36" x2="3" y2="-0.24"/>
+      <line x1="0" y1="1.97" x2="3" y2="1.97"/>
+      <line x1="0" y1="1.91" x2="0" y2="2.03"/><line x1="0.75" y1="1.91" x2="0.75" y2="2.03"/><line x1="1.50" y1="1.91" x2="1.50" y2="2.03"/><line x1="2.25" y1="1.91" x2="2.25" y2="2.03"/><line x1="3" y1="1.91" x2="3" y2="2.03"/>
+      <line x1="-0.45" y1="-0.15" x2="-0.45" y2="1.60"/>
+      <line x1="-0.51" y1="-0.15" x2="-0.39" y2="-0.15"/><line x1="-0.51" y1="0" x2="-0.39" y2="0"/>
+      <line x1="-0.51" y1="1.15" x2="-0.39" y2="1.15"/><line x1="-0.51" y1="1.60" x2="-0.39" y2="1.60"/>
+      <line x1="3.40" y1="0" x2="3.40" y2="1.60"/>
+      <line x1="3.34" y1="0" x2="3.46" y2="0"/><line x1="3.34" y1="1.60" x2="3.46" y2="1.60"/>
+      <line x1="3.68" y1="-0.15" x2="3.68" y2="1.60"/>
+      <line x1="3.62" y1="-0.15" x2="3.74" y2="-0.15"/><line x1="3.62" y1="1.60" x2="3.74" y2="1.60"/>
+    </g>
+    <text class="dimt" text-anchor="middle" x="1.5" y="-0.34">3,00</text>
+    <text class="dimt" text-anchor="middle" x="0.375" y="2.13">0,75</text><text class="dimt" text-anchor="middle" x="1.125" y="2.13">0,75</text><text class="dimt" text-anchor="middle" x="1.875" y="2.13">0,75</text><text class="dimt" text-anchor="middle" x="2.625" y="2.13">0,75</text>
+    <text class="dimt" x="-0.50" y="-0.04" text-anchor="end">0,15</text>
+    <text class="dimt" x="-0.50" y="0.62" text-anchor="end">1,15</text>
+    <text class="dimt" x="-0.50" y="1.42" text-anchor="end">0,45</text>
+    <text class="dimt" x="3.45" y="0.82" text-anchor="start">1,60</text>
+    <text class="dimt" x="3.73" y="0.74" text-anchor="start">1,75</text>
+    <text class="dimt" x="3.73" y="0.86" text-anchor="start" font-size="0.075px">7×0,25</text>
+  </g>
+
+  
+  <g class="s" transform="translate(660,510) scale(110)">
+    <text class="ttl" x="0" y="-0.45">PRZEKRÓJ C–C (przez tunele, widok w stronę wylotu)</text>
+    <rect class="wall" x="-0.25" y="-0.15" width="3.50" height="1.75"/>
+    <rect class="slab" x="-0.25" y="1.60" width="3.50" height="0.20"/>
+    <g class="joint">
+      <line x1="-0.25" y1="0.10" x2="0" y2="0.10"/><line x1="-0.25" y1="0.35" x2="0" y2="0.35"/>
+      <line x1="-0.25" y1="0.60" x2="0" y2="0.60"/><line x1="-0.25" y1="0.85" x2="0" y2="0.85"/>
+      <line x1="-0.25" y1="1.10" x2="0" y2="1.10"/><line x1="-0.25" y1="1.35" x2="0" y2="1.35"/>
+      <line x1="3" y1="0.10" x2="3.25" y2="0.10"/><line x1="3" y1="0.35" x2="3.25" y2="0.35"/>
+      <line x1="3" y1="0.60" x2="3.25" y2="0.60"/><line x1="3" y1="0.85" x2="3.25" y2="0.85"/>
+      <line x1="3" y1="1.10" x2="3.25" y2="1.10"/><line x1="3" y1="1.35" x2="3.25" y2="1.35"/>
+    </g>
+    <rect fill="#fff" x="0" y="-0.15" width="3" height="0.15"/>
+    <rect class="water" x="0" y="0" width="3" height="1.60"/>
+    <g fill="#b9c3ca">
+      <rect x="0" y="0" width="0.90" height="1.15"/>
+      <rect x="2.10" y="0" width="0.90" height="1.15"/>
+      <rect x="0.90" y="0.50" width="1.20" height="0.65"/>
+      <rect x="0.90" y="0" width="1.20" height="0.10"/>
+    </g>
+    <rect fill="url(#honey)" class="thin" x="0.90" y="0.10" width="1.20" height="0.40"/>
+    <line x1="0" y1="0" x2="3" y2="0" stroke="#1565c0" stroke-width="1.5"/>
+    <rect x="0" y="1.15" width="3" height="0.04" fill="url(#lid)"/>
+    <rect class="slab" x="0" y="1.19" width="3" height="0.41"/>
+    <g fill="#e07b39" stroke="#7a3a10" stroke-width="1">
+      <circle cx="0.375" cy="1.395" r="0.1575"/><circle cx="1.125" cy="1.395" r="0.1575"/>
+      <circle cx="1.875" cy="1.395" r="0.1575"/><circle cx="2.625" cy="1.395" r="0.1575"/>
+    </g>
+    <g class="chan" stroke="#7a3a10" stroke-width="0.6">
+      <circle cx="0.375" cy="1.395" r="0.145"/><circle cx="1.125" cy="1.395" r="0.145"/>
+      <circle cx="1.875" cy="1.395" r="0.145"/><circle cx="2.625" cy="1.395" r="0.145"/>
+    </g>
+    <g stroke="#1d2733" stroke-width="2.2" stroke-linecap="round">
+      <path d="M0.375,1.395 l0,-0.13 M0.375,1.395 l0.113,0.065 M0.375,1.395 l-0.113,0.065"/>
+      <path d="M1.125,1.395 l0,-0.13 M1.125,1.395 l0.113,0.065 M1.125,1.395 l-0.113,0.065"/>
+      <path d="M1.875,1.395 l0,-0.13 M1.875,1.395 l0.113,0.065 M1.875,1.395 l-0.113,0.065"/>
+      <path d="M2.625,1.395 l0,-0.13 M2.625,1.395 l0.113,0.065 M2.625,1.395 l-0.113,0.065"/>
+    </g>
+    <text class="lblc" x="1.5" y="0.32">wylot z prostownicą 1,20 × 0,40</text>
+    <text class="lblc" x="1.5" y="0.85">ściana komory wyrównawczej</text>
+    <text class="lbl" x="0.02" y="1.12" font-size="0.085px" fill="#8a3d00">pokrywy zdejmowane (podłoga)</text>
+    <text class="lblc" x="1.5" y="1.73" font-size="0.085px" fill="#fff">płyta fundamentowa – płaska, bez uskoku</text>
+    <g class="dim">
+      <line x1="0.90" y1="-0.28" x2="2.10" y2="-0.28"/>
+      <line x1="0.90" y1="-0.34" x2="0.90" y2="-0.22"/><line x1="2.10" y1="-0.34" x2="2.10" y2="-0.22"/>
+      <line x1="0" y1="1.97" x2="3" y2="1.97"/>
+      <line x1="0" y1="1.91" x2="0" y2="2.03"/><line x1="0.375" y1="1.91" x2="0.375" y2="2.03"/>
+      <line x1="1.125" y1="1.91" x2="1.125" y2="2.03"/><line x1="1.875" y1="1.91" x2="1.875" y2="2.03"/>
+      <line x1="2.625" y1="1.91" x2="2.625" y2="2.03"/><line x1="3" y1="1.91" x2="3" y2="2.03"/>
+      <line x1="-0.45" y1="0" x2="-0.45" y2="1.395"/>
+      <line x1="-0.51" y1="0" x2="-0.39" y2="0"/><line x1="-0.51" y1="1.395" x2="-0.39" y2="1.395"/>
+      <line x1="3.40" y1="0" x2="3.40" y2="0.50"/>
+      <line x1="3.34" y1="0" x2="3.46" y2="0"/><line x1="3.34" y1="0.10" x2="3.46" y2="0.10"/><line x1="3.34" y1="0.50" x2="3.46" y2="0.50"/>
+      <line x1="3.40" y1="1.19" x2="3.40" y2="1.60"/>
+      <line x1="3.34" y1="1.19" x2="3.46" y2="1.19"/><line x1="3.34" y1="1.60" x2="3.46" y2="1.60"/>
+    </g>
+    <text class="dimt" text-anchor="middle" x="1.5" y="-0.32">1,20</text>
+    <text class="dimt" text-anchor="middle" x="0.1875" y="2.13" font-size="0.085px">0,375</text>
+    <text class="dimt" text-anchor="middle" x="0.75" y="2.13">0,75</text>
+    <text class="dimt" text-anchor="middle" x="1.50" y="2.13">0,75</text>
+    <text class="dimt" text-anchor="middle" x="2.25" y="2.13">0,75</text>
+    <text class="dimt" text-anchor="middle" x="2.8125" y="2.13" font-size="0.085px">0,375</text>
+    <text class="dimt" x="-0.50" y="0.72" text-anchor="end">1,395</text>
+    <text class="dimt" x="3.45" y="0.075" text-anchor="start">0,10</text>
+    <text class="dimt" x="3.45" y="0.33" text-anchor="start">0,40</text>
+    <text class="dimt" x="3.45" y="1.43" text-anchor="start">0,41</text>
+    <text class="lbl" x="0.02" y="1.85" font-size="0.075px">tunel Ø0,315: zapas ok. 4,5 cm; przy śrubie pierścień, luz 3–6 mm</text>
+  </g>
+
+  
+  <g transform="translate(610,795)" font-size="12.5" fill="#1d2733">
+    <text font-weight="700" font-size="14">Uwagi</text>
+    <text y="21">• Niecka 5,50 × 3,00 (pływanie 5,10): ściany 1,75 (7 × 25 cm; bloczki 6 × 30 = 1,80</text>
+    <text y="37">   – do uzgodnienia), płyta płaska bez uskoku; woda 1,60; nad podłogą 1,15.</text>
+    <text y="56">• Podłoga: płyty PEŁNE 0,75 × 0,75 na 3 przegrodach PP i podporach</text>
+    <text y="72">   wolnostojących (nic nie przebija folii); poprzeczki 2,5 × 5 cm co 0,75.</text>
+    <text y="91">• Pod podłogą 4 kanały 0,72 × 0,41 (1 na silnik) ≈ 1,2 m² → ok. 0,47 m/s.</text>
+    <text y="110">• Strefa silników 1,40: 4 silniki obok siebie, bez kolumn, na wspornikach</text>
+    <text y="126">   przy przegrodzie; tunele DN315 co 0,75 z pierścieniem przy śrubie (luz 3–6 mm).</text>
+    <text y="145" fill="#b71c1c">• Kable w szczelnych rurach Ø63: naroża komory, korona niecki nad lustrem,</text>
+    <text y="161" fill="#b71c1c">   kanał pod przejściem W, szafa pod szybą fitness – bez otworów pod lustrem.</text>
+    <text y="180">• Krata spływowa 3,00 × 0,70 = 2,1 m² → ok. 0,26 m/s.</text>
+    <text y="199">• SK – skimmery (ściana tylna); D – dysze do komory (−1,00, pod płytą perf.);</text>
+    <text y="215">   F – 4 dysze denne tuż za silnikami (do tyłu); S – studzienki pod kratą.</text>
+    <text y="234">• Wylot 1,20 × 0,40 → ok. 1,15–1,25 m/s przy 2000–2150 m³/h.</text>
+    <text y="253">• Zasilanie 24 V SELV, akumulator i sterowniki poza strefami.</text>
+  </g>
+
+  
+  <g class="s" transform="translate(130,1170) scale(110)">
+    <text class="ttl" x="0" y="-0.55">PRZEKRÓJ B–B (wzdłuż, przez oś kanału 1, x = 0,375; SK i D rzutowane – linia przerywana)</text>
+    <rect class="wall" x="-0.25" y="-0.15" width="6.00" height="1.75"/>
+    <rect class="slab" x="-0.25" y="1.60" width="6.00" height="0.20"/>
+    <g class="joint">
+      <line x1="-0.25" y1="0.10" x2="0" y2="0.10"/><line x1="-0.25" y1="0.35" x2="0" y2="0.35"/>
+      <line x1="-0.25" y1="0.60" x2="0" y2="0.60"/><line x1="-0.25" y1="0.85" x2="0" y2="0.85"/>
+      <line x1="-0.25" y1="1.10" x2="0" y2="1.10"/><line x1="-0.25" y1="1.35" x2="0" y2="1.35"/>
+      <line x1="5.500" y1="0.10" x2="5.750" y2="0.10"/><line x1="5.500" y1="0.35" x2="5.750" y2="0.35"/>
+      <line x1="5.500" y1="0.60" x2="5.750" y2="0.60"/><line x1="5.500" y1="0.85" x2="5.750" y2="0.85"/>
+      <line x1="5.500" y1="1.10" x2="5.750" y2="1.10"/><line x1="5.500" y1="1.35" x2="5.750" y2="1.35"/>
+    </g>
+    <rect fill="#fff" x="0" y="-0.15" width="5.5" height="0.15"/>
+    <rect class="water" x="0" y="0" width="5.5" height="1.60"/>
+    <rect class="plen" x="0" y="0" width="0.40" height="1.60"/>
+    <rect class="chan" x="0.43" y="1.19" width="5.07" height="0.41"/>
+    <rect class="slab" x="0.40" y="-0.15" width="0.03" height="1.30"/>
+    <rect x="0.40" y="0.10" width="0.03" height="0.40" fill="none" stroke="#1d2733" stroke-width="0.8" stroke-dasharray="3 2"/>
+    <rect class="floor" x="0.43" y="1.15" width="4.37" height="0.04"/>
+    <rect x="0.43" y="1.15" width="1.37" height="0.04" fill="url(#lid)"/>
+    <rect x="4.800" y="1.15" width="0.70" height="0.04" fill="url(#honey)" stroke="#1d2733" stroke-width="0.6"/>
+    <g fill="#37474f">
+      <rect x="1.785" y="1.19" width="0.03" height="0.07"/><rect x="1.785" y="1.56" width="0.03" height="0.04"/>
+      <rect x="4.785" y="1.19" width="0.03" height="0.07"/><rect x="4.785" y="1.56" width="0.03" height="0.04"/>
+      <rect x="5.460" y="1.19" width="0.025" height="0.41"/>
+    </g>
+    <g fill="none" stroke="#37474f" stroke-width="0.8" stroke-dasharray="3 2">
+      <line x1="1.785" y1="1.26" x2="1.785" y2="1.56"/><line x1="1.815" y1="1.26" x2="1.815" y2="1.56"/>
+      <line x1="4.785" y1="1.26" x2="4.785" y2="1.56"/><line x1="4.815" y1="1.26" x2="4.815" y2="1.56"/>
+    </g>
+    <g fill="#78909c" stroke="#37474f" stroke-width="0.6"><rect x="2.5375" y="1.19" width="0.025" height="0.05"/><rect x="3.2875" y="1.19" width="0.025" height="0.05"/><rect x="4.0375" y="1.19" width="0.025" height="0.05"/></g>
+    <text class="lbl" x="1.40" y="1.72" style="font-size:0.08px">belki z otworami: 1,80 i 4,80; poprzeczki: 2,55 / 3,30 / 4,05; podpora tylna: 5,47</text>
+    <text class="lbl" x="2.05" y="1.37" font-size="0.075px">w tle: przegroda PP 0,41 (belka podłogi)</text>
+    <line x1="0" y1="0" x2="5.500" y2="0" stroke="#1565c0" stroke-width="1.5"/>
+    <rect x="0.75" y="1.2375" width="0.40" height="0.315" fill="none" stroke="#e07b39" stroke-width="2"/>
+    <rect x="0.75" y="1.2375" width="0.40" height="0.014" fill="#e07b39"/>
+    <rect x="0.75" y="1.5385" width="0.40" height="0.014" fill="#e07b39"/>
+    <rect class="slab" x="1.15" y="1.19" width="0.02" height="0.0475"/>
+    <rect class="slab" x="1.15" y="1.5525" width="0.02" height="0.0475"/>
+    <line x1="1.02" y1="1.26" x2="1.02" y2="1.53" stroke="#1d2733" stroke-width="3"/>
+    <ellipse cx="1.24" cy="1.395" rx="0.20" ry="0.055" fill="#444"/>
+    <rect x="1.30" y="1.45" width="0.025" height="0.15" fill="#666"/>
+    <polyline class="cab" points="1.40,1.37 1.55,1.37 1.55,1.23 0.15,1.23 0.15,-0.06 -0.30,-0.06"/>
+    <text class="lbl" x="0.55" y="-0.24" font-size="0.075px" fill="#b71c1c">← kable przez koronę niecki i pod przejściem W do szafy w fitness</text>
+    <rect x="1.48" y="1.50" width="0.10" height="0.10" fill="#fff" stroke="#2e7d32" stroke-width="1.2"/>
+    <line x1="1.60" y1="1.55" x2="2.05" y2="1.55" stroke="#2e7d32" stroke-width="1.6" marker-end="url(#arg)"/>
+    <text class="nozt" x="1.49" y="1.47">F</text>
+    <rect x="5.050" y="1.60" width="0.22" height="0.16" fill="#fff" stroke="#1d2733" stroke-width="1"/>
+    <text class="lblc" x="5.160" y="1.715" font-size="0.085px">S</text>
+    <g fill="none" stroke="#6a1b9a" stroke-width="1.4" stroke-dasharray="4 2">
+      <path d="M5.5,-0.10 L5.5,0.10 L5.75,0.10 L5.75,0.30 L6.05,0.30 L6.05,-0.15"/>
+      <line x1="5.900" y1="0.30" x2="5.900" y2="0.90"/>
+    </g>
+    <rect x="5.495" y="-0.10" width="0.01" height="0.20" fill="#6a1b9a"/>
+    <text class="nozt" x="5.800" y="-0.20" fill="#6a1b9a">SK</text>
+    <line x1="-0.45" y1="1.00" x2="0.02" y2="1.00" stroke="#2e7d32" stroke-width="1.6" stroke-dasharray="4 2"/>
+    <line x1="0.04" y1="1.00" x2="0.22" y2="1.00" stroke="#2e7d32" stroke-width="1.6" marker-end="url(#arg)"/>
+    <text class="nozt" x="-0.42" y="0.95">D</text>
+    <g class="flow" marker-end="url(#ar)">
+      <line x1="1.3" y1="0.35" x2="2.1" y2="0.35"/>
+      <line x1="5.150" y1="0.70" x2="5.150" y2="1.10"/>
+      <line x1="4.7" y1="1.34" x2="4.0" y2="1.34"/>
+      <line x1="0.72" y1="1.395" x2="0.48" y2="1.395"/>
+      <line x1="0.26" y1="1.50" x2="0.26" y2="0.55"/>
+      <line x1="4.700" y1="0.06" x2="5.350" y2="0.06"/>
+    </g>
+    <text class="lbl" x="2.2" y="0.39">strefa pływania (strumień do tyłu), głębokość 1,15</text>
+    <text class="lbl" x="2.6" y="1.11" font-size="0.085px">podłoga podniesiona – płyty pełne, zdejmowane</text>
+    <text class="lbl" x="0.45" y="1.11" font-size="0.085px" fill="#8a3d00">pokrywy</text>
+    <text class="lbl" x="2.35" y="1.57" font-size="0.085px">powrót pod podłogą (ok. 0,47 m/s)</text>
+    <text class="lbl" x="4.820" y="1.10" font-size="0.075px">krata</text>
+    <text class="lbl" x="3.65" y="0.10" font-size="0.075px" fill="#1565c0">powierzchnia → SK</text>
+    <text class="lbl" x="1.45" y="1.30" font-size="0.075px">gondola</text>
+    <text class="lbl" x="0.03" y="0.66" font-size="0.085px">komora</text>
+    <text class="lbl" x="0.03" y="0.76" font-size="0.085px">wyrówn.</text>
+    <text class="lbl" x="-0.20" y="-0.40" font-size="0.085px">PRZÓD (W)</text>
+    <text class="lbl" x="5.050" y="-0.22" font-size="0.085px">TYŁ (E)</text>
+    <g class="dim">
+      <line x1="0" y1="2.00" x2="5.500" y2="2.00"/>
+      <line x1="0" y1="1.94" x2="0" y2="2.06"/><line x1="0.40" y1="1.94" x2="0.40" y2="2.06"/>
+      <line x1="0.75" y1="1.94" x2="0.75" y2="2.06"/><line x1="1.15" y1="1.94" x2="1.15" y2="2.06"/>
+      <line x1="1.80" y1="1.94" x2="1.80" y2="2.06"/><line x1="4.800" y1="1.94" x2="4.800" y2="2.06"/>
+      <line x1="5.500" y1="1.94" x2="5.500" y2="2.06"/>
+      <line x1="0" y1="2.30" x2="5.500" y2="2.30"/>
+      <line x1="0" y1="2.24" x2="0" y2="2.36"/><line x1="0.40" y1="2.24" x2="0.40" y2="2.36"/><line x1="5.500" y1="2.24" x2="5.500" y2="2.36"/>
+      <line x1="-0.62" y1="-0.15" x2="-0.62" y2="1.60"/>
+      <line x1="-0.68" y1="-0.15" x2="-0.56" y2="-0.15"/><line x1="-0.68" y1="0" x2="-0.56" y2="0"/>
+      <line x1="-0.68" y1="1.15" x2="-0.56" y2="1.15"/><line x1="-0.68" y1="1.60" x2="-0.56" y2="1.60"/>
+      <line x1="6.250" y1="0" x2="6.250" y2="1.60"/>
+      <line x1="6.190" y1="0" x2="6.310" y2="0"/><line x1="6.190" y1="1.60" x2="6.310" y2="1.60"/>
+    </g>
+    <text class="dimt" text-anchor="middle" x="0.20" y="2.16">0,40</text>
+    <text class="dimt" text-anchor="middle" x="0.575" y="2.16">0,35</text>
+    <text class="dimt" text-anchor="middle" x="0.95" y="2.16">0,40</text>
+    <text class="dimt" text-anchor="middle" x="1.475" y="2.16">0,65</text>
+    <text class="dimt" text-anchor="middle" x="3.30" y="2.16">3,00</text>
+    <text class="dimt" text-anchor="middle" x="5.150" y="2.16">0,70</text>
+    <text class="dimt" text-anchor="middle" x="0.20" y="2.46">0,40</text>
+    <text class="dimt" text-anchor="middle" x="2.95" y="2.46">5,10 – długość pływania (całość 5,50)</text>
+    <text class="dimt" x="-0.67" y="-0.04" text-anchor="end">0,15</text>
+    <text class="dimt" x="-0.67" y="0.62" text-anchor="end">1,15</text>
+    <text class="dimt" x="-0.67" y="1.42" text-anchor="end">0,45</text>
+    <text class="dimt" x="6.300" y="0.82" text-anchor="start">1,60</text>
+  </g>
+</svg>

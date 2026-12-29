@@ -2,7 +2,7 @@
 
 ![Widok z góry bez dachu](rysunki/widok_z_gory.jpg)
 
-Projektuję prywatny budynek z torem 15 m, fitness i odnową. Udostępniam koncepcję, żeby wspólnie znaleźć lepsze i tańsze rozwiązania. Możesz też zrobić na jej podstawie własną wersję.
+Projektuję prywatny budynek do treningu w dwóch wersjach: T z torem 15 m i P z małym basenem i przeciwprądem. W obu jest fitness i odnowa. Udostępniam koncepcję, żeby wspólnie znaleźć lepsze i tańsze rozwiązania. Możesz też zrobić na jej podstawie własną wersję.
 
 > **To koncepcja, nie projekt budowlany.** Konstrukcję, elektrykę i wentylację musi sprawdzić projektant z uprawnieniami. Korzystasz na własną odpowiedzialność.
 
@@ -12,7 +12,9 @@ Projektuję prywatny budynek z torem 15 m, fitness i odnową. Udostępniam konce
 | [koszty.md](koszty.md) | koszty w przedziałach i pytania do Was |
 | [tematy/](tematy/) | szczegóły dla fachowców: układ, konstrukcja, basen, wentylacja, energia, koszty z pozycjami |
 | [rzut parteru](rysunki/rzut_parteru.svg) | układ pomieszczeń z wymiarami |
-| [film](film/training_cave.mp4) i `3d/` | film i model 3D budynku, najlepiej oglądać na stronie projektu |
+| [film T](film/training_cave.mp4), [film P](film/przeciwprad_budynek.mp4), [działanie przeciwprądu](film/przeciwprad_dzialanie.mp4) | filmy z obu wersji |
+| `3d/`, `3d-przeciwprad/` | modele 3D wersji T i P, najlepiej oglądać na stronie projektu |
+| [rzut parteru P](rysunki/c_rzut.svg) | układ wersji P z wymiarami |
 | [prompty/](prompty/) | gotowe polecenia dla Twojego AI |
 | [paczka ZIP dla AI](pobierz/training_cave_dla_ai.zip) | pliki do dołączenia w ChatGPT, Gemini, Claude i podobnych |
 | [CLAUDE.md](CLAUDE.md) | instrukcja dla AI |

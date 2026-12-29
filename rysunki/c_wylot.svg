@@ -1,0 +1,370 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="2000" viewBox="0 0 1200 2000" font-family="Segoe UI, Arial, sans-serif">
+  <style>
+    .s * , .s { vector-effect: non-scaling-stroke; }
+    .thin { stroke:#1d2733; stroke-width:0.8; fill:none; }
+    .hid { stroke:#1d2733; stroke-width:1; fill:none; stroke-dasharray:5 3; }
+    .joint { stroke:#5d6a73; stroke-width:0.6; fill:none; }
+    .dim { stroke:#c0392b; stroke-width:0.8; fill:none; }
+    .dimt { fill:#c0392b; font-size:12px; }
+    .lbl { fill:#1d2733; font-size:11px; }
+    .ttl { fill:#1d2733; font-size:16px; font-weight:600; }
+    .wall { fill:#c4cdd3; }
+    .slab { fill:#9aa5ad; }
+    .water { fill:#dcefff; }
+    .chan { fill:#a9d3f0; }
+    .plen { fill:#7fbbe6; }
+    .floor { fill:#c9a77a; }
+    .pp { fill:#eef2f4; stroke:#1d2733; stroke-width:1; }
+    .flow { stroke:#1565c0; stroke-width:2; fill:none; }
+    .cab { stroke:#b71c1c; stroke-width:1.4; fill:none; stroke-dasharray:4 3; }
+    .co circle { fill:#fff; stroke:#b71c1c; stroke-width:1.2; }
+    .co text { fill:#b71c1c; font-size:12px; font-weight:700; text-anchor:middle; }
+    .co line { stroke:#b71c1c; stroke-width:0.9; }
+  </style>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1565c0"/>
+    </marker>
+    <marker id="arg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/>
+    </marker>
+    <pattern id="honey" width="9" height="9" patternUnits="userSpaceOnUse">
+      <rect width="9" height="9" fill="#f6f6f6"/>
+      <path d="M0,0 L9,9 M9,0 L0,9" stroke="#777" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="cells" width="20" height="20" patternUnits="userSpaceOnUse">
+      <rect width="20" height="20" fill="#f6f6f6" stroke="#666" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="krata" width="10" height="10" patternUnits="userSpaceOnUse">
+      <path d="M0,0 L10,0 M0,0 L0,10" stroke="#37474f" stroke-width="2"/>
+    </pattern>
+    <pattern id="lid" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#e8c99e"/>
+      <path d="M0,8 L8,0" stroke="#8a6a3d" stroke-width="1"/>
+    </pattern>
+    <marker id="ark" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1d2733"/>
+    </marker>
+  </defs>
+
+  <text x="30" y="40" font-size="20" font-weight="700" fill="#1d2733">Training Cave, wersja P – przeciwprąd: wylot z prostownicą</text>
+  <text x="30" y="62" font-size="13" fill="#555">Rysunek koncepcyjny. Wymiary w metrach (detal kasety w mm), głębokości od lustra wody. Wszystkie elementy z PP jako wyjmowany wkład – bez przebijania folii.</text>
+
+  
+  <text class="ttl" x="40" y="110">PRZEKRÓJ D–D (pionowo przez oś wylotu, x = 1,50)</text>
+  <g transform="translate(175,225)">
+    
+    <rect class="wall" x="-75" y="-45" width="75" height="525"/>
+    <g class="joint"><line x1="-75" y1="30" x2="0" y2="30"/><line x1="-75" y1="105" x2="0" y2="105"/><line x1="-75" y1="180" x2="0" y2="180"/><line x1="-75" y1="255" x2="0" y2="255"/><line x1="-75" y1="330" x2="0" y2="330"/><line x1="-75" y1="405" x2="0" y2="405"/></g>
+    <rect class="slab" x="-75" y="480" width="540" height="60"/>
+    <rect x="-80" y="-63" width="95" height="18" fill="#8d8d8d"/>
+    <text class="lbl" x="-78" y="-70">korona / kamień</text>
+    
+    <rect fill="#fff" x="0" y="-45" width="465" height="45"/>
+    <rect class="plen" x="0" y="-36" width="120" height="516"/>
+    <rect class="water" x="129" y="0" width="336" height="345"/>
+    <rect class="chan" x="120" y="357" width="345" height="123"/>
+    <line x1="129" y1="0" x2="465" y2="0" stroke="#1565c0" stroke-width="2"/>
+    <text class="lbl" x="250" y="-8" fill="#1565c0">lustro wody w basenie</text>
+    
+    <rect x="0" y="-57" width="135" height="12" fill="url(#lid)" stroke="#8a6a3d"/>
+    <rect x="-40" y="-63" width="6" height="40" fill="#555"/>
+    
+    <rect class="pp" x="120" y="-45" width="9" height="75"/>
+    <rect class="pp" x="120" y="150" width="9" height="195"/>
+    <rect x="121" y="30" width="7" height="120" fill="#37474f"/>
+    
+    <rect class="floor" x="129" y="345" width="336" height="12"/>
+    <rect x="129" y="345" width="336" height="12" fill="url(#lid)" opacity="0.6"/>
+    
+    <path d="M0,120 A90,90 0 0 1 90,30 L90,-45 L0,-45 Z" fill="#e3e8eb" stroke="#1d2733" stroke-width="2"/>
+    <text class="lbl" x="5" y="-24" font-size="9">przestrzeń</text>
+    <text class="lbl" x="5" y="-13" font-size="9">zamknięta,</text>
+    <text class="lbl" x="5" y="-2" font-size="9">odpowietrz.</text>
+    <circle cx="30" cy="54" r="3" fill="#fff" stroke="#1d2733"/>
+    
+    <rect x="90" y="-45" width="30" height="69" fill="#cfe3f3" stroke="#1d2733"/>
+    <rect x="90" y="24" width="30" height="6" fill="#455a64"/>
+    <rect x="100" y="-30" width="8" height="54" fill="#666"/>
+    
+    <path d="M30,165 L30,130 Q30,70 90,70" fill="none" stroke="#1d2733" stroke-width="3"/>
+    <path d="M60,175 L60,150 Q60,110 90,110" fill="none" stroke="#1d2733" stroke-width="3"/>
+    
+    <path d="M120,250 L93,172 Q90,162 90,150 L120,150 Z" fill="#eef2f4" stroke="#1d2733" stroke-width="1.5"/>
+    
+    <rect x="90" y="30" width="30" height="120" fill="url(#honey)" stroke="#1d2733" stroke-width="1.5"/>
+    
+    <line x1="0" y1="270" x2="120" y2="270" stroke="#1d2733" stroke-width="6" stroke-dasharray="7 4"/>
+    
+    <rect x="225" y="371" width="120" height="95" fill="none" stroke="#e07b39" stroke-width="2.5"/>
+    <rect x="345" y="357" width="6" height="14" class="slab"/>
+    <rect x="345" y="466" width="6" height="14" class="slab"/>
+    <line x1="306" y1="378" x2="306" y2="459" stroke="#1d2733" stroke-width="4"/>
+    <ellipse cx="390" cy="418" rx="60" ry="16" fill="#444"/>
+    <text class="lbl" x="232" y="395">tunel DN315</text>
+    
+    <line x1="-75" y1="300" x2="8" y2="300" stroke="#2e7d32" stroke-width="2.5"/>
+    <line x1="8" y1="300" x2="45" y2="300" stroke="#2e7d32" stroke-width="2" marker-end="url(#arg)"/>
+    
+    <path d="M0,390 A90,90 0 0 0 90,480 L0,480 Z" fill="#eef2f4" stroke="#1d2733" stroke-width="1.5"/>
+    <text class="lbl" x="22" y="474" font-size="9">R 0,30</text>
+    
+    <g class="flow" marker-end="url(#ar)">
+      <path d="M215,440 L95,440 Q40,440 35,380"/>
+      <line x1="24" y1="370" x2="24" y2="290"/>
+      <line x1="24" y1="255" x2="24" y2="185"/>
+      <path d="M15,180 L15,120 Q15,45 85,45"/>
+      <path d="M45,200 L45,140 Q45,90 85,90"/>
+      <line x1="76" y1="255" x2="76" y2="185"/>
+      <line x1="140" y1="90" x2="250" y2="90" stroke-width="3.5"/>
+    </g>
+    <text class="lbl" x="150" y="78" fill="#1565c0" font-weight="600">strumień 1,15–1,25 m/s</text>
+    <text class="lbl" x="135" y="230" fill="#1565c0">w komorze w górę ok. 0,46 m/s</text>
+    <text class="lbl" x="135" y="244" fill="#1565c0">(przekrój 3,00 × 0,40)</text>
+    
+    <g class="co">
+      <line x1="175" y1="300" x2="129" y2="300"/><circle cx="185" cy="300" r="10"/><text x="185" y="304">1</text>
+      <line x1="160" y1="-80" x2="100" y2="-55"/><circle cx="170" cy="-84" r="10"/><text x="170" y="-80">2</text>
+      <line x1="175" y1="270" x2="110" y2="270"/><circle cx="185" cy="270" r="10"/><text x="185" y="274">3</text>
+      <line x1="152" y1="178" x2="96" y2="156"/><circle cx="162" cy="182" r="10"/><text x="162" y="186">5</text>
+      <line x1="152" y1="136" x2="110" y2="120"/><circle cx="162" cy="140" r="10"/><text x="162" y="144">6</text>
+      <line x1="160" y1="45" x2="125" y2="55"/><circle cx="170" cy="42" r="10"/><text x="170" y="46">7</text>
+      <line x1="55" y1="320" x2="40" y2="303"/><circle cx="62" cy="328" r="10"/><text x="62" y="332">8</text>
+      <line x1="160" y1="462" x2="60" y2="448"/><circle cx="170" cy="464" r="10"/><text x="170" y="468">9</text>
+      <line x1="120" y1="-30" x2="108" y2="-15"/><circle cx="130" cy="-33" r="10"/><text x="130" y="-29">10</text>
+      <line x1="-35" y1="75" x2="22" y2="85"/><circle cx="-45" cy="73" r="10"/><text x="-45" y="77">11</text>
+    </g>
+    <text class="lbl" x="58" y="148" font-size="9">R ≥ 30</text>
+    
+    <g class="dim">
+      <line x1="-130" y1="0" x2="-130" y2="480"/>
+      <line x1="-136" y1="0" x2="-124" y2="0"/><line x1="-136" y1="30" x2="-124" y2="30"/><line x1="-136" y1="150" x2="-124" y2="150"/>
+      <line x1="-136" y1="270" x2="-124" y2="270"/><line x1="-136" y1="345" x2="-124" y2="345"/><line x1="-136" y1="480" x2="-124" y2="480"/>
+      <line x1="0" y1="575" x2="120" y2="575"/><line x1="0" y1="569" x2="0" y2="581"/><line x1="120" y1="569" x2="120" y2="581"/>
+      <line x1="90" y1="605" x2="120" y2="605"/><line x1="90" y1="599" x2="90" y2="611"/><line x1="120" y1="599" x2="120" y2="611"/>
+    </g>
+    <text class="dimt" x="-136" y="19" text-anchor="end">0,10</text>
+    <text class="dimt" x="-136" y="94" text-anchor="end">0,40</text>
+    <text class="dimt" x="-136" y="214" text-anchor="end">0,40</text>
+    <text class="dimt" x="-136" y="312" text-anchor="end">0,25</text>
+    <text class="dimt" x="-136" y="417" text-anchor="end">0,45</text>
+    <text class="dimt" x="60" y="595" text-anchor="middle">0,40 komora</text>
+    <text class="dimt" x="105" y="625" text-anchor="middle">0,10 prostownica</text>
+    <text class="lbl" x="-128" y="-4" font-size="10">0</text>
+    <text class="lbl" x="-70" y="-5" font-size="10">PRZÓD</text>
+  </g>
+
+  
+  <text class="ttl" x="700" y="110">WIDOK A – ścianka komory od strony basenu</text>
+  <g transform="translate(745,200)">
+    <rect class="wall" x="-29" y="-17" width="403" height="201"/>
+    <rect class="slab" x="-29" y="184" width="403" height="23"/>
+    <rect x="-29" y="-24" width="403" height="7" fill="#8d8d8d"/>
+    <rect fill="#e3e8eb" stroke="#1d2733" x="0" y="-17" width="345" height="149"/>
+    <rect class="floor" x="0" y="132" width="345" height="5"/>
+    <rect class="chan" x="0" y="137" width="345" height="47"/>
+    <line x1="0" y1="0" x2="345" y2="0" stroke="#1565c0" stroke-width="2"/>
+    <rect x="103.5" y="11.5" width="138" height="46" fill="url(#krata)" stroke="#1d2733" stroke-width="1.5"/>
+    
+    <rect class="hid" x="101" y="9" width="143" height="51"/>
+    <line class="hid" x1="0" y1="103.5" x2="101" y2="60"/>
+    <line class="hid" x1="345" y1="103.5" x2="244" y2="60"/>
+    <line class="hid" x1="0" y1="103.5" x2="345" y2="103.5" stroke-width="2.5"/>
+    <circle cx="86" cy="115" r="5" fill="none" stroke="#2e7d32" stroke-width="1.5" stroke-dasharray="3 2"/>
+    <circle cx="259" cy="115" r="5" fill="none" stroke="#2e7d32" stroke-width="1.5" stroke-dasharray="3 2"/>
+    <text class="lbl" x="172" y="85" text-anchor="middle">ścianka komory PP 30 mm</text>
+    <text class="lbl" x="172" y="164" text-anchor="middle">przejście pod podłogą do komory</text>
+    <text class="lbl" x="172" y="225" text-anchor="middle" font-size="10">(linie przerywane – elementy za ścianką: ramka, skosy, płyta perforowana, dysze D)</text>
+    <g class="co">
+      <line x1="40" y1="70" x2="50" y2="82"/><circle cx="33" cy="62" r="10"/><text x="33" y="66">4</text>
+      <line x1="300" y1="92" x2="300" y2="103"/><circle cx="300" cy="82" r="10"/><text x="300" y="86">3</text>
+      <line x1="262" y1="34" x2="240" y2="34"/><circle cx="272" cy="34" r="10"/><text x="272" y="38">7</text>
+      <line x1="86" y1="105" x2="86" y2="110"/><circle cx="86" cy="95" r="9"/><text x="86" y="99">8</text>
+    </g>
+    <g class="dim">
+      <line x1="0" y1="-40" x2="345" y2="-40"/>
+      <line x1="0" y1="-46" x2="0" y2="-34"/><line x1="103.5" y1="-46" x2="103.5" y2="-34"/>
+      <line x1="241.5" y1="-46" x2="241.5" y2="-34"/><line x1="345" y1="-46" x2="345" y2="-34"/>
+      <line x1="0" y1="-62" x2="345" y2="-62"/><line x1="0" y1="-68" x2="0" y2="-56"/><line x1="345" y1="-68" x2="345" y2="-56"/>
+      <line x1="390" y1="0" x2="390" y2="184"/>
+      <line x1="384" y1="0" x2="396" y2="0"/><line x1="384" y1="11.5" x2="396" y2="11.5"/><line x1="384" y1="57.5" x2="396" y2="57.5"/>
+      <line x1="384" y1="103.5" x2="396" y2="103.5"/><line x1="384" y1="132" x2="396" y2="132"/><line x1="384" y1="184" x2="396" y2="184"/>
+    </g>
+    <text class="dimt" x="52" y="-45" text-anchor="middle">0,90</text>
+    <text class="dimt" x="172" y="-45" text-anchor="middle">1,20 wylot</text>
+    <text class="dimt" x="293" y="-45" text-anchor="middle">0,90</text>
+    <text class="dimt" x="172" y="-67" text-anchor="middle">3,00</text>
+    <text class="dimt" x="400" y="9">0,10</text>
+    <text class="dimt" x="400" y="38">0,40</text>
+    <text class="dimt" x="400" y="84">0,40</text>
+    <text class="dimt" x="400" y="122">0,25</text>
+    <text class="dimt" x="400" y="162">0,45</text>
+  </g>
+
+  
+  <g transform="translate(700,450)" font-size="12.5" fill="#1d2733">
+    <text font-weight="700" font-size="14">Elementy</text>
+    <text y="22"><tspan fill="#b71c1c" font-weight="700">1</tspan>  Ścianka komory: PP 30 mm, od pokrywy do podłogi, cała szerokość 3,00.</text>
+    <text y="42"><tspan fill="#b71c1c" font-weight="700">2</tspan>  Pokrywa komory: mocowana do korony nad wodą (przenosi nadciśnienie</text>
+    <text y="58">     ok. 1–1,5 kPa; trzyma wkład i szyb kasety od góry).</text>
+    <text y="78"><tspan fill="#b71c1c" font-weight="700">3</tspan>  Płyta perforowana PP 20 mm na −0,90: otwory Ø20–25, ok. 45 % prześwitu;</text>
+    <text y="94">     wyrównuje przepływ na szerokości; regulacja przez zaślepianie otworów.</text>
+    <text y="114"><tspan fill="#b71c1c" font-weight="700">4</tspan>  Skosy PP: zwężenie 3,00 → 1,20 między −0,90 a −0,50 (ok. 2,5 : 1).</text>
+    <text y="134"><tspan fill="#b71c1c" font-weight="700">5</tspan>  Wylot 1,20 × 0,40 w ściance komory, bez ramki wystającej do komory;</text>
+    <text y="150">     pod nim owiewka (skos PP) z krawędzią R ≥ 30 – brak płaskiego dna.</text>
+    <text y="170"><tspan fill="#b71c1c" font-weight="700">6</tspan>  Prostownica: plaster miodu PP, komórki 12–15 mm, głęb. 100 mm, w kasecie</text>
+    <text y="186">     wsuwanej od góry zamkniętym szybem; płyta górna kasety z uszczelką.</text>
+    <text y="206"><tspan fill="#b71c1c" font-weight="700">7</tspan>  Krata w otworze ścianki: stal 316L lub PP, oczka ≤ 10 mm.</text>
+    <text y="226"><tspan fill="#b71c1c" font-weight="700">8</tspan>  Dysze D (filtracja) na −1,00, pod płytą perforowaną – ich woda też</text>
+    <text y="242">     przechodzi przez prostownicę.</text>
+    <text y="262"><tspan fill="#b71c1c" font-weight="700">9</tspan>  Strefa uspokojenia: strumienie z tuneli (ok. 2 m/s) zawracają w górę</text>
+    <text y="278">     po kierownicy łukowej PP R ≈ 0,30 w narożniku (bez martwej strefy).</text>
+    <text y="298"><tspan fill="#b71c1c" font-weight="700">10</tspan> Uchwyt kasety – serwis: zdjąć pokrywę, wyciągnąć kasetę do góry.</text>
+    <text y="318"><tspan fill="#b71c1c" font-weight="700">11</tspan> Kolano: dach łukowy PP R ≈ 0,30 + 2 kierownice; nad dachem przestrzeń</text>
+    <text y="334">     zamknięta (odpowietrzenie Ø10) – brak martwej strefy i wiru nad wylotem.</text>
+    <text y="360" font-weight="700">Straty: płyta perf. ok. 0,1–0,2 kPa, prostownica ok. 0,3–0,6 kPa.</text>
+  </g>
+
+  
+  <text class="ttl" x="40" y="880">DETAL E – kaseta prostownicy (bok)</text>
+  <g transform="translate(90,960)">
+    <rect x="0" y="0" width="105" height="252" fill="none" stroke="#1d2733" stroke-width="2"/>
+    <rect x="6" y="6" width="87" height="246" fill="url(#honey)"/>
+    <rect x="93" y="6" width="12" height="246" fill="#37474f"/>
+    <rect x="42" y="-50" width="15" height="50" fill="#666"/>
+    <rect x="30" y="-58" width="39" height="10" fill="#666"/>
+    <line x1="140" y1="40" x2="140" y2="-40" stroke="#1d2733" stroke-width="1.5" marker-end="url(#ar)"/>
+    <text class="lbl" x="148" y="0">wyjmowanie</text>
+    <text class="lbl" x="148" y="14">do góry</text>
+    <text class="lbl" x="148" y="120">← plaster miodu</text>
+    <text class="lbl" x="148" y="134">   PP, 100 mm</text>
+    <text class="lbl" x="148" y="200">← płyta górna z uszczelką</text>
+    <text class="lbl" x="148" y="214">   zamyka szyb kasety</text>
+    <g class="dim">
+      <line x1="6" y1="272" x2="93" y2="272"/><line x1="6" y1="266" x2="6" y2="278"/><line x1="93" y1="266" x2="93" y2="278"/>
+      <line x1="-20" y1="6" x2="-20" y2="252"/><line x1="-26" y1="6" x2="-14" y2="6"/><line x1="-26" y1="252" x2="-14" y2="252"/>
+    </g>
+    <text class="dimt" x="50" y="290" text-anchor="middle">100</text>
+    <text class="dimt" x="-24" y="134" text-anchor="end">400</text>
+    <text class="lbl" x="0" y="310" font-size="10">rama kasety PP 10 mm, prowadnice w szybie; krata osobno w ściance</text>
+  </g>
+
+  <text class="ttl" x="420" y="880">DETAL F – prostownica od strony basenu (fragment, skala 1:1 ok.)</text>
+  <g transform="translate(440,960)">
+    <rect x="0" y="0" width="240" height="160" fill="url(#cells)" stroke="#1d2733" stroke-width="1.5"/>
+    <rect x="120" y="0" width="120" height="160" fill="url(#krata)" opacity="0.85"/>
+    <line x1="120" y1="0" x2="120" y2="160" stroke="#b71c1c" stroke-width="1" stroke-dasharray="4 3"/>
+    <text class="lbl" x="5" y="180">komórki 20 mm (bez kraty)</text>
+    <text class="lbl" x="125" y="180">z kratą, oczka 10 mm</text>
+    <g class="dim">
+      <line x1="0" y1="-12" x2="20" y2="-12"/><line x1="0" y1="-18" x2="0" y2="-6"/><line x1="20" y1="-18" x2="20" y2="-6"/>
+    </g>
+    <text class="dimt" x="26" y="-8">20</text>
+    <text class="lbl" x="260" y="30">Komórki sześciokątne lub kwadratowe;</text>
+    <text class="lbl" x="260" y="46">głębokość ≥ 6–8 × szerokość komórki (100 / 12–15).</text>
+    <text class="lbl" x="260" y="70">Gotowy rdzeń komórkowy PP (płyty</text>
+    <text class="lbl" x="260" y="86">50–75 mm, 2 warstwy) albo wiązka</text>
+    <text class="lbl" x="260" y="102">rurek PVC Ø16 × 100 (ok. 1900 szt.).</text>
+    <text class="lbl" x="260" y="126">Krata chroni plaster miodu i palce.</text>
+  </g>
+  
+  <text class="ttl" x="40" y="1355">RZUT K – komora wyrównawcza z góry (pokrywa zdjęta), skala jak D–D</text>
+  <g transform="translate(150,1530)">
+    
+    <rect class="wall" x="-75" y="-75" width="1050" height="75"/>
+    <rect class="wall" x="-75" y="0" width="75" height="400"/>
+    <rect class="wall" x="900" y="0" width="75" height="400"/>
+    
+    <rect x="0" y="129" width="900" height="271" fill="url(#lid)" opacity="0.45"/>
+    <line x1="0" y1="345" x2="900" y2="345" stroke="#5d6a73" stroke-width="3" stroke-dasharray="8 4"/>
+    <g fill="none" stroke="#e07b39" stroke-width="2" stroke-dasharray="6 3">
+      <rect x="65" y="225" width="95" height="120"/><rect x="290" y="225" width="95" height="120"/>
+      <rect x="515" y="225" width="95" height="120"/><rect x="740" y="225" width="95" height="120"/>
+    </g>
+    <g fill="#444" opacity="0.7">
+      <rect x="105" y="250" width="15" height="80" rx="7"/><rect x="330" y="250" width="15" height="80" rx="7"/>
+      <rect x="555" y="250" width="15" height="80" rx="7"/><rect x="780" y="250" width="15" height="80" rx="7"/>
+    </g>
+    <g class="flow" marker-end="url(#ar)" opacity="0.8">
+      <line x1="112" y1="222" x2="112" y2="150"/><line x1="337" y1="222" x2="337" y2="150"/>
+      <line x1="562" y1="222" x2="562" y2="150"/><line x1="787" y1="222" x2="787" y2="150"/>
+    </g>
+    <text class="lbl" x="450" y="200" text-anchor="middle">strefa silników pod pokrywami (−1,15); strumienie z tuneli płyną pod ścianką komory</text>
+    <text class="lbl" x="450" y="380" text-anchor="middle">przegroda tuneli y = 1,15 · kasety silników z tunelami DN315 (linia przerywana)</text>
+    
+    <rect class="plen" x="0" y="0" width="900" height="120"/>
+    
+    <rect x="0" y="0" width="270" height="120" fill="#e3e8eb" stroke="#1d2733"/>
+    <rect x="630" y="0" width="270" height="120" fill="#e3e8eb" stroke="#1d2733"/>
+    <rect x="270" y="0" width="360" height="90" fill="#e3e8eb" stroke="#1d2733"/>
+    <g stroke="#1d2733" stroke-width="0.8" stroke-dasharray="5 3">
+      <line x1="0" y1="120" x2="270" y2="0"/><line x1="900" y1="120" x2="630" y2="0"/>
+      <line x1="270" y1="30" x2="630" y2="30"/><line x1="270" y1="60" x2="630" y2="60"/>
+    </g>
+    <circle cx="450" cy="18" r="4" fill="#fff" stroke="#1d2733"/>
+    <text class="lbl" x="135" y="50" text-anchor="middle" font-size="10">przestrzeń zamknięta</text>
+    <text class="lbl" x="135" y="63" text-anchor="middle" font-size="10">nad skosem 3,00 → 1,20</text>
+    <text class="lbl" x="765" y="50" text-anchor="middle" font-size="10">przestrzeń zamknięta</text>
+    <text class="lbl" x="765" y="63" text-anchor="middle" font-size="10">nad skosem 3,00 → 1,20</text>
+    <text class="lbl" x="450" y="48" text-anchor="middle" font-size="10">dach łukowy kolana (pod nim 2 kierownice – linie przerywane)</text>
+    <text class="lbl" x="462" y="22" font-size="9">odpowietrzenie Ø10</text>
+    
+    <line x1="270" y1="0" x2="270" y2="120" stroke="#1d2733" stroke-width="3"/>
+    <line x1="630" y1="0" x2="630" y2="120" stroke="#1d2733" stroke-width="3"/>
+    
+    <rect x="270" y="90" width="360" height="30" fill="url(#honey)" stroke="#1d2733" stroke-width="1.5"/>
+    <rect x="440" y="100" width="20" height="10" fill="#666"/>
+    
+    <rect class="pp" x="0" y="120" width="270" height="9"/>
+    <rect class="pp" x="630" y="120" width="270" height="9"/>
+    <rect x="270" y="120" width="360" height="9" fill="#37474f"/>
+    
+    <circle cx="225" cy="10" r="7" fill="none" stroke="#2e7d32" stroke-width="1.5" stroke-dasharray="3 2"/>
+    <circle cx="675" cy="10" r="7" fill="none" stroke="#2e7d32" stroke-width="1.5" stroke-dasharray="3 2"/>
+    <line x1="225" y1="-75" x2="225" y2="3" stroke="#2e7d32" stroke-width="2"/>
+    <line x1="675" y1="-75" x2="675" y2="3" stroke="#2e7d32" stroke-width="2"/>
+    
+    <g class="cab">
+      <polyline points="112,330 112,360 18,360 18,-90"/><polyline points="337,330 337,368 27,368 27,-90"/>
+      <polyline points="562,330 562,368 873,368 873,-90"/><polyline points="787,330 787,360 882,360 882,-90"/>
+    </g>
+    <text class="lbl" x="40" y="-100" font-size="10" fill="#b71c1c">kable wzdłuż ścian bocznych, przez narożniki komory nad koronę</text>
+    
+    <rect x="-8" y="-8" width="916" height="145" fill="none" stroke="#8a6a3d" stroke-width="1.5" stroke-dasharray="10 4"/>
+    <rect x="262" y="82" width="376" height="47" fill="none" stroke="#8a6a3d" stroke-width="1.2" stroke-dasharray="4 3"/>
+    
+    <line x1="450" y1="-90" x2="450" y2="140" stroke="#b71c1c" stroke-width="1.2" stroke-dasharray="14 4 3 4"/>
+    <text x="456" y="-80" fill="#b71c1c" font-size="13" font-weight="700">D</text>
+    <line x1="560" y1="215" x2="560" y2="140" stroke="#1d2733" stroke-width="1.5" marker-end="url(#ark)"/>
+    <text x="568" y="185" fill="#1d2733" font-size="13" font-weight="700">A</text>
+    
+    <g class="co">
+      <line x1="940" y1="20" x2="908" y2="20"/><circle cx="950" cy="20" r="10"/><text x="950" y="24">2</text>
+      <line x1="790" y1="160" x2="760" y2="128"/><circle cx="795" cy="170" r="10"/><text x="795" y="174">1</text>
+      <line x1="90" y1="100" x2="60" y2="90"/><circle cx="100" cy="105" r="10"/><text x="100" y="109">4</text>
+      <line x1="390" y1="150" x2="380" y2="118"/><circle cx="392" cy="160" r="10"/><text x="392" y="164">6</text>
+      <line x1="500" y1="155" x2="500" y2="128"/><circle cx="500" cy="165" r="10"/><text x="500" y="169">7</text>
+      <line x1="240" y1="30" x2="230" y2="16"/><circle cx="248" cy="38" r="9"/><text x="248" y="42">8</text>
+      <line x1="320" y1="72" x2="330" y2="60"/><circle cx="310" cy="78" r="10"/><text x="310" y="82">11</text>
+    </g>
+    
+    <g class="dim">
+      <line x1="0" y1="-125" x2="900" y2="-125"/><line x1="0" y1="-131" x2="0" y2="-119"/><line x1="900" y1="-131" x2="900" y2="-119"/>
+      <line x1="270" y1="-131" x2="270" y2="-119"/><line x1="630" y1="-131" x2="630" y2="-119"/>
+      <line x1="1010" y1="0" x2="1010" y2="345"/>
+      <line x1="1004" y1="0" x2="1016" y2="0"/><line x1="1004" y1="90" x2="1016" y2="90"/><line x1="1004" y1="120" x2="1016" y2="120"/>
+      <line x1="1004" y1="225" x2="1016" y2="225"/><line x1="1004" y1="345" x2="1016" y2="345"/>
+    </g>
+    <text class="dimt" x="135" y="-131" text-anchor="middle">0,90</text>
+    <text class="dimt" x="450" y="-131" text-anchor="middle">1,20 wylot</text>
+    <text class="dimt" x="765" y="-131" text-anchor="middle">0,90</text>
+    <text class="dimt" x="1020" y="50">0,30</text>
+    <text class="dimt" x="1020" y="110">0,10</text>
+    <text class="dimt" x="1020" y="178">0,35</text>
+    <text class="dimt" x="1020" y="290">0,40</text>
+    <text class="lbl" x="-70" y="-30" font-size="10">PRZÓD</text>
+    <text class="lbl" x="0" y="430" font-size="11">Pokrywa komory (linia przerywana brązowa) mocowana do korony nad wodą; nad szybem kasety osobna klapa serwisowa.</text>
+    <text class="lbl" x="0" y="446" font-size="11">Pod skosami (niewidoczne): płyta perforowana −0,90, dysze D −1,00, dolny łuk R 0,30 w narożniku na całej szerokości 3,00.</text>
+  </g>
+
+</svg>

@@ -1,0 +1,181 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1500' height='1330' viewBox='0 0 1500 1330' font-family='Segoe UI, Arial, sans-serif'>
+<style>.h{font-size:19px;font-weight:bold;fill:#111}.b{font-size:14.5px;font-weight:bold;fill:#111}.n{font-size:12.5px;fill:#222}.t{font-size:12px;font-weight:600;fill:#111;stroke:#fff;stroke-width:3.5px;paint-order:stroke}.m{font-size:11px;fill:#333;stroke:#fff;stroke-width:3px;paint-order:stroke}.r{font-size:11.5px;font-weight:bold;fill:#c0392b;stroke:#fff;stroke-width:3px;paint-order:stroke}.q{font-size:11.5px;font-weight:bold;fill:#1b4f72}</style>
+<defs><pattern id='mur' width='22' height='14' patternUnits='userSpaceOnUse'><rect width='22' height='14' fill='#e4e4dd'/><path d='M0 0H22M0 7H22M0 0V7M11 7V14' stroke='#aaa79a' stroke-width='0.8'/></pattern><pattern id='zb' width='10' height='10' patternUnits='userSpaceOnUse'><rect width='10' height='10' fill='#c7cbce'/><circle cx='3' cy='4' r='0.9' fill='#7f8a91'/><circle cx='8' cy='8' r='0.7' fill='#7f8a91'/></pattern><pattern id='blk' width='16' height='9' patternUnits='userSpaceOnUse'><rect width='16' height='9' fill='#b6bdc4'/><path d='M0 .5H16M8 0V4.5M0 4.5H16M0 4.5V9' stroke='#6b7680' stroke-width='0.7'/></pattern><pattern id='eps' width='7' height='7' patternUnits='userSpaceOnUse'><rect width='7' height='7' fill='#e3e7ea'/><circle cx='2' cy='2' r='0.8' fill='#98a4ad'/><circle cx='5.5' cy='5.5' r='0.7' fill='#98a4ad'/></pattern><pattern id='xps' width='8' height='8' patternUnits='userSpaceOnUse'><rect width='8' height='8' fill='#f5d0e6'/><path d='M0 8L8 0' stroke='#d98cbf' stroke-width='0.8'/></pattern><pattern id='grn' width='12' height='12' patternUnits='userSpaceOnUse'><rect width='12' height='12' fill='#f3e9d3'/><circle cx='3' cy='3' r='0.8' fill='#c5a46d'/><circle cx='9' cy='8' r='0.8' fill='#c5a46d'/></pattern><pattern id='zas' width='9' height='9' patternUnits='userSpaceOnUse'><rect width='9' height='9' fill='#f9ecb8'/><circle cx='2' cy='2' r='0.8' fill='#b7950b'/><circle cx='6' cy='6' r='0.7' fill='#b7950b'/></pattern><pattern id='gz' width='22' height='22' patternUnits='userSpaceOnUse'><rect width='22' height='22' fill='#dde3e7'/><path d='M0 0H22M0 0V22' stroke='#b3bec6' stroke-width='0.8'/></pattern><pattern id='gu' width='8' height='8' patternUnits='userSpaceOnUse'><rect width='8' height='8' fill='#c3cace'/><circle cx='2' cy='2' r='0.9' fill='#98a4aa'/><circle cx='6' cy='6' r='0.8' fill='#dfe4e6'/></pattern><pattern id='lm' width='8' height='6' patternUnits='userSpaceOnUse'><rect width='8' height='6' fill='#f3e3c8'/><rect width='8' height='3.4' fill='#c99a62'/></pattern><pattern id='lu' width='46' height='30' patternUnits='userSpaceOnUse'><rect width='46' height='30' fill='#80868a'/><path d='M0 0H46M0 0V30M0 10H30M30 0V30M14 10V30' stroke='#5c6266' stroke-width='0.9'/></pattern><pattern id='tr' width='7' height='7' patternUnits='userSpaceOnUse'><rect width='7' height='7' fill='#5f9b46'/><path d='M1 6L2.5 1M4 7L5.5 2' stroke='#a5d182' stroke-width='1'/></pattern><marker id='ar' markerWidth='9' markerHeight='9' refX='7' refY='4' orient='auto'><path d='M0 0L8 4L0 8z' fill='#c0392b'/></marker><marker id='an' markerWidth='9' markerHeight='9' refX='7' refY='4' orient='auto'><path d='M0 0L8 4L0 8z' fill='#1b4f72'/></marker></defs>
+<rect width='1500' height='1330' fill='#fff'/><text x='30' y='36' class='h'>Training Cave, wersja P – konstrukcja dachu</text><text x='30' y='60' class='n'>Dźwigary BSH 140 × 360 GL24h, płatwie 100 × 120, płyta dachowa PIR 160 dł. 8,10 m. Obliczenia wstępne – do sprawdzenia przez konstruktora. Wymiary w metrach.</text>
+<text x='30' y='96' class='b' text-anchor='start'>A. Rzut konstrukcji</text>
+<rect x='56.64' y='151.64' width='1073.52' height='645.12' fill='none' stroke='#777' stroke-width='1.1' stroke-dasharray='5 4'/>
+<rect x='92.64' y='187.64' width='1001.52' height='573.12' fill='url(#eps)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='107.04' y='202.04' width='972.72' height='544.32' fill='url(#mur)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='120' y='215' width='946.8' height='518.4' fill='#fff' stroke='#333'/>
+<rect x='598.8' y='445.4' width='396' height='216' fill='#e3f2fa' stroke='#1f6fb2' stroke-dasharray='5 4'/>
+<rect x='528.24' y='215' width='12.96' height='518.4' fill='url(#mur)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='375.6' y='215' width='8.64' height='194.4' fill='url(#mur)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='120' y='409.4' width='408.24' height='8.64' fill='url(#mur)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='145.2' y='733.4' width='100.8' height='12.96' fill='#cfe8f7' stroke='#1f6fb2' stroke-width='1.6'/>
+<rect x='278.4' y='733.4' width='100.8' height='12.96' fill='#cfe8f7' stroke='#1f6fb2' stroke-width='1.6'/>
+<rect x='411.6' y='733.4' width='100.8' height='12.96' fill='#cfe8f7' stroke='#1f6fb2' stroke-width='1.6'/>
+<rect x='544.8' y='733.4' width='100.8' height='12.96' fill='#cfe8f7' stroke='#1f6fb2' stroke-width='1.6'/>
+<rect x='678' y='733.4' width='360' height='12.96' fill='#cfe8f7' stroke='#1f6fb2' stroke-width='1.6'/>
+<rect x='1066.8' y='380.6' width='12.96' height='129.6' fill='#cfe8f7' stroke='#1f6fb2' stroke-width='1.6'/>
+<rect x='1066.8' y='546.2' width='12.96' height='144' fill='#cfe8f7' stroke='#1f6fb2' stroke-width='1.6'/>
+<rect x='107.04' y='510.2' width='12.96' height='180' fill='#cfe8f7' stroke='#1f6fb2' stroke-width='1.6'/>
+<line x1='85.44' y1='181.88' x2='85.44' y2='764.36' stroke='#d4a017' stroke-width='0.9' stroke-dasharray='3 4'/>
+<line x1='163.59' y1='181.88' x2='163.59' y2='764.36' stroke='#d4a017' stroke-width='0.9' stroke-dasharray='3 4'/>
+<line x1='241.74' y1='181.88' x2='241.74' y2='764.36' stroke='#d4a017' stroke-width='0.9' stroke-dasharray='3 4'/>
+<line x1='319.89' y1='181.88' x2='319.89' y2='764.36' stroke='#d4a017' stroke-width='0.9' stroke-dasharray='3 4'/>
+<line x1='398.04' y1='181.88' x2='398.04' y2='764.36' stroke='#d4a017' stroke-width='0.9' stroke-dasharray='3 4'/>
+<line x1='476.18' y1='181.88' x2='476.18' y2='764.36' stroke='#d4a017' stroke-width='0.9' stroke-dasharray='3 4'/>
+<line x1='554.33' y1='181.88' x2='554.33' y2='764.36' stroke='#d4a017' stroke-width='0.9' stroke-dasharray='3 4'/>
+<line x1='632.48' y1='181.88' x2='632.48' y2='764.36' stroke='#d4a017' stroke-width='0.9' stroke-dasharray='3 4'/>
+<line x1='710.63' y1='181.88' x2='710.63' y2='764.36' stroke='#d4a017' stroke-width='0.9' stroke-dasharray='3 4'/>
+<line x1='788.78' y1='181.88' x2='788.78' y2='764.36' stroke='#d4a017' stroke-width='0.9' stroke-dasharray='3 4'/>
+<line x1='866.93' y1='181.88' x2='866.93' y2='764.36' stroke='#d4a017' stroke-width='0.9' stroke-dasharray='3 4'/>
+<line x1='945.08' y1='181.88' x2='945.08' y2='764.36' stroke='#d4a017' stroke-width='0.9' stroke-dasharray='3 4'/>
+<line x1='1023.23' y1='181.88' x2='1023.23' y2='764.36' stroke='#d4a017' stroke-width='0.9' stroke-dasharray='3 4'/>
+<line x1='1101.37' y1='181.88' x2='1101.37' y2='764.36' stroke='#d4a017' stroke-width='0.9' stroke-dasharray='3 4'/>
+<rect x='85.44' y='181.88' width='1015.92' height='582.48' fill='none' stroke='#b9770e' stroke-width='1.6'/>
+<rect x='122.16' y='203.48' width='10.08' height='541.44' fill='#ecdcc0' stroke='#8a6a3a' stroke-width='1.1'/>
+<rect x='258.96' y='203.48' width='10.08' height='541.44' fill='#ecdcc0' stroke='#8a6a3a' stroke-width='1.1'/>
+<rect x='395.76' y='203.48' width='10.08' height='541.44' fill='#ecdcc0' stroke='#8a6a3a' stroke-width='1.1'/>
+<rect x='529.68' y='203.48' width='10.08' height='541.44' fill='#ecdcc0' stroke='#8a6a3a' stroke-width='1.1'/>
+<rect x='658.56' y='203.48' width='10.08' height='541.44' fill='#ecdcc0' stroke='#8a6a3a' stroke-width='1.1'/>
+<rect x='791.76' y='203.48' width='10.08' height='541.44' fill='#ecdcc0' stroke='#8a6a3a' stroke-width='1.1'/>
+<rect x='924.96' y='203.48' width='10.08' height='541.44' fill='#ecdcc0' stroke='#8a6a3a' stroke-width='1.1'/>
+<rect x='1054.56' y='203.48' width='10.08' height='541.44' fill='#ecdcc0' stroke='#8a6a3a' stroke-width='1.1'/>
+<rect x='104.16' y='203.48' width='978.48' height='7.2' fill='#b08a5a' fill-opacity='0.7' stroke='#6b4520'/>
+<rect x='104.16' y='337.04' width='978.48' height='7.2' fill='#b08a5a' fill-opacity='0.7' stroke='#6b4520'/>
+<rect x='104.16' y='470.6' width='978.48' height='7.2' fill='#b08a5a' fill-opacity='0.7' stroke='#6b4520'/>
+<rect x='104.16' y='604.16' width='978.48' height='7.2' fill='#b08a5a' fill-opacity='0.7' stroke='#6b4520'/>
+<rect x='104.16' y='737.72' width='978.48' height='7.2' fill='#b08a5a' fill-opacity='0.7' stroke='#6b4520'/>
+<circle cx='127.2' cy='125' r='9.5' fill='#fff' stroke='#1b4f72' stroke-width='1.6'/><text x='127.2' y='129' class='q' text-anchor='middle'>1</text>
+<circle cx='264' cy='125' r='9.5' fill='#fff' stroke='#1b4f72' stroke-width='1.6'/><text x='264' y='129' class='q' text-anchor='middle'>2</text>
+<circle cx='400.8' cy='125' r='9.5' fill='#fff' stroke='#1b4f72' stroke-width='1.6'/><text x='400.8' y='129' class='q' text-anchor='middle'>3</text>
+<circle cx='534.72' cy='125' r='9.5' fill='#fff' stroke='#1b4f72' stroke-width='1.6'/><text x='534.72' y='129' class='q' text-anchor='middle'>4</text>
+<circle cx='663.6' cy='125' r='9.5' fill='#fff' stroke='#1b4f72' stroke-width='1.6'/><text x='663.6' y='129' class='q' text-anchor='middle'>5</text>
+<circle cx='796.8' cy='125' r='9.5' fill='#fff' stroke='#1b4f72' stroke-width='1.6'/><text x='796.8' y='129' class='q' text-anchor='middle'>6</text>
+<circle cx='930' cy='125' r='9.5' fill='#fff' stroke='#1b4f72' stroke-width='1.6'/><text x='930' y='129' class='q' text-anchor='middle'>7</text>
+<circle cx='1059.6' cy='125' r='9.5' fill='#fff' stroke='#1b4f72' stroke-width='1.6'/><text x='1059.6' y='129' class='q' text-anchor='middle'>8</text>
+<line x1='127.2' y1='827' x2='264' y2='827' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='123.2' y1='831' x2='131.2' y2='823' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='260' y1='831' x2='268' y2='823' stroke='#c0392b' stroke-width='1.1'/>
+<text x='195.6' y='822' class='r' text-anchor='middle' style='' >1,90</text>
+<line x1='264' y1='827' x2='400.8' y2='827' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='260' y1='831' x2='268' y2='823' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='396.8' y1='831' x2='404.8' y2='823' stroke='#c0392b' stroke-width='1.1'/>
+<text x='332.4' y='822' class='r' text-anchor='middle' style='' >1,90</text>
+<line x1='400.8' y1='827' x2='534.72' y2='827' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='396.8' y1='831' x2='404.8' y2='823' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='530.72' y1='831' x2='538.72' y2='823' stroke='#c0392b' stroke-width='1.1'/>
+<text x='467.76' y='822' class='r' text-anchor='middle' style='' >1,86</text>
+<line x1='534.72' y1='827' x2='663.6' y2='827' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='530.72' y1='831' x2='538.72' y2='823' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='659.6' y1='831' x2='667.6' y2='823' stroke='#c0392b' stroke-width='1.1'/>
+<text x='599.16' y='822' class='r' text-anchor='middle' style='' >1,79</text>
+<line x1='663.6' y1='827' x2='796.8' y2='827' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='659.6' y1='831' x2='667.6' y2='823' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='792.8' y1='831' x2='800.8' y2='823' stroke='#c0392b' stroke-width='1.1'/>
+<text x='730.2' y='822' class='r' text-anchor='middle' style='' >1,85</text>
+<line x1='796.8' y1='827' x2='930' y2='827' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='792.8' y1='831' x2='800.8' y2='823' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='926' y1='831' x2='934' y2='823' stroke='#c0392b' stroke-width='1.1'/>
+<text x='863.4' y='822' class='r' text-anchor='middle' style='' >1,85</text>
+<line x1='930' y1='827' x2='1059.6' y2='827' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='926' y1='831' x2='934' y2='823' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='1055.6' y1='831' x2='1063.6' y2='823' stroke='#c0392b' stroke-width='1.1'/>
+<text x='994.8' y='822' class='r' text-anchor='middle' style='' >1,80</text>
+<line x1='40.8' y1='207.08' x2='40.8' y2='340.64' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='36.8' y1='211.08' x2='44.8' y2='203.08' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='36.8' y1='344.64' x2='44.8' y2='336.64' stroke='#c0392b' stroke-width='1.1'/>
+<text x='35.8' y='273.86' class='r' text-anchor='middle' transform='rotate(-90 35.8 273.86)'>1,86</text>
+<line x1='40.8' y1='340.64' x2='40.8' y2='474.2' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='36.8' y1='344.64' x2='44.8' y2='336.64' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='36.8' y1='478.2' x2='44.8' y2='470.2' stroke='#c0392b' stroke-width='1.1'/>
+<text x='35.8' y='407.42' class='r' text-anchor='middle' transform='rotate(-90 35.8 407.42)'>1,86</text>
+<line x1='40.8' y1='474.2' x2='40.8' y2='607.76' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='36.8' y1='478.2' x2='44.8' y2='470.2' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='36.8' y1='611.76' x2='44.8' y2='603.76' stroke='#c0392b' stroke-width='1.1'/>
+<text x='35.8' y='540.98' class='r' text-anchor='middle' transform='rotate(-90 35.8 540.98)'>1,86</text>
+<line x1='40.8' y1='607.76' x2='40.8' y2='741.32' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='36.8' y1='611.76' x2='44.8' y2='603.76' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='36.8' y1='745.32' x2='44.8' y2='737.32' stroke='#c0392b' stroke-width='1.1'/>
+<text x='35.8' y='674.54' class='r' text-anchor='middle' transform='rotate(-90 35.8 674.54)'>1,86</text>
+<line x1='1164' y1='215' x2='1164' y2='733.4' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='1160' y1='219' x2='1168' y2='211' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='1160' y1='737.4' x2='1168' y2='729.4' stroke='#c0392b' stroke-width='1.1'/>
+<text x='1159' y='474.2' class='r' text-anchor='middle' transform='rotate(-90 1159 474.2)'>7,20 w świetle</text>
+<line x1='1207.2' y1='181.88' x2='1207.2' y2='764.36' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='1203.2' y1='185.88' x2='1211.2' y2='177.88' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='1203.2' y1='768.36' x2='1211.2' y2='760.36' stroke='#c0392b' stroke-width='1.1'/>
+<text x='1202.2' y='473.12' class='r' text-anchor='middle' transform='rotate(-90 1202.2 473.12)'>płyta 8,10 (po spadku)</text>
+<line x1='728.4' y1='380.6' x2='728.4' y2='254.6' stroke='#1b4f72' stroke-width='2.5' marker-end='url(#an)'/>
+<text x='739.2' y='315.8' class='t' text-anchor='start' style='' >5 % na N</text>
+<text x='729.84' y='557' class='t' text-anchor='middle' style='' >niecka 5,50 × 3,00</text>
+<text x='858' y='708.2' class='t' text-anchor='middle' style='' >harmonijka 5,00 – pas żelbetowy 18 × 70</text>
+<text x='246' y='312.2' class='t' text-anchor='middle' style='' >maszynownia</text>
+<text x='454.8' y='312.2' class='t' text-anchor='middle' style='' >szatnia</text>
+<text x='321.6' y='546.2' class='t' text-anchor='middle' style='' >fitness</text>
+<text x='30' y='905' class='b' text-anchor='start'>B. Przekrój N–S (x ok. 9,4: plaża, niecka, przejście S)</text>
+<rect x='54.4' y='1261' width='756' height='31.08' fill='url(#grn)' stroke='none'/>
+<rect x='98.08' y='1027.82' width='16.8' height='258.38' fill='url(#eps)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='749.92' y='995.22' width='16.8' height='290.98' fill='url(#eps)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='114.88' y='1046.8' width='15.12' height='204.96' fill='url(#mur)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='114.88' y='1026.64' width='15.12' height='20.16' fill='url(#zb)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='734.8' y='1055.2' width='15.12' height='186.48' fill='#cfe8f7' stroke='#1f6fb2' stroke-width='1.6'/>
+<rect x='734.8' y='996.4' width='15.12' height='58.8' fill='url(#zb)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='114.88' y='1251.76' width='20.16' height='40.32' fill='url(#blk)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='729.76' y='1251.76' width='20.16' height='40.32' fill='url(#blk)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='132.52' y='1259.32' width='236.88' height='8.4' fill='url(#zb)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='132.52' y='1246.72' width='236.88' height='12.6' fill='url(#xps)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='130' y='1240' width='247.8' height='6.72' fill='#dfe3e6' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='680.2' y='1259.32' width='52.08' height='8.4' fill='url(#zb)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='680.2' y='1246.72' width='52.08' height='12.6' fill='url(#xps)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='671.8' y='1240' width='63' height='6.72' fill='#dfe3e6' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='377.8' y='1240' width='21' height='52.08' fill='url(#zb)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='650.8' y='1240' width='21' height='52.08' fill='url(#zb)' stroke='#2c3e50' stroke-width='1.1'/>
+<rect x='398.8' y='1252.6' width='252' height='39.48' fill='#a9d6f0' stroke='#1f6fb2' stroke-width='1.2'/>
+<polygon points='116.56,1027.31 748.24,995.73 748.24,965.49 116.56,997.07' fill='#ecdcc0' stroke='#8a6a3a' stroke-width='1.1'/>
+<polygon points='116.56,997.07 124.96,996.65 124.96,986.57 116.56,986.99' fill='#b08a5a' stroke='#6b4520'/>
+<polygon points='272.38,989.28 280.78,988.86 280.78,978.78 272.38,979.2' fill='#b08a5a' stroke='#6b4520'/>
+<polygon points='428.2,981.49 436.6,981.07 436.6,970.99 428.2,971.41' fill='#b08a5a' stroke='#6b4520'/>
+<polygon points='584.02,973.7 592.42,973.28 592.42,963.2 584.02,963.62' fill='#b08a5a' stroke='#6b4520'/>
+<polygon points='739.84,965.91 748.24,965.49 748.24,955.41 739.84,955.83' fill='#b08a5a' stroke='#6b4520'/>
+<polygon points='91.36,988.25 770.92,954.27 770.92,940.83 91.36,974.81' fill='#f6c6d4' stroke='#2c3e50' stroke-width='1.1'/>
+<polyline points='130,1026.64 734.8,996.4' stroke-linejoin='round' fill='none' stroke='#b03a2e' stroke-width='2.4'/>
+<rect x='390.4' y='1015.72' width='268.8' height='6.72' fill='#e8f4fa' stroke='#7d3c98' stroke-width='1.6'/>
+<text x='524.8' y='1036.72' class='m' text-anchor='middle' style='' >podniesiona pokrywa</text>
+<rect x='56.08' y='930.04' width='2.52' height='104.16' fill='#5d6d7e' stroke='#222'/>
+<rect x='806.2' y='930.04' width='2.52' height='104.16' fill='#5d6d7e' stroke='#222'/>
+<text x='256' y='1130.8' class='t' text-anchor='middle' style='' >PLAŻA</text>
+<text x='524.8' y='1275.28' class='t' text-anchor='middle' style='' >niecka</text>
+<text x='432.4' y='1011.52' class='m' text-anchor='middle' style='' ></text>
+<text x='440.8' y='996.4' class='t' text-anchor='middle' style='' >dźwigar 140 × 360</text>
+<line x1='167.8' y1='1240' x2='167.8' y2='1026.64' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='163.8' y1='1244' x2='171.8' y2='1236' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='163.8' y1='1030.64' x2='171.8' y2='1022.64' stroke='#c0392b' stroke-width='1.1'/>
+<text x='162.8' y='1133.32' class='r' text-anchor='middle' transform='rotate(-90 162.8 1133.32)'>2,54</text>
+<line x1='705.4' y1='1240' x2='705.4' y2='996.4' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='701.4' y1='1244' x2='709.4' y2='1236' stroke='#c0392b' stroke-width='1.1'/>
+<line x1='701.4' y1='1000.4' x2='709.4' y2='992.4' stroke='#c0392b' stroke-width='1.1'/>
+<text x='700.4' y='1118.2' class='r' text-anchor='middle' transform='rotate(-90 700.4 1118.2)'>2,90</text>
+<line x1='814.6' y1='930.04' x2='828.6' y2='930.04' stroke='#c0392b' stroke-width='1.2'/><text x='832.6' y='934.04' class='r' text-anchor='start'>+3,69</text>
+<line x1='814.6' y1='1034.2' x2='828.6' y2='1034.2' stroke='#c0392b' stroke-width='1.2'/><text x='832.6' y='1038.2' class='r' text-anchor='start'>+2,45</text>
+<line x1='814.6' y1='1240' x2='828.6' y2='1240' stroke='#c0392b' stroke-width='1.2'/><text x='832.6' y='1244' class='r' text-anchor='start'>0,00</text>
+<line x1='814.6' y1='1261' x2='828.6' y2='1261' stroke='#c0392b' stroke-width='1.2'/><text x='832.6' y='1265' class='r' text-anchor='start'>−0,25</text>
+<text x='900' y='905' class='b' text-anchor='start'>Wyniki wstępne</text>
+<text x='900' y='932' class='n' text-anchor='start'>Największa szerokość zbierania 1,90 m.</text>
+<text x='900' y='953' class='n' text-anchor='start'>140 × 360: zginanie 47 %, ścinanie 24 %, ugięcie 16 mm (L/456), końcowe 22 mm (L/329) – przyjęte.</text>
+<text x='900' y='974' class='n' text-anchor='start'>140 × 320: zginanie 58 %, ugięcie L/324, końcowe L/234 – kryteria L/300 i L/250.</text>
+<text x='900' y='995' class='n' text-anchor='start'>Płatew 100 × 120 co 1,86 m: zginanie 25 %, ugięcie 1,7 mm.</text>
+<text x='900' y='1016' class='n' text-anchor='start'>Reakcja dźwigara do 14 kN, podrywanie wiatrem ok. 7 kN na podporę.</text>
+<text x='900' y='1037' class='n' text-anchor='start'>Pas 18 × 70 nad harmonijką niesie dźwigary 6 i 7: moment ok. 36 kNm,</text>
+<text x='900' y='1058' class='n' text-anchor='start'>   zbrojenie dolne ok. 1,4 cm² (np. 3 × ø12), reakcja na filar ok. 25 kN.</text>
+<text x='900' y='1079' class='n' text-anchor='start'>Drewno klejone: 8 dźwigarów po 7,52 m i 5 płatwi po 13,60 m, z zapasem 10 % ok. 4,2 m³.</text>
+<text x='900' y='1122' class='b' text-anchor='start'>Założenia i uwagi</text>
+<text x='900' y='1148' class='n' text-anchor='start'>Obciążenia: stałe 0,50 kN/m² + ciężar dźwigara, śnieg 0,72 kN/m² (sk 0,90,</text>
+<text x='900' y='1169' class='n' text-anchor='start'>   strefa 2 – do potwierdzenia), pokrywa niecki 0,5 kN na dźwigar. Bez PV na dachu.</text>
+<text x='900' y='1190' class='n' text-anchor='start'>Dźwigary 1–5 stoją nad filarami między oknami S, 8 nad narożnikiem SE.</text>
+<text x='900' y='1211' class='n' text-anchor='start'>Dźwigar 4 leży nad ścianą fitness – hala. Ściana nie jest dla niego podporą:</text>
+<text x='900' y='1232' class='n' text-anchor='start'>   u góry szczelina 25 mm (dźwigar ugnie się po jej zmontowaniu o ok. 15 mm).</text>
+<text x='900' y='1253' class='n' text-anchor='start'>Okap i mocowanie płyt i ławy: osobne rysunki.</text>
+<text x='900' y='1274' class='n' text-anchor='start'>Rozstaw dźwigarów przyjęty – do potwierdzenia.</text>
+</svg>
