@@ -20,7 +20,7 @@ Cztery silniki o łącznej mocy 10 kW zamontowane są pod podniesioną podłogą
 | Pobór prądu | ok. 2,5–3,5 kW w tempie 1:30, ok. 3,5–5 kW w tempie 1:20 |
 | Zasilanie | silniki 24 V z akumulatora, ładowanego też z fotowoltaiki |
 
-To mój własny układ, na razie tylko policzony. Nie był jeszcze testowany w wodzie. Pierwszy krok to próba jednego silnika.
+To układ, na razie tylko policzony. Nie był jeszcze testowany w wodzie. Pierwszy krok to próba jednego silnika.
 
 ## Układ budynku
 
