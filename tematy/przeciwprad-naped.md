@@ -11,7 +11,7 @@ Cztery silniki pod podniesioną podłogą wolno przesuwają dużo wody. Strumie�
 
 ## Silniki
 
-4 × Haswing Protruar G 5.0 24 V. To elektryczne silniki do łodzi, bezszczotkowe, chłodzone wodą, do 2,52 kW każdy. Montuje się je bez fabrycznej kolumny, na co potrzebna jest zgoda producenta.
+4 × Haswing Protruar G 5.0 24 V. To elektryczne silniki do łodzi, bezszczotkowe, chłodzone wodą, do 2,52 kW każdy.
 
 ## Z czego zbudować
 
