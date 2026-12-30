@@ -3998,9 +3998,10 @@ const DS={side:2};
 const m={eps:M(0xd9dee2,.9),fuga:M(0xaab3ba,.9),plyta:M(0x858f97,.95),folia:M(0x9cc6d8,.55),kam:M(0xc9ccce,.6),plaza:M(0xb9b3a8,.85),
  pp:M(0xf0f1ee,.45,0,DS),ppc:M(0x7e929f,.5,0,DS),gor:M(0xc9b48c,.85),pok:M(0xb59b6d,.85),grp:M(0x4d5b64,.6),
  stal:M(0xb9c2c8,.28,.9),rura:M(0xe07a30,.45,0,DS),ring:M(0xf4f4f0,.4,0,DS),gond:M(0x24292e,.38,.25),smig:M(0x3b434a,.35,.2,DS),epdm:M(0x16181a,.9),
- oslona:M(0xd63f2c,.45),kabel:M(0x151719,.6),plaster:M(0xf7f8f6,.5,0,DS),ziel:M(0x3f9c55,.5),bial:M(0xf2f3f3,.4),ciemny:M(0x1d2a33,.8)};
+ oslona:M(0xd63f2c,.45),kabel:M(0x151719,.6),plaster:M(0xf7f8f6,.5,0,DS),ziel:M(0x3f9c55,.5),bial:M(0xf2f3f3,.4),ciemny:M(0x1d2a33,.8),
+ skos:M(0x1fa88c,.45,0,DS),skosK:M(0x0c6b58,.5)};   // skosy i scianki boczne kolana - osobny kolor (inwestor, 2026-12-30)
 const przez=(k,o)=>{const a=m[k].clone();a.transparent=true;a.opacity=o;return a};
-m.epsS=przez('eps',1);m.fugaS=przez('fuga',1);m.foliaS=przez('folia',1);m.kamS=przez('kam',1);m.scianka=przez('pp',1);m.wklS=przez('pp',1);m.wklC=przez('ppc',1);m.ppcS=przez('ppc',1);m.pokK=przez('pok',1);m.oslS=przez('oslona',1);m.ruraP=przez('rura',1);m.ruraS=przez('rura',1);m.ringP=przez('ring',1);m.ringS=przez('ring',1);
+m.epsS=przez('eps',1);m.fugaS=przez('fuga',1);m.foliaS=przez('folia',1);m.kamS=przez('kam',1);m.scianka=przez('pp',1);m.wklS=przez('pp',1);m.skosS=przez('skos',1);m.wklC=przez('ppc',1);m.ppcS=przez('ppc',1);m.pokK=przez('pok',1);m.oslS=przez('oslona',1);m.ruraP=przez('rura',1);m.ruraS=przez('rura',1);m.ringP=przez('ring',1);m.ringS=przez('ring',1);
 /* kraty jako tekstury - bez migotania z daleka */
 const krt=(a,b,sx,sy,kol)=>{const c=document.createElement('canvas');c.width=c.height=128;const x=c.getContext('2d');x.fillStyle=kol;x.clearRect(0,0,128,128);x.fillRect(0,0,128*a,128);x.fillRect(0,0,128,128*b);const t=new T.CanvasTexture(c);t.wrapS=t.wrapT=1000;t.anisotropy=16;t.colorSpace=T.SRGB;return M(0xffffff,.6,0,{map:t,transparent:true,side:2,depthWrite:false})};
 m.krata=krt(.38,.06,0,0,'#4d5b64');m.kratW=krt(.17,.17,0,0,'#66737c');
@@ -4076,6 +4077,7 @@ let rurS;{const g=new G();rury(g,1,'oslS');rurS=g.mesh()}
  g.mesh()}
 let zebS;{const g=new G(),h=POD-GR;g.box('ppcS',1.17,5.46,DNO,h,2.96,2.98);zebS=g.mesh()}
 /* ---------- wklad komory wyrownawczej ---------- */
+const kraw=(g,za,zb)=>{const r=.0045,a=.006,b=.394,w=P=>g.waz('skosK',P,r,8);w([[a,-.9,za],[b,-.9,za]]);w([[a,-.5,zb],[b,-.5,zb]]);w([[a,KOR-.004,zb],[b,KOR-.004,zb]]);for(const x of[a,b]){w([[x,-.9,za],[x,-.5,zb]]);w([[x,-.5,zb],[x,KOR-.004,zb]])}};
 {const c=document.createElement('canvas');c.width=128;c.height=222;const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,128,222);x.globalCompositeOperation='destination-out';const r=45;for(const[a,b]of[[64,55],[0,166],[128,166],[64,277],[0,-56],[128,-56]]){x.beginPath();x.arc(a,b,r,0,7);x.fill()}
  const t=new T.CanvasTexture(c);t.wrapS=t.wrapT=1000;t.anisotropy=8;m.perf=M(0xf0f1ee,.5,0,{map:t,alphaTest:.5,side:2})}
 {const g=new G();
@@ -4085,9 +4087,11 @@ let zebS;{const g=new G(),h=POD-GR;g.box('ppcS',1.17,5.46,DNO,h,2.96,2.98);zebS=
  g.blacha('ppc',[[.105,-.56],...luk(.30,-.43,.195,180,90)],.012,.9,2.1);g.blacha('ppc',[[.21,-.56],...luk(.30,-.46,.09,180,90)],.010,.9,2.1); // kierownice
  g.blacha('pp',[[.302,-.51],[.306,-.535],[.318,-.57],[.398,-.83]],.014,.9,2.1);          // owiewka
  // skos i scianka szybu od N
- g.q('ppc',[0,-.9,.02],[.4,-.9,.02],[.4,-.5,.9],[0,-.5,.9]);g.box('pp',0,.4,-.5,KOR,.88,.9);g.box('pp',0,.4,DNO,KOR,.0,.02);
+ g.q('skos',[0,-.9,.02],[.4,-.9,.02],[.4,-.5,.9],[0,-.5,.9]);g.box('skos',0,.4,-.5,KOR,.88,.9);kraw(g,.02,.89);g.box('pp',0,.4,DNO,KOR,.0,.02);
  g.mesh()}
-let wS;{const g=new G();g.q('wklS',[0,-.5,2.1],[.4,-.5,2.1],[.4,-.9,2.98],[0,-.9,2.98]);g.box('wklS',0,.4,-.5,KOR,2.1,2.12);g.box('wklS',0,.4,DNO,KOR,2.98,3);wS=g.mesh()}
+let wS;{const g=new G();g.box('wklS',0,.4,DNO,KOR,2.98,3);wS=g.mesh()}
+/* skos i scianka boczna od S: przy zdjetej scianie zostaja polprzezroczyste, z krawedziami */
+{const g=new G();g.q('skosS',[0,-.5,2.1],[.4,-.5,2.1],[.4,-.9,2.98],[0,-.9,2.98]);g.box('skosS',0,.4,-.5,KOR,2.1,2.12);kraw(g,2.98,2.11);g.mesh()}
 let scK;{const g=new G(),k='scianka',a=.4,b=.43;g.box(k,a,b,POD,-.5,0,3);g.box(k,a,b,-.1,KOR,0,3);g.box(k,a,b,-.5,-.1,0,.9);g.box(k,a,b,-.5,-.1,2.1,3);scK=g.mesh()}
 {const g=new G();g.q('kratW',[.42,-.5,2.1],[.42,-.5,.9],[.42,-.1,.9],[.42,-.1,2.1],[1,0,0],[[0,0],[120,0],[120,40],[0,40]]);
  g.box('stal',.412,.434,-.512,-.5,.888,2.112);g.box('stal',.412,.434,-.1,-.088,.888,2.112);g.box('stal',.412,.434,-.5,-.1,.888,.9);g.box('stal',.412,.434,-.5,-.1,2.1,2.112);g.mesh()}
@@ -4234,14 +4238,14 @@ const OP=[[8.6,12.6,[.2,-.35,3],'komora wyrównawcza 0,40 m',-150,-190],[8.6,12.
  [23.9,26.3,[3.3,-1.45,1.9],'kanał 0,72 × 0,41 m',150,-120],[24.1,26.3,[1.0,-1.3,2.6],'4 silniki w kasetach',-90,-240],[24.3,26.3,[.12,-.6,2.9],'rury kabli Ø63',-140,-120],
  [30,33.4,[.87,.44,1.93],'śruba i pierścień, luz 3–6 mm',-330,-150],[30,33.4,[1.03,.43,1.92],'silnik 24 V, ok. 2,5 kW',330,-120],[30.4,33.4,[.80,.36,2.02],'tunel Ø315',-300,190],[30.8,33.4,[1.12,.45,2.075],'rama ze stali 316L',330,150],
  [49.8,51.6,[.36,.60,1.75],'kaseta 1,20 × 0,40 × 0,10 m',300,-90],[52.2,54,[.40,.50,1.56],'komórki 15 mm, głębokość 100 mm',330,-200],
- [57.4,60.2,[.09,-1.5,2.9],'1 · łuk kieruje wodę w górę',-330,-140],[57.8,60.2,[.2,-.9,2.95],'2 · płyta perforowana',-330,-10],[58.2,60.2,[.16,-.62,2.1],'3 · kolano i 2 kierownice',-330,-110],[58.6,60.2,[.36,-.3,2.1],'4 · prostownica',300,-90],[58.6,60.2,[.415,-.8,2.99],'ścianka komory',300,60],
- [61.6,63.9,[.38,-.72,.4],'skosy: z 3,00 do 1,20 m',300,-60],[61.9,63.9,[.42,-.3,1.5],'wylot 1,20 × 0,40 m',-260,-190],
+ [57.4,60.2,[.09,-1.5,2.9],'1 · łuk kieruje wodę w górę',-330,-140],[57.8,60.2,[.2,-.9,2.95],'2 · płyta perforowana',-330,-10],[58.2,60.2,[.16,-.62,2.1],'3 · kolano i 2 kierownice',-330,-110],[58.6,60.2,[.36,-.3,2.1],'4 · prostownica',300,-90],[58.6,60.2,[.415,-1.05,2.99],'ścianka komory',300,-10],[57.8,60.2,[.33,-.68,2.5],'5 · skosy i ścianki zamykają boki',420,10],
+ [61.6,63.9,[.38,-.72,.4],'skosy: z 3,00 do 1,20 m',300,-60],[61.9,63.9,[.2,-.05,2.12],'ścianki boczne kolana',-330,-120],[61.9,63.9,[.42,-.3,1.5],'wylot 1,20 × 0,40 m',-260,-190],
  [74,76.4,[2.9,-1.4,3],'pod podłogą ok. 0,5 m/s',60,190],[74,76.4,[5.15,-.9,3],'krata ok. 0,26 m/s',120,-230],[74,76.4,[1.6,-.3,1.5],'na wylocie 1,15–1,25 m/s',-40,-250],
  [78.4,80.6,[.95,-1.3,2.72],'w tunelu ok. 2 m/s',260,-200],[82,84.4,[.2,-1.05,2.4],'w górę ok. 0,46 m/s',-330,30],[82.4,84.4,[.42,-.3,1.6],'równy strumień',300,-110]];
 let st,tryb='film',t=0,gra=true,wolna=false,opisy=true;const cel={};
 const ustaw=(s,ts)=>{
  const al=(k,o)=>{for(const n of k){m[n].opacity=o;m[n].depthWrite=o>.9}};al(['epsS','fugaS','foliaS','kamS','ppcS'],s.sciana);scS.visible=s.sciana>.01;zebS.visible=s.sciana>.01;
- al(['wklS'],s.sciana>.99&&s.wkl<.01?1:Math.max(.0,1-Math.max(s.wkl,1-s.sciana)));wS.visible=m.wklS.opacity>.01;al(['oslS'],1-s.wkl);rurS.visible=s.wkl<.99;al(['ruraS','ringS'],1-.78*s.wkl);al(['ruraP','ringP'],1-.72*(s.tun||0));kabG[3].visible=kabG[2].visible=true;al(['scianka'],1-.88*s.scianka);al(['pokK'],1-s.pokK);pokK.position.y=.3*s.pokK;pokK.visible=s.pokK<.99;
+ al(['wklS'],s.sciana>.99&&s.wkl<.01?1:Math.max(.0,1-Math.max(s.wkl,1-s.sciana)));wS.visible=m.wklS.opacity>.01;al(['skosS'],mix(1,.42,Math.max(s.wkl,1-s.sciana)));al(['oslS'],1-s.wkl);rurS.visible=s.wkl<.99;al(['ruraS','ringS'],1-.78*s.wkl);al(['ruraP','ringP'],1-.72*(s.tun||0));kabG[3].visible=kabG[2].visible=true;al(['scianka'],1-.88*s.scianka);al(['pokK'],1-s.pokK);pokK.position.y=.3*s.pokK;pokK.visible=s.pokK<.99;
  scS.children.forEach(o=>o.castShadow=s.sciana>.9);
  wm.opacity=.42*s.woda;ws.opacity=.17*s.woda;lus.visible=s.woda>.01;bok.forEach(b=>b.visible=s.woda>.01);bok[0].visible=s.woda>.01&&s.sciana<.5;
  pl.forEach(({o,i,j})=>{const k=((3-i)*4+j)/16*.55,q=Math.max(0,Math.min(1,(s.podloga-k)/.45)),a=e01(q*2),b=e01(q*2-1);o.position.set(b*(i-1)*.05,a*1.75+b*(.30+.02*Math.sin(ts*1.1+i+j*.7)),-b*(3.62+(3-j)*.05));o.visible=true});

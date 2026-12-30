@@ -37,10 +37,9 @@
     <polygon points="129.2,129.6 64.8,180.2 64.8,542.4 129.2,491.8" fill="#cfd8dc" fill-opacity="0.55" stroke="#263238" stroke-width="1"/>
     <polygon points="129.2,429.7 129.0,436.0 128.3,442.5 127.2,449.4 125.6,456.4 123.5,463.5 121.1,470.6 118.3,477.7 115.1,484.7 111.6,491.6 107.8,498.2 103.7,504.5 99.4,510.5 95.0,516.1 90.4,521.2 85.7,525.7 80.9,529.8 770.9,529.8 775.7,525.7 780.4,521.2 785.0,516.1 789.4,510.5 793.7,504.5 797.8,498.2 801.6,491.6 805.1,484.7 808.3,477.7 811.1,470.6 813.5,463.5 815.6,456.4 817.2,449.4 818.3,442.5 819.0,436.0 819.2,429.7" fill="#90a4ae" fill-opacity="0.55" stroke="#263238" stroke-width="1"/>
     <polygon points="129.2,346.9 819.2,346.9 754.8,397.5 64.8,397.5" fill="url(#perf)" fill-opacity="0.9" stroke="#263238" stroke-width="1"/>
-    <polygon points="129.2,346.9 336.2,264.1 271.8,314.7 64.8,397.5" fill="#90a4ae" fill-opacity="0.55" stroke="#263238" stroke-width="1"/>
-    <polygon points="819.2,346.9 612.2,264.1 547.8,314.7 754.8,397.5" fill="#90a4ae" fill-opacity="0.55" stroke="#263238" stroke-width="1"/>
-    <polygon points="336.2,129.6 271.8,180.2 271.8,314.7 336.2,264.1" fill="#cfd8dc" fill-opacity="0.55" stroke="#263238" stroke-width="1"/>
-    <polygon points="612.2,129.6 547.8,180.2 547.8,314.7 612.2,264.1" fill="#cfd8dc" fill-opacity="0.55" stroke="#263238" stroke-width="1"/>
+    <polygon points="129.2,346.9 336.2,264.1 271.8,314.7 64.8,397.5" fill="#1fa88c" fill-opacity="0.45" stroke="#0c6b58" stroke-width="2"/>
+    <polygon points="819.2,346.9 612.2,264.1 547.8,314.7 754.8,397.5" fill="#1fa88c" fill-opacity="0.45" stroke="#0c6b58" stroke-width="2"/>
+    <polygon points="336.2,129.6 271.8,180.2 271.8,314.7 336.2,264.1" fill="#1fa88c" fill-opacity="0.45" stroke="#0c6b58" stroke-width="2"/>
     <polygon points="336.2,243.4 336.0,237.5 335.3,232.0 334.2,227.0 332.6,222.5 330.5,218.6 328.1,215.3 325.3,212.6 322.1,210.6 318.6,209.3 314.8,208.6 310.7,208.7 306.4,209.5 302.0,210.9 297.4,213.0 292.7,215.8 287.9,219.3 563.9,219.3 568.7,215.8 573.4,213.0 578.0,210.9 582.4,209.5 586.7,208.7 590.8,208.6 594.6,209.3 598.1,210.6 601.3,212.6 604.1,215.3 606.5,218.6 608.6,222.5 610.2,227.0 611.3,232.0 612.0,237.5 612.2,243.4" fill="#90a4ae" fill-opacity="0.55" stroke="#263238" stroke-width="1"/>
     <polygon points="320.1,287.1 320.1,262.9 319.9,256.4 319.2,250.9 318.1,246.4 316.6,242.7 314.5,240.0 312.1,238.2 309.2,237.3 305.8,237.3 302.0,238.3 297.8,240.2 293.1,243.0 287.9,246.8 563.9,246.8 569.1,243.0 573.8,240.2 578.0,238.3 581.8,237.3 585.2,237.3 588.1,238.2 590.5,240.0 592.6,242.7 594.1,246.4 595.2,250.9 595.9,256.4 596.1,262.9 596.1,287.1" fill="#78909c" fill-opacity="0.7" stroke="#263238" stroke-width="1"/>
     <polygon points="304.0,306.6 304.0,289.4 303.9,285.1 303.6,281.3 303.0,278.2 302.2,275.5 301.2,273.4 300.0,271.9 298.6,271.0 296.9,270.6 295.0,270.7 292.8,271.4 290.5,272.7 287.9,274.5 563.9,274.5 566.5,272.7 568.8,271.4 571.0,270.7 572.9,270.6 574.6,271.0 576.0,271.9 577.2,273.4 578.2,275.5 579.0,278.2 579.6,281.3 579.9,285.1 580.0,289.4 580.0,306.6" fill="#78909c" fill-opacity="0.7" stroke="#263238" stroke-width="1"/>
@@ -48,6 +47,7 @@
     <polygon points="271.8,383.6 286.3,318.4 286.3,318.4 286.8,315.7 287.2,313.0 287.5,310.3 287.8,307.6 287.9,304.8 287.9,302.1 563.9,302.1 563.9,304.8 563.8,307.6 563.5,310.3 563.2,313.0 562.8,315.7 562.3,318.4 562.3,318.4 547.8,383.6" fill="#90a4ae" fill-opacity="0.55" stroke="#263238" stroke-width="1"/>
     <polygon points="287.9,219.3 563.9,219.3 547.8,231.9 271.8,231.9" fill="#455a64" stroke="#263238"/>
     <polygon points="271.8,231.9 547.8,231.9 547.8,314.7 271.8,314.7" fill="url(#honey)" fill-opacity="0.9" stroke="#263238" stroke-width="1.5"/>
+    <polygon points="612.2,129.6 547.8,180.2 547.8,314.7 612.2,264.1" fill="#1fa88c" fill-opacity="0.45" stroke="#0c6b58" stroke-width="2"/>
     <polygon points="819.2,129.6 754.8,180.2 754.8,542.4 819.2,491.8" fill="#cfd8dc" fill-opacity="0.55" stroke="#263238" stroke-width="1"/>
     <path d="M64.8,180.2 L754.8,180.2 L754.8,449.3 L64.8,449.3 Z M271.8,231.9 L547.8,231.9 L547.8,314.7 L271.8,314.7 Z" fill="#b3e5fc" fill-opacity="0.22" fill-rule="evenodd" stroke="#01579b" stroke-width="1.8"/>
     <polygon points="232.7,449.3 241.9,449.3 241.9,542.4 232.7,542.4" fill="#455a64" stroke="#263238"/>
@@ -62,12 +62,13 @@
       <line x1="105.5" y1="370.8" x2="200.5" y2="330.8"/><circle cx="105.5" cy="370.8" r="11"/><text x="105.5" y="374.8">4</text>
       <line x1="390.5" y1="442" x2="350.5" y2="332.0"/><circle cx="390.5" cy="442" r="11"/><text x="390.5" y="446.0">5</text>
       <line x1="439.8" y1="393.3" x2="409.8" y2="273.3"/><circle cx="439.8" cy="393.3" r="11"/><text x="439.8" y="397.3">6</text>
-      <line x1="801.1" y1="419.6" x2="711.1" y2="359.6"/><circle cx="801.1" cy="419.6" r="11"/><text x="801.1" y="423.6">3</text>
+      <line x1="801.1" y1="419.6" x2="655" y2="383"/><circle cx="801.1" cy="419.6" r="11"/><text x="801.1" y="423.6">3</text>
       <line x1="822.2" y1="496.7" x2="742.2" y2="456.7"/><circle cx="822.2" cy="496.7" r="11"/><text x="822.2" y="500.7">9</text>
       <line x1="392.1" y1="100.5" x2="412.1" y2="210.5"/><circle cx="392.1" cy="100.5" r="11"/><text x="392.1" y="104.5">11</text>
       <line x1="747" y1="139.4" x2="787.0" y2="289.4"/><circle cx="747" cy="139.4" r="11"/><text x="747" y="143.4">12</text>
       <line x1="652.3" y1="551" x2="582.3" y2="501.0"/><circle cx="652.3" cy="551" r="11"/><text x="652.3" y="555.0">13</text>
       <line x1="485.9" y1="108.2" x2="425.9" y2="188.2"/><circle cx="485.9" cy="108.2" r="11"/><text x="485.9" y="112.2">14</text>
+      <line x1="672" y1="180" x2="585" y2="215"/><circle cx="672" cy="180" r="11"/><text x="672" y="184">16</text>
       <line x1="44.5" y1="318.7" x2="129.5" y2="293.7"/><circle cx="44.5" cy="318.7" r="11"/><text x="44.5" y="322.7">15</text>
     </g>
     <text class="lbl" x="134.2" y="121.6">ściana przednia basenu (folia) – za wkładem</text>
@@ -89,11 +90,13 @@
     <circle cx="312.5" cy="966.1" r="28.4" fill="none" stroke="#e07b39" stroke-width="1.2" stroke-dasharray="5 3"/>
     <circle cx="447.5" cy="966.1" r="28.4" fill="none" stroke="#e07b39" stroke-width="1.2" stroke-dasharray="5 3"/>
     <circle cx="582.5" cy="966.1" r="28.4" fill="none" stroke="#e07b39" stroke-width="1.2" stroke-dasharray="5 3"/>
-    <line x1="110.0" y1="877.0" x2="272.0" y2="805.0" class="hid"/>
-    <line x1="650.0" y1="877.0" x2="488.0" y2="805.0" class="hid"/>
+    <polygon points="110,877 272,805 272,688 110,688" fill="#1fa88c" fill-opacity="0.14"/><polygon points="650,877 488,805 488,688 650,688" fill="#1fa88c" fill-opacity="0.14"/>
+    <line x1="110.0" y1="877.0" x2="272.0" y2="805.0" stroke="#0c6b58" stroke-width="2.2" stroke-dasharray="7 3"/>
+    <line x1="650.0" y1="877.0" x2="488.0" y2="805.0" stroke="#0c6b58" stroke-width="2.2" stroke-dasharray="7 3"/>
     <line x1="110.0" y1="877.0" x2="650.0" y2="877.0" class="hid"/>
-    <line x1="272.0" y1="688.0" x2="272.0" y2="733.0" class="hid"/>
-    <line x1="488.0" y1="688.0" x2="488.0" y2="733.0" class="hid"/>
+    <line x1="272.0" y1="688.0" x2="272.0" y2="805.0" stroke="#0c6b58" stroke-width="2.2" stroke-dasharray="7 3"/>
+    <line x1="488.0" y1="688.0" x2="488.0" y2="805.0" stroke="#0c6b58" stroke-width="2.2" stroke-dasharray="7 3"/>
+    <text class="lbl" x="191" y="762" text-anchor="middle" font-size="10">przestrzeń zamknięta</text><text class="lbl" x="569" y="762" text-anchor="middle" font-size="10">przestrzeń zamknięta</text>
     <line x1="272.0" y1="864.9" x2="488.0" y2="864.9" class="hid"/>
     <line x1="272.0" y1="787.0" x2="488.0" y2="787.0" class="hid"/>
     <line x1="119.0" y1="929.2" x2="119.0" y2="657.4" class="hid" stroke="#e65100" stroke-width="2.5"/>
@@ -134,6 +137,7 @@
     <rect x="783.2" y="634.0" width="16.8" height="504.0" class="wall"/>
     <line x1="800.0" y1="690.0" x2="954.0" y2="690.0" stroke="#1565c0" stroke-width="1" stroke-dasharray="8 4"/>
     <rect x="800.0" y="648.0" width="112.0" height="490.0" fill="none" stroke="#263238" stroke-width="0.8"/>
+    <rect x="800" y="648" width="112" height="182" fill="#1fa88c" fill-opacity="0.28"/>
     <polygon points="912.0,830.0 920.4,830.0 920.4,923.2 912.0,923.2 886.8,850.4 886.8,850.4 885.9,847.3 885.2,844.1 884.7,840.7 884.3,837.2 884.1,833.7 884.0,830.0" fill="#90a4ae" stroke="#263238"/>
     <rect x="912.0" y="648.0" width="8.4" height="70.0" fill="#263238"/>
     <rect x="912.0" y="923.2" width="8.4" height="88.8" fill="#263238"/>
@@ -145,7 +149,7 @@
     <polyline points="800.0,802.0 800.4,793.8 801.6,785.6 803.6,777.6 806.4,769.9 809.9,762.4 814.2,755.3 819.1,748.7 824.6,742.6 830.7,737.1 837.3,732.2 844.4,727.9 851.9,724.4 859.6,721.6 867.6,719.6 875.8,718.4 884.0,718.0" fill="none" stroke="#263238" stroke-width="3"/>
     <polyline points="828.0,844.0 828.0,811.2 828.4,802.3 829.6,794.1 831.5,786.7 834.2,780.1 837.7,774.3 842.0,769.2 847.1,765.0 852.9,761.5 859.5,758.7 866.9,756.8 875.1,755.6 884.0,755.2" fill="none" stroke="#263238" stroke-width="2.5"/>
     <polyline points="856.0,853.2 856.0,830.0 856.2,824.1 856.8,818.6 857.8,813.7 859.1,809.3 860.9,805.4 863.0,802.1 865.5,799.2 868.4,796.9 871.8,795.1 875.4,793.8 879.5,793.0 884.0,792.8" fill="none" stroke="#263238" stroke-width="2.5"/>
-    <rect x="800.0" y="830.0" width="112.0" height="112.0" fill="url(#hatch)" opacity="0.6"/>
+    <rect x="800.0" y="830.0" width="112.0" height="112.0" fill="#1fa88c" fill-opacity="0.28" stroke="#0c6b58" stroke-width="1"/>
     <rect x="800.0" y="939.2" width="112.0" height="5.6" fill="url(#perfline)"/>
     <polygon points="800.0,1054.0 800.4,1062.2 801.6,1070.4 803.6,1078.4 806.4,1086.1 809.9,1093.6 814.2,1100.7 819.1,1107.3 824.6,1113.4 830.7,1118.9 837.3,1123.8 844.4,1128.1 851.9,1131.6 859.6,1134.4 867.6,1136.4 875.8,1137.6 884.0,1138.0 800.0,1138.0" fill="#90a4ae" stroke="#263238" stroke-width="1.5"/>
     <rect x="912.0" y="1012.0" width="8.4" height="126.0" fill="#263238"/>
@@ -171,7 +175,7 @@
     <rect x="1030.0" y="648.0" width="112.0" height="490.0" fill="none" stroke="#263238" stroke-width="0.8"/>
     <rect x="1142.0" y="648.0" width="8.4" height="364.0" fill="#263238"/>
     <polygon points="1030.0,648.0 1142.0,648.0 1142.0,886.0 1030.0,886.0" fill="#e3e8eb" stroke="none"/>
-    <rect x="1030.0" y="883.2" width="112.0" height="5.6" fill="#263238"/>
+    <rect x="1030.0" y="883.2" width="112.0" height="5.6" fill="#0c6b58"/>
     <polyline points="1150.4,1023.2 1049.6,1023.2 1049.6,600.4" fill="none" stroke="#e65100" stroke-width="3" stroke-dasharray="7 3"/>
     <text class="lbl" x="1058.0" y="1003.6" font-size="9.5" fill="#e65100">rury kabli (za przekrojem)</text>
     <rect x="1030.0" y="648.0" width="112.0" height="182.0" fill="none" stroke="#263238" stroke-width="0.8" stroke-dasharray="4 3"/>
@@ -195,8 +199,8 @@
   <text class="ttl" x="40" y="1220">WIDOK 4 – z góry (pokrywa zdjęta)</text>
   <g>
     <rect x="92.0" y="1278.4" width="576.0" height="21.6" class="wall"/>
-    <rect x="110.0" y="1300.0" width="162.0" height="72.0" fill="url(#hatch)" stroke="none"/>
-    <rect x="488.0" y="1300.0" width="162.0" height="72.0" fill="url(#hatch)" stroke="none"/>
+    <rect x="110.0" y="1300.0" width="162.0" height="72.0" fill="#1fa88c" fill-opacity="0.28" stroke="none"/>
+    <rect x="488.0" y="1300.0" width="162.0" height="72.0" fill="#1fa88c" fill-opacity="0.28" stroke="none"/>
     <rect x="272.0" y="1300.0" width="216.0" height="54.0" fill="#cfd8dc"/>
     <line x1="272.0" y1="1309.0" x2="488.0" y2="1309.0" stroke="#78909c" stroke-width="0.8"/>
     <line x1="272.0" y1="1321.6" x2="488.0" y2="1321.6" stroke="#78909c" stroke-width="0.8"/>
@@ -205,8 +209,8 @@
     <rect x="272.0" y="1354.0" width="216.0" height="18.0" fill="#455a64"/>
     <rect x="110.0" y="1372.0" width="540.0" height="5.4" fill="#263238"/>
     <line x1="110.0" y1="1300.0" x2="110.0" y2="1372.0" stroke="#263238" stroke-width="3"/>
-    <line x1="272.0" y1="1300.0" x2="272.0" y2="1372.0" stroke="#263238" stroke-width="3"/>
-    <line x1="488.0" y1="1300.0" x2="488.0" y2="1372.0" stroke="#263238" stroke-width="3"/>
+    <line x1="272.0" y1="1300.0" x2="272.0" y2="1372.0" stroke="#0c6b58" stroke-width="5"/>
+    <line x1="488.0" y1="1300.0" x2="488.0" y2="1372.0" stroke="#0c6b58" stroke-width="5"/>
     <line x1="650.0" y1="1300.0" x2="650.0" y2="1372.0" stroke="#263238" stroke-width="3"/>
     <line x1="119.0" y1="1377.4" x2="119.0" y2="1312.6" stroke="#e65100" stroke-width="2" stroke-dasharray="6 3"/>
     <circle cx="119.0" cy="1312.6" r="5.7" fill="#fff" stroke="#e65100" stroke-width="2"/>
@@ -243,13 +247,13 @@
   </g>
 
   
-  <g transform="translate(860,130)" font-size="12" fill="#1d2733">
+  <g transform="translate(860,92)" font-size="12" fill="#1d2733">
     <text font-weight="700" font-size="14">Elementy wkładu</text>
     <text y="22"><tspan fill="#b71c1c" font-weight="700">1</tspan>  Ścianka komory PP 30 mm, 3,00 × 1,30,</text>
     <text y="37">    otwór wylotu 1,20 × 0,40.</text>
     <text y="57"><tspan fill="#b71c1c" font-weight="700">3</tspan>  Płyta perforowana PP 20 mm na −0,90</text>
     <text y="72">    (Ø20–25, ok. 45 %), cała szerokość.</text>
-    <text y="92"><tspan fill="#b71c1c" font-weight="700">4</tspan>  Skosy: zwężenie 3,00 → 1,20</text>
+    <text y="92"><tspan fill="#0c6b58" font-weight="700">4</tspan>  Skosy: zwężenie 3,00 → 1,20</text>
     <text y="107">    między −0,90 a −0,50.</text>
     <text y="127"><tspan fill="#b71c1c" font-weight="700">5</tspan>  Owiewka pod wylotem, krawędź R ≥ 30.</text>
     <text y="147"><tspan fill="#b71c1c" font-weight="700">6</tspan>  Prostownica 100 mm w kasecie.</text>
@@ -265,11 +269,13 @@
     <text y="322">    do prostownicy.</text>
     <text y="342"><tspan fill="#e65100" font-weight="700">15</tspan> 4 rury osłonowe Ø63, 1 rura = 1 silnik</text>
     <text y="357">    (2 × 1 żyła): pod podłogą, w narożu w górę.</text>
-    <text y="380" font-weight="700">Przepływ</text>
-    <text y="396">Woda z tuneli wpływa pod ściankę (1,15–1,60),</text>
-    <text y="412">skręca na dolnym łuku w górę, przechodzi</text>
-    <text y="428">przez płytę perf., zwęża się na skosach,</text>
-    <text y="444">skręca w kolanie i wypływa przez prostownicę.</text>
+    <text y="377"><tspan fill="#0c6b58" font-weight="700">16</tspan> Ścianki boczne kolana, od skosu do góry:</text>
+    <text y="392">    zamykają boki łuków i prostownicy.</text>
+    <text y="414" font-weight="700">Przepływ</text>
+    <text y="431">Woda z tuneli wpływa pod ściankę (1,15–1,60),</text>
+    <text y="446">skręca na dolnym łuku w górę, przechodzi</text>
+    <text y="461">przez płytę perf., zwęża się na skosach,</text>
+    <text y="476">skręca w kolanie i wypływa przez prostownicę.</text>
   </g>
 
   
@@ -282,6 +288,7 @@
     <text y="88">• Dysze D (−1,00) wchodzą od przodu pod płytę perforowaną.</text>
     <text y="106">• Kable silników w rurach osłonowych (1 rura na silnik, oba kable razem):</text>
     <text y="122">   pod podłogą, w narożu przez płytę i skos nad lustro do szafy w fitness.</text>
-    <text y="140">• Szare pola = przestrzenie zamknięte (nad skosami i nad dachem kolana).</text>
+    <text y="140">• Zielone = skosy (4) i ścianki boczne kolana (16). Nad skosami</text>
+    <text y="156">   i nad dachem kolana przestrzeń jest zamknięta.</text>
   </g>
 </svg>
